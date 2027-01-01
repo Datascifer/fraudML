@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+atlas-data/
+raw/
+processed/
+quarantine/
+*.part
+*.parquet
+*.zip
+*.pdf
+*.manifest.json
+literature-private.json

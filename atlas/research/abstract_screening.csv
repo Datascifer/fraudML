@@ -1,0 +1,45 @@
+doi,title,abstract_available,decision,reason
+10.2139/ssrn.4761565,Centralised Exchanges & Proof-of-Solvency: The Guardians of Trust,False,unresolved,no Crossref abstract; full text/publisher abstract still needed
+10.3390/blockchains3040014,Proof-of-Solvency Implementation with Privacy Protection Using Blockchain,True,include_abstract_context,real-time privacy-protecting solvency protocol; close prior art
+10.2139/ssrn.6629418,ZKP-IDFS: A Zero-Knowledge Proof-Based Digital Identity Framework for Financial Inclusion in Sub-Saharan Africa,True,exclude_abstract,identity/inclusion rather than financial obligation completeness
+10.33920/med-17-2603-04,Problems of accounting (financial) accounting of organizations’ liabilities,True,include_abstract_context,relevant mechanism or financial stress/contagion background; no full-text comparison claimed
+10.71097/ijsat.v16.i3.8750,Zero-Knowledge Proof-Based Identity Verification in Distributed Financial Networks,True,exclude_abstract,identity verification rather than financial solvency
+10.1002/9781118935835.ch17,Accounting: Assets ≡ Liabilities + Capital,False,unresolved,no Crossref abstract; full text/publisher abstract still needed
+10.1109/icict64420.2025.11004894,Privacy-Preserving Analytics Using Zero-Knowledge Proofs and Secure Multiparty Computation,False,unresolved,no Crossref abstract; full text/publisher abstract still needed
+10.2139/ssrn.4668589,Financial Contagion within the Interbank Network,True,include_abstract_context,relevant mechanism or financial stress/contagion background; no full-text comparison claimed
+10.2139/ssrn.4562051,Financial Contagion within the Interbank Network,False,unresolved,no Crossref abstract; full text/publisher abstract still needed
+10.2139/ssrn.2726734,Liquidity Risk Contagion in the Interbank Market,True,include_abstract_context,relevant mechanism or financial stress/contagion background; no full-text comparison claimed
+10.1016/j.econmod.2024.106873,Contagion mechanism of liquidity risk in the interbank network,False,unresolved,no Crossref abstract; full text/publisher abstract still needed
+10.2139/ssrn.2767338,Short-Term Liquidity Contagion in the Interbank Market,True,include_abstract_context,relevant mechanism or financial stress/contagion background; no full-text comparison claimed
+10.1016/j.jfs.2025.101449,Financial contagion within the interbank network,False,unresolved,no Crossref abstract; full text/publisher abstract still needed
+10.1016/j.intfin.2016.07.005,Liquidity risk contagion in the interbank market,False,unresolved,retrieval error
+10.2139/ssrn.2246353,Financial Fragility and Contagion in Interbank Networks,True,include_abstract_context,relevant mechanism or financial stress/contagion background; no full-text comparison claimed
+10.1016/j.jfs.2012.12.001,Systemic liquidity shortages and interbank network structures,False,unresolved,no Crossref abstract; full text/publisher abstract still needed
+10.2139/ssrn.1597688,"Networks in Financial Markets: Liquidity, Interbank Markets and Depositors",False,unresolved,retrieval error
+10.32468/be.920,Short-term liquidity contagion in the interbank market,False,unresolved,no Crossref abstract; full text/publisher abstract still needed
+10.2139/ssrn.2331300,Contagion in the Interbank Network: An Epidemiological Approach,True,include_abstract_context,relevant mechanism or financial stress/contagion background; no full-text comparison claimed
+10.1093/oso/9780199247202.003.0019,"Systemic Risk, Interbank Relations, and Liquidity Provision by the Central Bank",True,include_abstract_context,relevant mechanism or financial stress/contagion background; no full-text comparison claimed
+10.2139/ssrn.2552977,Systemic Liquidity Shortages and Interbank Network Structures,True,include_abstract_context,relevant mechanism or financial stress/contagion background; no full-text comparison claimed
+10.1016/j.jfs.2025.101386,A network approach to interbank contagion risk in South Africa,False,unresolved,no Crossref abstract; full text/publisher abstract still needed
+10.2139/ssrn.1427293,Financial Interlinkages and Risk of Contagion in the Finnish Interbank Market,False,unresolved,retrieval error
+10.2139/ssrn.3707090,"Liquidity, Interbank Network Topology and Bank Capital",True,include_abstract_context,relevant mechanism or financial stress/contagion background; no full-text comparison claimed
+10.4337/9781800376380.00013,Kenyas interbank market liquidity access: an insight from network topology,False,unresolved,no Crossref abstract; full text/publisher abstract still needed
+10.2139/ssrn.2984268,"Interbank Rules, Liquidity, and the Capital-Base: Simulation-Based Experiments of the Artificial Interbank Network",True,include_abstract_context,relevant mechanism or financial stress/contagion background; no full-text comparison claimed
+10.2139/ssrn.6756278,"Stablecoin Instability and Volatility Persistence: Evidence from USDT, USDC, and DAI",True,include_abstract_context,relevant mechanism or financial stress/contagion background; no full-text comparison claimed
+10.2139/ssrn.6385027,Runs in Real Time: The Speed Gap Between Stablecoin and Bank Runs,True,include_abstract_context,relevant mechanism or financial stress/contagion background; no full-text comparison claimed
+10.2139/ssrn.6878555,"Social Media Sentiment and Stablecoin Depegging Risk: Evidence from FinBERT Analysis of UST, MIM, USDC, USDT, FRAX, and DAI",True,exclude_abstract,"sentiment forecasting, outside primary verification objective"
+10.2139/ssrn.7344802,Bridge Failures and Stablecoin Market Fragility: Evidence from USDC Representations,True,include_abstract_context,USDC representations and bridge-specific liquidity; cross-chain risks/context
+10.2139/ssrn.6651981,Transparency and Stablecoin Runs,True,include_abstract_context,stablecoin transparency and run risk; related policy effects
+10.29039/2409-6024-2026-14-4-253-265,BUSINESS MODEL OF STABLECOIN ISSUERS: THE CASE OF CIRCLE (USDC),True,include_abstract_context,relevant mechanism or financial stress/contagion background; no full-text comparison claimed
+10.2139/ssrn.7590021,VISTA: Receiver-Verifiable Security-Control Attestation and Disclosure Leakage in Real-Time Payments,True,include_abstract_context,receiver-verifiable payment security attestation; close architecture comparator
+10.2139/ssrn.3431679,Transparency and Model Evolution in Stress Testing,False,unresolved,retrieval error
+10.1017/9781108903011.016,Microprudential Stress Testing,False,unresolved,no Crossref abstract; full text/publisher abstract still needed
+10.1017/9781108903011.029,Macroprudential Stress Testing,False,unresolved,no Crossref abstract; full text/publisher abstract still needed
+10.1093/oxfordhb/9780199917693.013.0025,"Stress Testing, Transparency, and Uncertainty in European Banking",True,include_abstract_context,relevant mechanism or financial stress/contagion background; no full-text comparison claimed
+10.62159/sembj.v7i1.1926,The Role of Stress Testing in Enhancing Financial Transparency and Credit Risk Management: Evidence from Islamic and Conventional Banking in ASEAN,True,exclude_abstract,"regional transparency/credit-risk study, no verifiable constraint mechanism"
+10.1017/9781108903011.022,Strengths and Weaknesses of Microprudential Stress Testing for Financial Institutions,False,unresolved,no Crossref abstract; full text/publisher abstract still needed
+10.5089/9781589064027.073,Stress Testing Financial Systems,False,unresolved,no Crossref abstract; full text/publisher abstract still needed
+10.1017/9781108903011.011,Stress Testing with Market Data,False,unresolved,no Crossref abstract; full text/publisher abstract still needed
+10.1145/3319619.3326835,Worst case search over a set of forecasting scenarios applied to financial stress-testing,False,unresolved,no Crossref abstract; full text/publisher abstract still needed
+10.1017/9781108903011.024,The Structure of the Financial System: Implications for Macroprudential Stress Testing,False,unresolved,no Crossref abstract; full text/publisher abstract still needed
+10.1017/9781108903011.005,Fit for Purpose? The Evolving Role of Stress Testing for Financial Systems,False,unresolved,no Crossref abstract; full text/publisher abstract still needed

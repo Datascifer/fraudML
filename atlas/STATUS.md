@@ -1,0 +1,3 @@
+# Milestone status log
+
+2026-12-31: Roadmap laid out; GitHub branch research/atlas-m0-m1 created. M0 first-pass evidence map, protocol and draft manuscript completed. Exhaustive multi-database full-text review and second-reader review remain pending. M1 acquisition and validation in progress; actual data and manifests local, no source payloads committed. DefiLlama removed from core because its terms do not establish permissive data use, precise token event amounts decoded from log bytes. All 24 FFIEC and FDIC quarters acquired and processed, Treasury and Coin Metrics scoped date coverage confirmed. Full Ethereum transaction acquisition and final cross-table validation ongoing. No H1 results. No paid service/Supabase. 
