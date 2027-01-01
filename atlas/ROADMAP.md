@@ -7,8 +7,8 @@ Adaptive Trust, Liquidity and Systemic Risk Analytics. This project is the prima
 | M0 | 1–3 | Search strategy, screened literature, competing-work matrix, bounded novelty statement, research protocol and threat model | Parent manuscript |
 | M1 | 4–5 | Frozen source scope, acquisition, checksums, coverage, preprocessing, licenses, validation and exceptions | M0 and access audit |
 | M2 | 6–9 | ATLAS-Bench synthetic double-entry ledger, hidden truth, fixtures, dataset card, leakage-safe partitions | M1 |
-| M3 | 10–13 | Exact accounting, reserve/equity/liquidity predicates, uncertainty bounds, reference solver and property tests | M2 |
-| M4 | 14–17 | Independent evidence reconciliation, epoch binding, decision states, witness, escalation and challenge | M3 |
+| M3 | 10–13 | Exact accounting, reserve/equity/terminal and prefix liquidity predicates, uncertainty bounds, independent reference checks and property tests | M2 |
+| M4 | 14–17 | Independent evidence reconciliation, epoch binding, final claim gates beyond M3 conditional states, witness, escalation and challenge | M3 |
 | M5 | 18–22 | Real zero-knowledge proof for selected financial predicates, independent verifier, bounded arithmetic, actual measurements | M4 |
 | M6 | 23–24 | Pilot, sample-size justification, statistical and experimental preregistration | M3–M5 |
 | M7 | 25–29 | Frozen confirmatory comparisons, coverage-error frontier, security and overhead, confidence intervals, ablation | M6 |
@@ -22,4 +22,4 @@ The core studies are financial verification and historical evidence, not autonom
 
 Initial scope: US commercial bank quarter data 2019–2024, Treasury yields 2019–2024, SVB banking/holding-company disclosures, Circle reports Feb–Mar 2023, historical Ethereum March 6–17 2023 UTC (blocks/logs/token transfers/transactions), USDC/DAI daily market/supply data, PSM public documentation and retrospective reports. Use verified canonical chain/token identity and separate observed versus assumed inputs. Unknown liabilities remain explicitly unobserved.
 
-Status: M0 first-pass protocol and review completed (exhaustive review still open), M1 scoped acquisition/validation, M2 development ledger benchmark and optional noncommercial market-context blend complete. M3 onward planned. No confirmatory data generated or inspected. See STATUS.md and benchmark/M2_VALIDATION.md.
+Status: M0 first-pass protocol and review completed (exhaustive review still open), M1 scoped acquisition/validation, M2 development ledger benchmark and optional noncommercial market-context blend complete. M3 conditional financial constraint engine and independent reference validation complete; M4 onward planned. No confirmatory data generated or inspected. See STATUS.md and benchmark/M2_VALIDATION.md.

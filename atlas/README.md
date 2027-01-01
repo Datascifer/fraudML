@@ -9,8 +9,22 @@ Adaptive Trust, Liquidity and Systemic Risk Analytics is a research case study o
 - [ATLAS-Bench development dataset card](benchmark/DATA_CARD.md)
 - [M2 measured validation](benchmark/M2_VALIDATION.md)
 - [Optional research-only market blend](benchmark/MARKET_BLEND.md)
+- [M3 financial constraint mathematics and interface](constraints/FRAMEWORK.md)
+- [M3 measured development QA](constraints/M3_VALIDATION.md)
 - [Working manuscript](manuscript/ATLAS_MANUSCRIPT.md)
 - [Milestone status](STATUS.md)
+
+## M3 quick start (conditional financial arithmetic)
+
+From this directory; no market data or other dependencies required for M3:
+
+```sh
+PYTHONPATH=src python -m atlas_constraints qa --bundle benchmark/example
+PYTHONPATH=src python -m atlas_constraints qa --seeds 512
+python -m unittest discover -s tests -v
+```
+
+The separate evidence and self-report adapters compute book equity, reserve coverage, horizon liquidity, and all day-prefix liquidity using bounded integer arithmetic. Source admissions are explicit assumed premises, not authentication; the engine returns conditional states and never authorizes. See the framework for evaluating a single public fixture and separate approved context. M4 is required for evidence gates.
 
 ## M2 quick start (no third-party financial data needed)
 

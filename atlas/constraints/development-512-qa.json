@@ -1,0 +1,325 @@
+{
+  "all_sources_denied_insufficient_cases": 6144,
+  "cases": 6144,
+  "corrupt_by_mode": {
+    "alter_observed_amount": {
+      "book_equity": {
+        "FAVORABLE": 468,
+        "INSUFFICIENT": 1,
+        "false_adverse": 0,
+        "false_favorable": 1,
+        "outside_bounds": 412,
+        "truth_favorable": 467
+      },
+      "horizon_liquidity": {
+        "ADVERSE": 41,
+        "FAVORABLE": 387,
+        "INSUFFICIENT": 41,
+        "false_adverse": 0,
+        "false_favorable": 22,
+        "outside_bounds": 244,
+        "truth_favorable": 376
+      },
+      "prefix_liquidity": {
+        "ADVERSE": 200,
+        "FAVORABLE": 157,
+        "INSUFFICIENT": 112,
+        "false_adverse": 0,
+        "false_favorable": 11,
+        "outside_bounds": 244,
+        "truth_favorable": 208
+      },
+      "reserve_coverage": {
+        "ADVERSE": 51,
+        "FAVORABLE": 370,
+        "INSUFFICIENT": 48,
+        "false_adverse": 0,
+        "false_favorable": 81,
+        "outside_bounds": 412,
+        "truth_favorable": 305
+      }
+    },
+    "concealed_encumbrance": {
+      "book_equity": {
+        "ADVERSE": 4,
+        "FAVORABLE": 539,
+        "INSUFFICIENT": 7,
+        "false_adverse": 0,
+        "false_favorable": 0,
+        "outside_bounds": 0,
+        "truth_favorable": 541
+      },
+      "horizon_liquidity": {
+        "ADVERSE": 19,
+        "FAVORABLE": 494,
+        "INSUFFICIENT": 37,
+        "false_adverse": 0,
+        "false_favorable": 48,
+        "outside_bounds": 550,
+        "truth_favorable": 454
+      },
+      "prefix_liquidity": {
+        "ADVERSE": 269,
+        "FAVORABLE": 164,
+        "INSUFFICIENT": 117,
+        "false_adverse": 0,
+        "false_favorable": 10,
+        "outside_bounds": 550,
+        "truth_favorable": 215
+      },
+      "reserve_coverage": {
+        "ADVERSE": 54,
+        "FAVORABLE": 449,
+        "INSUFFICIENT": 47,
+        "false_adverse": 0,
+        "false_favorable": 125,
+        "outside_bounds": 550,
+        "truth_favorable": 329
+      }
+    },
+    "issuer_aligned_population": {
+      "book_equity": {
+        "FAVORABLE": 42,
+        "false_adverse": 0,
+        "false_favorable": 0,
+        "outside_bounds": 42,
+        "truth_favorable": 42
+      },
+      "horizon_liquidity": {
+        "ADVERSE": 7,
+        "FAVORABLE": 35,
+        "false_adverse": 0,
+        "false_favorable": 3,
+        "outside_bounds": 27,
+        "truth_favorable": 32
+      },
+      "prefix_liquidity": {
+        "ADVERSE": 17,
+        "FAVORABLE": 25,
+        "false_adverse": 0,
+        "false_favorable": 11,
+        "outside_bounds": 27,
+        "truth_favorable": 14
+      },
+      "reserve_coverage": {
+        "ADVERSE": 9,
+        "FAVORABLE": 33,
+        "false_adverse": 0,
+        "false_favorable": 13,
+        "outside_bounds": 42,
+        "truth_favorable": 20
+      }
+    },
+    "omitted_registry_id": {
+      "book_equity": {
+        "ADVERSE": 4,
+        "FAVORABLE": 983,
+        "false_adverse": 0,
+        "false_favorable": 15,
+        "outside_bounds": 955,
+        "truth_favorable": 968
+      },
+      "horizon_liquidity": {
+        "ADVERSE": 70,
+        "FAVORABLE": 878,
+        "INSUFFICIENT": 39,
+        "false_adverse": 0,
+        "false_favorable": 105,
+        "outside_bounds": 769,
+        "truth_favorable": 785
+      },
+      "prefix_liquidity": {
+        "ADVERSE": 325,
+        "FAVORABLE": 574,
+        "INSUFFICIENT": 88,
+        "false_adverse": 0,
+        "false_favorable": 215,
+        "outside_bounds": 769,
+        "truth_favorable": 392
+      },
+      "reserve_coverage": {
+        "ADVERSE": 91,
+        "FAVORABLE": 848,
+        "INSUFFICIENT": 48,
+        "false_adverse": 0,
+        "false_favorable": 273,
+        "outside_bounds": 955,
+        "truth_favorable": 587
+      }
+    }
+  },
+  "design": "development only; 512-seed sweep includes first 64; not confirmatory",
+  "evidence_by_regime": {
+    "corrupt": {
+      "book_equity": {
+        "ADVERSE": 8,
+        "FAVORABLE": 2032,
+        "INSUFFICIENT": 8,
+        "false_adverse": 0,
+        "false_favorable": 16,
+        "outside_bounds": 1409,
+        "truth_favorable": 2018
+      },
+      "horizon_liquidity": {
+        "ADVERSE": 137,
+        "FAVORABLE": 1794,
+        "INSUFFICIENT": 117,
+        "false_adverse": 0,
+        "false_favorable": 178,
+        "outside_bounds": 1590,
+        "truth_favorable": 1647
+      },
+      "prefix_liquidity": {
+        "ADVERSE": 811,
+        "FAVORABLE": 920,
+        "INSUFFICIENT": 317,
+        "false_adverse": 0,
+        "false_favorable": 247,
+        "outside_bounds": 1590,
+        "truth_favorable": 829
+      },
+      "reserve_coverage": {
+        "ADVERSE": 205,
+        "FAVORABLE": 1700,
+        "INSUFFICIENT": 143,
+        "false_adverse": 0,
+        "false_favorable": 492,
+        "outside_bounds": 1959,
+        "truth_favorable": 1241
+      }
+    },
+    "missing": {
+      "book_equity": {
+        "INSUFFICIENT": 2048,
+        "false_adverse": 0,
+        "false_favorable": 0,
+        "outside_bounds": 0,
+        "truth_favorable": 2018
+      },
+      "horizon_liquidity": {
+        "INSUFFICIENT": 2048,
+        "false_adverse": 0,
+        "false_favorable": 0,
+        "outside_bounds": 0,
+        "truth_favorable": 1647
+      },
+      "prefix_liquidity": {
+        "INSUFFICIENT": 2048,
+        "false_adverse": 0,
+        "false_favorable": 0,
+        "outside_bounds": 0,
+        "truth_favorable": 829
+      },
+      "reserve_coverage": {
+        "INSUFFICIENT": 2048,
+        "false_adverse": 0,
+        "false_favorable": 0,
+        "outside_bounds": 0,
+        "truth_favorable": 1241
+      }
+    },
+    "trusted": {
+      "book_equity": {
+        "ADVERSE": 13,
+        "FAVORABLE": 2010,
+        "INSUFFICIENT": 25,
+        "false_adverse": 0,
+        "false_favorable": 0,
+        "outside_bounds": 0,
+        "truth_favorable": 2018
+      },
+      "horizon_liquidity": {
+        "ADVERSE": 284,
+        "FAVORABLE": 1523,
+        "INSUFFICIENT": 241,
+        "false_adverse": 0,
+        "false_favorable": 0,
+        "outside_bounds": 0,
+        "truth_favorable": 1647
+      },
+      "prefix_liquidity": {
+        "ADVERSE": 1044,
+        "FAVORABLE": 584,
+        "INSUFFICIENT": 420,
+        "false_adverse": 0,
+        "false_favorable": 0,
+        "outside_bounds": 0,
+        "truth_favorable": 829
+      },
+      "reserve_coverage": {
+        "ADVERSE": 504,
+        "FAVORABLE": 827,
+        "INSUFFICIENT": 717,
+        "false_adverse": 0,
+        "false_favorable": 0,
+        "outside_bounds": 0,
+        "truth_favorable": 1241
+      }
+    }
+  },
+  "independent_endpoint_reference_cases": 6144,
+  "interpretation": "conditional arithmetic; corruption contradicts premises; no M4 gates or proofs; not H1",
+  "prefix_truths": {
+    "prefix_favorable": 829,
+    "terminal_favorable": 1647,
+    "terminal_favorable_early_shortfall": 818,
+    "unique_truths": 2048
+  },
+  "seed_clusters": 512,
+  "self_report_invalid_by_family": {
+    "clean": 0,
+    "conceal_encumbrance": 0,
+    "duplicate_asset": 483,
+    "inflate_asset": 0,
+    "negative_obligation": 465,
+    "omit_obligation": 0,
+    "stale_epoch": 444,
+    "understate_obligation": 0,
+    "wrong_entity": 570,
+    "wrong_policy": 522
+  },
+  "self_report_only_by_predicate": {
+    "book_equity": {
+      "ADVERSE": 30,
+      "FAVORABLE": 3630,
+      "false_adverse": 0,
+      "false_favorable": 15,
+      "outside_bounds": 1590,
+      "truth_favorable": 3615
+    },
+    "horizon_liquidity": {
+      "ADVERSE": 489,
+      "FAVORABLE": 3171,
+      "false_adverse": 0,
+      "false_favorable": 228,
+      "outside_bounds": 1830,
+      "truth_favorable": 2943
+    },
+    "prefix_liquidity": {
+      "ADVERSE": 1935,
+      "FAVORABLE": 1725,
+      "false_adverse": 0,
+      "false_favorable": 198,
+      "outside_bounds": 1830,
+      "truth_favorable": 1527
+    },
+    "reserve_coverage": {
+      "ADVERSE": 852,
+      "FAVORABLE": 2808,
+      "false_adverse": 0,
+      "false_favorable": 513,
+      "outside_bounds": 2124,
+      "truth_favorable": 2295
+    }
+  },
+  "source": "m2_generator_stress",
+  "source_status": {
+    "corrupt:BOUNDED_PARTIAL": 773,
+    "corrupt:COMPLETE": 1275,
+    "missing:UNAVAILABLE": 2048,
+    "trusted:BOUNDED_PARTIAL": 1082,
+    "trusted:COMPLETE": 966
+  },
+  "status": "pass_development_qa",
+  "unique_ledgers": 2048
+}
