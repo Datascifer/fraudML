@@ -39,3 +39,5 @@ Multi-node rehearsal with matched economic states and two overlapping panels rev
 Reconciled input caps from simulated full origination inventory yield bounded loss but require conditional source scope. Validly signed false caps can make even exact constrained bounds wrong. Retain negative utility result, scope annotation, witness gap and cap conflict abstention. Next investigate completeness and correlated source failure with independent review; no formal R5/R6 closure or R3/R4 gate bypass.
 
 R5.5–R5.9 development extension implemented; do not mark R5 or thesis complete. Independent provenance/financial and cryptographic review, evidence support and completeness reference, prospective R3 pilot/R4 registration and confirmation, then R6 external replication/closure remain outstanding.
+
+R5.10–R5.14 development work prepared; no formal R5 closure, R3 fresh pilot, R4 confirmatory data or R6 external replication. Review packet in ../research/R5_REVIEW_PACKET.md.

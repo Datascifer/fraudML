@@ -84,3 +84,5 @@ R5.9 integrates signed evidence, distinct declared failure domains, population-s
 R5.10–R5.11 formalize observation-equivalence and conditional failure-graph robustness, bounded to the specified network and declared evidence. Manuscript §20.
 
 R5.12–R5.13 extend conditional evidence-to-risk linkage through exact authorized clearing witness and existing comparison proof, with explicit negative control and no full private proof. Manuscript §21.
+
+R5.14 review package and deterministic result manifests prepared; thesis remains a draft until independent reviews and prospective experiments/replication are resolved.

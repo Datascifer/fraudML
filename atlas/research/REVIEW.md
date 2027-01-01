@@ -100,3 +100,5 @@ R5.9 internal review: do not infer genuine independence from distinct signer key
 R5.10–R5.11 internal review: incomplete-world transcript equivalence is not a crypto break; minima, caps, graph correctness and fault budgets require independent justification.
 
 R5.12–R5.13 internal review: signed policy pinned out of band, scope, role and graph binding, exact rational witness and private opening validation. False declaration can still pass entire chain; no fully private risk computation or external security review.
+
+R5.14 independent reviewer packet and explicit HOLD checklist; internal reproduction is not independent review or proof of scientific validity.
