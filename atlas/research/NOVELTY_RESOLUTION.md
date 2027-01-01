@@ -82,3 +82,5 @@ R5_MULTINODE_METHODS.md holds financial truth and fixed nominal structure consta
 R5_CAPS_METHODS.md extends fixed nominal W with disjoint/group cap feasible set, exact coordinate and total maxima, conditional outer shortfall bound and testable witness gap. Honest auxiliary synthetic caps recover finite role-local bounds in all 3,840 matched views; wrong signed caps demonstrate exact computation over incorrect feasible sets. Threshold utility largely unchanged. Integrated financial evidence monitoring and incomplete-network risk quantification predate ATLAS; no priority claim. N7/N8 conditional evidence-versus-accuracy question narrowed, not established; N6 unchanged. No fresh root or formal gate closure.
 
 R5.5–R5.6 preparatory: source/domain quorum and ID anchor mitigate known shared-source omission but cannot identify hidden shared lineage or wrong amounts. N6–N8 unresolved. See R5_DOMAINS_METHODS.md.
+
+R5.7–R5.8: topology-set sensitivity and conditional numerical gap quantified, neither new mechanism nor established novelty. N6–N8 stay open.

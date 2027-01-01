@@ -48,3 +48,5 @@ Research-only novelty resolution plan documented in research/NOVELTY_RESOLUTION.
 | 2027-01-01 | R5 coupled caps | Preparatory only; formal gate open | 3,840 reused scenario views; truthful synthetic caps give finite role-local intervals throughout, 0 observed truth misses; false signed cap stress reveals economic misses and conflict. Exact constrained outer bounds and witness gap; 130 local tests. See R5_CAPS_METHODS.md. |
 | 2027-01-01 | Manuscript | Working draft v0.13 | Coupled bounds, cap attestation threat model and negative outcome on threshold utility; no new pilot/confirmation. |
 | 2027-01-01 | R5.5–R5.6 | Preparatory experiment | Signed inventory quorum versus declared domain and ID anchor; correlated omission/amount and outages; hidden dependence remains unresolved. Manuscript v0.14. |
+
+| 2027-01-01 | R5.7–R5.8 | Development only | 43 finite candidates; ring/dense misses candidate loss in 31/48 mixed and 6/12 clean groups; 120 refinement views; manuscript v0.15. Formal R5 open. |

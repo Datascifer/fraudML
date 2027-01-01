@@ -117,3 +117,5 @@ python -m unittest discover -s tests -q
 See [R5 cap methodology](research/R5_CAPS_METHODS.md) and R5_CAPS_*.json; complete origination ceiling source is synthetic, caps are conditional and no live financial authorization or proof of completeness. R0–R4 review gates unchanged.
 
 R5.5–R5.6: [population completeness and common-source failure](research/R5_DOMAINS_METHODS.md).
+
+R5.7–R5.8: [finite topology stress and bounded refinement](research/R5_TOPOLOGY_METHODS.md); exact finite candidate set, conditional cap optimization.

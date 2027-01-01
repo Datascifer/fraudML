@@ -1,7 +1,7 @@
 # Evidence-Conditioned Solvency Verification and Systemic Financial Stress
 ## ATLAS: An empirical case study of verifiable high-autonomy systems
 
-**Working manuscript v0.14 — aggregate comparison proof, independent-seed pilot, exact network scenarios and source-limited historical case; confirmatory gate on hold**
+**Working manuscript v0.15 — aggregate comparison proof, independent-seed pilot, exact network scenarios and source-limited historical case; confirmatory gate on hold**
 
 ### Abstract (provisional)
 
@@ -142,3 +142,7 @@ Reuse 3,840 matched fixed-topology views on the two overlapping panels. Under ho
 ### 17. Preparatory R5.5–R5.6: evidence population and correlated provenance
 
 Three distinct scoped signers are assigned to two declared upstream domains (A contains two signers); a separately declared population witness signs only expected obligation IDs. Exact inventory quorum by signer count, domain count, and both with ID-anchor checks isolates data provenance from authentication. On 64 mixed and 16 overlapping clean development networks with ten controlled source scenarios, A-only omission yields incomplete signed inventory admission in all 80 signer-quorum networks (only 11 cap vectors cover latent obligations); distinct-domain or anchored quorum blocks this. B outage demonstrates coverage cost. Hidden shared omission across A/B passes both unanchored quorums, but honest ID witness blocks; hidden shared amount understatement passes all methods. In clean four-missing with hidden amount understatement, 88/96 conditional loss intervals miss truth and 58 false at-most directions occur at illustrative $120k; if the scope witness shares omission, all policies admit incomplete inventory. FSB third-party dependency toolkit and W3C PROV predate this study. Declared domains and ID scope are conditional, not guaranteed independent data or real completeness. See research/R5_DOMAINS_METHODS.md; no fresh pilot, independent review, private population proof or formal R5 closure.
+
+### 18. Preparatory R5.7–R5.8: finite topology stress and conditional optimization
+
+Exact enumeration of 42 four-node zero-diagonal exposure matrices with two equal-sized units per row and column plus prior dense comparator yields 43 explicit candidates, not the continuous feasible topology set. On 16 mixed and four overlapping clean development networks, old ring/dense span excludes candidate losses in 31/48 and 6/12 network-shock groups. Maximum full candidate spans $54,756.94/$18,243.80; honest anchored-cap evidence envelopes cover all lattice truths in 96/96 and 24/24 views but remain wide (median $2.36M/$476k). Prior network reconstruction and robust systemic risk literature precludes claiming novelty for topology uncertainty. Fixed-topology continuous aggregate-cap branch-and-bound bisects feasible intervals, maintains feasible witness B and certified upper U, and never discards a box with U>B. For 96 mixed/24 clean reused views, eight splits reduce median U-B from $97,648 to $5,655 and $268,176 to $9,146; gaps close in only 18/96 and 12/24 (including prior zero gaps). No improved witness observed. Exact conditional enclosure is not evidence accuracy, proof of full topology coverage or financial forecasting. See research/R5_TOPOLOGY_METHODS.md. R0–R4 gates unchanged, no fresh pilot or formal R5 closure.
