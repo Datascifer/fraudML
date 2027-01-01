@@ -22,3 +22,8 @@
 | 2027-01-01 | M11 | Draft integration complete; thesis finalization open | Manuscript v0.6, thesis and methods/network draft manuscripts; open M0/M5–M10 research gates. See thesis/COMPLETION_REVIEW.md. |
 
 Use Git add/commit and GitHub connected repository writes; local git fetch/pull verifies remote. No direct CLI authentication was available for Git push, so GitHub integration performed authenticated commits/ref updates instead. No forced updates, no paid cloud, no Supabase. Third-party data and derived restricted sidecar not committed; temporary storage only. A 12-case fully synthetic development example is committed; full core dataset regenerates from the source and manifest. No original unpublished parent paper distributed, only a newly drafted companion.
+
+
+### Post-M11 amendment — 2027-01-01 ET
+
+Research-only novelty resolution plan documented in research/NOVELTY_RESOLUTION.md; five priority claims retired, three candidate contributions held for further review and empirical testing. Protocol and thesis amended prospectively, working manuscript v0.7. No new pilot, confirmatory data, licensing change, or claim of completed novelty review. R0–R6 gates remain open.

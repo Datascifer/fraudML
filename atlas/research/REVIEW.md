@@ -68,3 +68,8 @@ No copied text or source PDFs are distributed. Exact definitions, comparable evi
 ### M5–M9 focused technical update — 2027-01-01
 
 Checked primary [RFC 9496](https://www.rfc-editor.org/rfc/rfc9496.html) for prime-order Ristretto255, Cramer, Damgård and Schoenmakers' [1994 OR proof construction](https://people.csail.mit.edu/rivest/voting/papers/CramerDamgardSchoenmakers-ProofsOfPartialKnowledge.pdf), the existing Eisenberg–Noe clearing paper, Federal Reserve retrospective and Circle/joint-agency release. These support use of existing proof and clearing mechanisms and distinguish historical impairment from temporary access risk. No novel cryptographic primitive or causal inference. M0 exhaustive/full-text screening and second-reader gate remains open; this targeted update is not a PRISMA-complete review. The pilot exposes coverage limitations that must be resolved independently of novelty. No unsupported favorable claim of H1 established.
+
+
+### Post-M11 novelty resolution (2027-01-01)
+
+See [NOVELTY_RESOLUTION.md](NOVELTY_RESOLUTION.md) for the targeted competitive update, three candidate claims, five retired priority claims, source-level limitations and systematic review completion gates. The closest published predecessor, Hastings et al., explicitly identifies financial input truthfulness as an unresolved limitation and suggests consistency checks; this supports investigating the problem, not claiming priority. The general risk–coverage tradeoff is established in selective prediction. BIS Project Atlas is distinct from this internal research codename. No new exhaustive database screen or independent adjudication claimed.

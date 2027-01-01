@@ -43,3 +43,8 @@ The current contribution is a reproducible partial research implementation and h
 - [M2 data card](../benchmark/DATA_CARD.md), [M3 mathematics](../constraints/FRAMEWORK.md), [M4 evidence model](../evidence/RECONCILIATION.md).
 - [M5 proof profile](../experiments/M5_PROOF.md), [M6–M7 design review](../experiments/M6_M7_DESIGN_REVIEW.md), [M8 methods](../experiments/M8_NETWORK.md), [M9 historical sources](../experiments/M9_HISTORY.md).
 - Reference records and access limitations are in the linked documents. No full bibliographic audit or final submission claim.
+
+
+### Post-M11 research amendment (prospective; not registered)
+
+The revised thesis will investigate the impact of financial evidence defects on verified constraints and systemic stress assessments, and the conditions under which reconciliation improves assurance without excessive coverage cost. Five unsupported priority claims are retired while their mechanisms remain baselines. N6–N8 (benchmark, evidence impact, integrated assessment) lack conclusive novelty adjudication; see [the resolution plan](../research/NOVELTY_RESOLUTION.md). No affirmative candidate claim is required for a valid study. Preserve all existing results and do not claim confirmatory superiority. ATLAS remains an internal codename pending distinct publication naming; the BIS Project Atlas is separate.

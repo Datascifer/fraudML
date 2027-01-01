@@ -1,0 +1,60 @@
+# Novelty resolution and post-M11 research plan
+
+Decision date: 2027-01-01 ET. Status: prospective research plan, not preregistration or completed systematic review. ATLAS is the internal codename of the empirical case study, distinct from the BIS project. Retain all existing data, negative results and reproducibility artifacts. No research release, production deployment, paid access or live financial operation is authorized by this plan.
+
+## Disposition of claims
+
+| ID | Claim | Status and action |
+|---|---|---|
+| N1 | First cryptographic proof of solvency | Retired; Provisions (2015), DAPOL+, Xiezhi. Use as prior art. |
+| N2 | First confidential financial risk assessment | Retired; Szydlo (FC 2005), Abbe et al. (2012). |
+| N3 | First privacy-preserving systemic stress test | Retired; DStress (2017), Hastings et al. (2023). |
+| N4 | First TradFi–DeFi contagion analysis | Retired; Federal Reserve's 2024 and 2025 stablecoin research. |
+| N5 | First financial use of zero-knowledge proofs | Retired; Szydlo, Provisions, BIS Mandala. |
+| N6 | Novel evidence-conditioned financial verification benchmark | Candidate; compare tasks, evidence regimes, ground truth, baselines, metrics, code and licenses against existing benchmarks. |
+| N7 | Quantitative analysis of unreliable evidence on verified systemic risk | Candidate; verify directly comparable input-corruption and network-uncertainty studies; evaluate jointly against exact synthetic truth. |
+| N8 | Integrated evaluation of verification, reconciliation, abstention and contagion | Candidate; compare existing integrated frameworks and demonstrate incremental value through controlled ablation, or narrow/retire the claim. |
+
+Retiring priority claims does not discard the research methods. Lack of an identified exact match is not proof of novelty. A negative result, replication or well-characterized integration is publishable in principle but is not automatically a novel research contribution.
+
+## Source-grounded refinement
+
+Existing M0 evidence remains authoritative for its original screen. Additional targeted precedents (not counted as new systematic-screen records):
+
+- Szydlo (2005), [Risk Assurance for Hedge Funds Using Zero Knowledge Proofs](https://doi.org/10.1007/11507840_16), FC 2005, pp. 156–171. Publisher abstract establishes confidential portfolio risk assertions, including hypothetical scenarios.
+- Abbe, Khandani and Lo (2012), [Privacy-Preserving Methods for Sharing Financial Risk Exposures](https://doi.org/10.1257/aer.102.3.65).
+- Dagher et al. (2015), [Provisions](https://doi.org/10.1145/2810103.2813674).
+- Papadimitriou, Narayan and Haeberlen (2017), [DStress](https://haeberlen.cis.upenn.edu/papers/dstress-eurosys2017.pdf). Distributed confidential graph analysis applied to systemic risk; distinguish differential privacy from ZK and MPC.
+- Hastings, Hemenway Falk and Tsoukalas (2023), [Privacy-Preserving Network Analytics](https://doi.org/10.1287/mnsc.2022.4582), [author manuscript](https://open.bu.edu/bitstream/2144/46155/2/ppna-1.pdf), §6.3 explicitly identifies incorrect input truthfulness as an unresolved limitation. It proposes bilateral consistency checks as a possible extension; do not claim invention of this idea. Maliciously secure MPC is not evidence that financial input statements describe the real world.
+- BIS [Project Atlas](https://www.bis.org/project/atlas) (2023) and [Pyxtrial](https://www.bis.org/project/pyxtrial) (2024) overlap with data vetting and stablecoin reserve monitoring respectively; [Mandala](https://www.bis.org/project/mandala) overlaps with privacy-preserving policy proofs. BIS Atlas is a separate project; public renaming should be checked and approved before publication. Use descriptive paper title, not a new unverified brand.
+- El-Yaniv and Wiener (2010), [On the Foundations of Noise-free Selective Classification](https://jmlr.org/papers/v11/el-yaniv10a.html); Geifman and El-Yaniv (2019), [SelectiveNet](https://proceedings.mlr.press/v97/geifman19a.html). Risk–coverage and abstention are established concepts, not a new algorithm here.
+- Federal Reserve (2025), [In the Shadow of Bank Runs](https://www.federalreserve.gov/econres/notes/feds-notes/in-the-shadow-of-bank-run-lessons-from-the-silicon-valley-bank-failure-and-its-impact-on-stablecoins-20251217.html), already analyzes SVB–USDC–DAI links, validating motivation but not forecasting or new causal evidence.
+- PCAOB Office of the Investor Advocate (2023), [PoR advisory](https://pcaobus.org/resources/information-for-investors/investor-advisories/investor-advisory-exercise-caution-with-third-party-verification-proof-of-reserve-reports), notes limitations of PoR reports; not a board rule and not a substitute for legal interpretation.
+- Zbudila et al. (2026), [Privacy-Preserving Systemic Portfolio Analysis and Repair](https://eprint.iacr.org/2026/2879), preprint; abstract indexed by [IACR mirror](https://eprint.iacr.asia/2026/2879) and [COSIC](https://cosicdatabase.esat.kuleuven.be/). Direct primary archive retrieval failed in competitive review; full text adjudication pending.
+- Commercial documentation: [FNA](https://fna.fi/products/ilo/payment-systems/), [MSCI RiskMetrics](https://www.msci.com/data-and-analytics/risk-management-solutions/riskmetrics-riskmanager), [Chainlink PoR](https://chain.link/proof-of-reserve), [Chaos Labs Aave methodology](https://chaoslabs.xyz/resources/chaos_aave_risk_param_methodology.pdf), [Summa](https://summa.gitbook.io/summa). Public capability descriptions are not independent audits and absence of documentation is not proof of absence.
+
+## Revised question
+
+How do incomplete, conflicting or adversarial financial disclosures affect the reliability of cryptographically checked financial constraints and associated systemic stress assessments, and under what conditions can independent evidence reconciliation reduce erroneous or unsupported assurance without unacceptable coverage loss?
+
+## Closure roadmap (post-M11 gates, not additive claims of completion)
+
+| Gate | Work / acceptance evidence | Dependencies |
+|---|---|---|
+| R0 — novelty adjudication | Finish retained full-text extraction, supplement Crossref with ACM DL / IEEE Xplore / EconLit or RePEc / SSRN / IACR and arXiv plus backward/forward citation chaining. Record exact query, filters, date, retrieval, duplicates, full-text access, exclusions and independent second reviewer disagreements. Search evidence-conditioned benchmarks, secure stress testing, PoL omissions, source reconciliation, adversarial inputs, selective assurance, and cross-market contagion. Update N6–N8 comparison with closest work and scope of claims. | Existing M0, public source access and external reviewer |
+| R1 — common evidence reference | Specify scoped truth, material omission rules, source independence, confidence/coverage regime by external evidence reference before running methods. Preserve unknown bounds and ambiguous labels. Add conflict/missing/collusion and indistinguishability tests. | R0 input definitions; M2–M4 |
+| R2 — proof and benchmark | Build or narrow row-to-aggregate proof linkage, bind source roots, semantics, timing and policy. Benchmark arithmetic-only, signed, self-report proof, reconciled proof and matched coverage baselines; stronger prior-art methods where feasible. Evaluate reproducibility and leakage, not just proof size. | R1, M5 |
+| R3 — prospective design and fresh pilot | Precommit a new disjoint pilot root; use clean reliable-evidence directional coverage and separate appropriate abstention on unavailable/conflicting sources. Report all-regime coverage and false/unsupported outcomes; sample-size/power justification accounting for paired clusters and joint gates. Never reuse earlier pilot as confirmation. | R0–R2 |
+| R4 — confirmatory experiment | Independent preregistration and frozen code, labels, margins, weighting, decision rule and holdout commitment before generation/inspection; report all hypotheses and failures. | R3 plus independent review |
+| R5 — propagate evidence uncertainty | Couple the reconciled input intervals/feasible network sets to exact clearing, evaluate outside shortfall error and bound coverage/width against hidden network truth; compare identical topologies and matched scenario perturbations to clean reference, self-report, and reconciliation with/without proofs. For unbounded uncertainty do not invent a finite upper bound; no calibration claim without identified data. Historical replication only when authorized source access exists. | R1–R4, M8–M9 |
+| R6 — external reproduction and manuscript | Independently reproduce permitted artifacts, verify limitations and licensing, close or reclassify each N6–N8 claim against literature and experimental outcomes. Record a defensible negative finding if hypotheses fail. Complete thesis draft review; no production or publication claim. | R0–R5, M10–M11 |
+
+### Candidate-specific decision criteria
+
+N6: demonstrate added benchmark capability compared to nearest published artifacts (e.g. same hidden economic truth across matched evidence views, common support labels, omitted obligations, independent corroboration and reproducible abstention metrics), with versioned dataset card and leakage checks. If equivalent work exists, position as replication/extension.
+N7: independently perturb evidence quality while holding economic truth and structural scenario fixed. Evaluate paired false/unsupported assurance, decision coverage, outside shortfall point error or identified interval coverage/width; separate evidence quality, model misspecification and topology uncertainty. No real crisis prediction or empirical frequency claim.
+N8: compare matched methods, isolate reconciliation, proof, abstention policy and network uncertainty components; require a meaningful incremental measurement, failure analysis or formally characterized boundary. Do not imply proof of clearing or private network computation until implemented and validated.
+
+### Preserve the negative pilot and statistical gate
+
+Original pilot: 32 independent seed clusters, 128 views per method; false favorable counts 5 vs 1, favorable counts 50 vs 4, directional counts 73 vs 8, clean directional coverage 32/32 vs 6/32. Economic false proportion conditional on favorable was 5/50 vs 1/4; descriptive only and very sparse. The original -10 percentage-point clean coverage margin is structurally unattainable for the pilot's 11 mandatory missing-source cases (maximum 21/32), and the old pilot does not establish comparative accuracy. No confirmatory root exists. Do not reinterpret the observed pilot as a preregistered test, relax a threshold after seeing the pilot without documenting and independently registering a prospective amendment, or silently drop missing-source cases. Exact endpoints, labels, margins and sample size remain unregistered pending R0–R3. No confirmatory experiment now.
