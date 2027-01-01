@@ -1,0 +1,25 @@
+# ATLAS research roadmap
+
+Adaptive Trust, Liquidity and Systemic Risk Analytics. This project is the primary empirical financial case study of the author's May 2026 verifiable high-autonomy systems framework. It is a research implementation, with no live financial execution or regulatory certification.
+
+| Milestone | Indicative weeks | Deliverable and closure evidence | Dependency |
+|---|---:|---|---|
+| M0 | 1–3 | Search strategy, screened literature, competing-work matrix, bounded novelty statement, research protocol and threat model | Parent manuscript |
+| M1 | 4–5 | Frozen source scope, acquisition, checksums, coverage, preprocessing, licenses, validation and exceptions | M0 and access audit |
+| M2 | 6–9 | ATLAS-Bench synthetic double-entry ledger, hidden truth, fixtures, dataset card, leakage-safe partitions | M1 |
+| M3 | 10–13 | Exact accounting, reserve/equity/liquidity predicates, uncertainty bounds, reference solver and property tests | M2 |
+| M4 | 14–17 | Independent evidence reconciliation, epoch binding, decision states, witness, escalation and challenge | M3 |
+| M5 | 18–22 | Real zero-knowledge proof for selected financial predicates, independent verifier, bounded arithmetic, actual measurements | M4 |
+| M6 | 23–24 | Pilot, sample-size justification, statistical and experimental preregistration | M3–M5 |
+| M7 | 25–29 | Frozen confirmatory comparisons, coverage-error frontier, security and overhead, confidence intervals, ablation | M6 |
+| M8 | 30–33 | Eisenberg–Noe baseline, sparse/dense uncertainty, checked clearing, stress scenarios, selected proof | M3,M5,M7 |
+| M9 | 34–37 | SVB–USDC–DAI retrospective case, event timeline, no-link/coupled sensitivity and observed vs assumed inventory | M1,M8 |
+| M10 | 38–41 | Independent reproduction, release manifests and reproducibility package | M7–M9 |
+| M11 | 42–45 | Thesis integration and methods/benchmark and network-risk manuscripts | M10 |
+| M12 | Later | Individually scoped MPC, forecasting, JEPA, post-quantum archival signatures, Delta authorization, cross-domain studies | Core results |
+
+The core studies are financial verification and historical evidence, not autonomous trading. No Supabase, paid data, cloud queries, financial accounts or live actions are necessary for M0/M1. Raw/derived third-party records stay outside Git, with source-specific terms and reproducible retrieval; commit only code, manifests and permitted documentation. Research milestones close according to measured criteria and recorded exceptions, not the calendar.
+
+Initial scope: US commercial bank quarter data 2019–2024, Treasury yields 2019–2024, SVB banking/holding-company disclosures, Circle reports Feb–Mar 2023, historical Ethereum March 6–17 2023 UTC (blocks/logs/token transfers/transactions), USDC/DAI daily market/supply data, PSM public documentation and retrospective reports. Use verified canonical chain/token identity and separate observed versus assumed inputs. Unknown liabilities remain explicitly unobserved.
+
+Status at kickoff: preliminary proposal and access probes completed in the preceding research conversation. M0/M1 work authorized. M2 onward are planned, not completed.
