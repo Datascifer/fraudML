@@ -1,0 +1,33 @@
+{
+  "cap_modes": {
+    "honest": [
+      1,
+      1
+    ],
+    "signed_understated": [
+      3,
+      4
+    ]
+  },
+  "confirmatory": false,
+  "fresh_pilot": false,
+  "limitations": [
+    "cap source derived from full synthetic opening contract inventory, not actual separate independently collected institution data",
+    "same reused overlapping panels as R5 multi-node; not independent observations",
+    "fixed nominal internal network, disjoint cap groups plus total, no general overlapping constraints",
+    "conditional outer bound and feasible witness gap, not certified global optimum unless gap zero",
+    "validly signed caps can be wrong, and honest cap cannot repair corrupt resource or existing liability intervals",
+    "scope includes all synthetic benchmark outside liabilities only; no assertion of legal limits or live completeness",
+    "public test key, no ZK, no secrecy or live authorization"
+  ],
+  "panel_files": {
+    "clean_only": "R5_CAPS_CLEAN_ONLY.json",
+    "mixed_strata": "R5_CAPS_MIXED_STRATA.json"
+  },
+  "seed_clusters": 64,
+  "status": "reused_development_only",
+  "thresholds_cents": [
+    0,
+    12000000
+  ]
+}

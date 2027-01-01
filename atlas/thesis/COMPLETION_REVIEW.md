@@ -33,3 +33,7 @@ The main contribution is a bounded empirical framework that distinguishes comput
 ### R5 additional development review — 2027-01-01 ET
 
 Multi-node rehearsal with matched economic states and two overlapping panels reveals the whole-network effect of invalid issuer scope and the inadequacy of merely counting finite intervals. Preserve the adverse coverage/utility finding; investigate independently substantiated aggregate caps and authorization scope without changing M4. No R3 fresh pilot, R4 confirmation or formal R5 completion. External second-reader, reference/security review and preregistration remain essential. See ../research/R5_MULTINODE_METHODS.md.
+
+### R5 conditional cap development — 2027-01-01 ET
+
+Reconciled input caps from simulated full origination inventory yield bounded loss but require conditional source scope. Validly signed false caps can make even exact constrained bounds wrong. Retain negative utility result, scope annotation, witness gap and cap conflict abstention. Next investigate completeness and correlated source failure with independent review; no formal R5/R6 closure or R3/R4 gate bypass.

@@ -44,3 +44,6 @@ Research-only novelty resolution plan documented in research/NOVELTY_RESOLUTION.
 
 | 2027-01-01 | R5 multi-node | Preparatory only; formal R5 gate open | 64 mixed and 16 overlapping clean-only networks, 3,840 known-topology and 1,920 two-topology views; 121 local tests passed; all references contain model truth. Mixed context blocks finite strict/role-local upper; corruption threshold diagnostics. R5_MULTINODE_METHODS.md. |
 | 2027-01-01 | Manuscript | Working draft v0.12 | Joint evidence failure, conditional threshold, non-identification, negative usability finding. R0–R4 gates unchanged. |
+
+| 2027-01-01 | R5 coupled caps | Preparatory only; formal gate open | 3,840 reused scenario views; truthful synthetic caps give finite role-local intervals throughout, 0 observed truth misses; false signed cap stress reveals economic misses and conflict. Exact constrained outer bounds and witness gap; 130 local tests. See R5_CAPS_METHODS.md. |
+| 2027-01-01 | Manuscript | Working draft v0.13 | Coupled bounds, cap attestation threat model and negative outcome on threshold utility; no new pilot/confirmation. |

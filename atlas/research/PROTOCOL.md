@@ -105,3 +105,7 @@ Development-only model overlay on previously exposed 768 cases: fixed nominal to
 ## R5 multi-institution development extension (unregistered)
 
 R5_MULTINODE_METHODS.md extends conditional outside-loss evaluation to four uncertain nodes with nested/rotated joint evidence defects, matched economic states, two overlapping panels and three shocks. Secondary illustrative threshold decisions at zero and $120,000 distinguish unavailable, above, at most and indeterminate. Threshold and design not inferential or preregistered; no new data or modification of primary R3/R4 endpoints. The all-trusted mixed panel reveals a structural issuer-context bottleneck; retained as negative result. No change to M4 authorization or independent-review gates.
+
+## R5 conditional coupled cap development (unregistered)
+
+R5_CAPS_METHODS.md adds global/disjoint-group liability ceilings, exact coordinate/max-total projection, a safe aggregate loss upper and a feasible witness gap. Complete synthetic origination inventory supplies conditional issuer-free cap statements with pinned role/scope/epoch; signed understatement stress 75%, absence and invalid caps distinct. Reuses prior 3,840 fixed-topology views, same illustrative thresholds; no fresh pilot, confirmatory change, modified M4 or legal cap assumption. Independent validation of source scope, feasibility and utility remains required.
