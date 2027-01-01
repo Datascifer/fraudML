@@ -1,0 +1,59 @@
+{
+  "adversarial_rejections": {
+    "A_only_false_agreement": "rejected",
+    "changed_dependency_graph": "rejected",
+    "changed_direction": "rejected",
+    "declared_anchor_shared": "rejected",
+    "declared_shared": "rejected",
+    "declared_unknown": "rejected",
+    "different_threshold": "rejected",
+    "false_loss": "rejected",
+    "missing_anchor": "rejected",
+    "noncanonical_rational": "rejected",
+    "replayed_epoch": "rejected",
+    "replayed_policy": "rejected",
+    "role_substitution": "rejected",
+    "signed_duplicate_id": "rejected",
+    "signed_expired": "rejected",
+    "signed_negative": "rejected",
+    "source_mutation": "rejected",
+    "source_signature": "rejected",
+    "tampered_binding": "rejected",
+    "tampered_opening": "rejected",
+    "tampered_proof": "rejected",
+    "unknown_role": "rejected",
+    "valid_but_wrong_aggregate_proof": "rejected",
+    "wrong_payment": "rejected",
+    "wrong_population": "rejected",
+    "wrong_reviewer": "rejected",
+    "wrong_row_digest": "rejected"
+  },
+  "development_only": true,
+  "fractional_loss_threshold_checks": {
+    "3": "ADVERSE",
+    "4": "FAVORABLE"
+  },
+  "hidden_shared_fault_negative_control": {
+    "authorized_link_accepted": true,
+    "declared_graph": "separate",
+    "reported_loss": [
+      0,
+      1
+    ],
+    "row_ids_equal": true,
+    "true_modeled_loss": [
+      5,
+      1
+    ]
+  },
+  "honest_link_valid": true,
+  "limitations": [
+    "authorized reader sees rows, payment witness and blinders",
+    "public proof covers integer ceil(loss) <= threshold comparison, not clearing",
+    "honesty/completeness of source data and declared graph unproved",
+    "synthetic fixture keys; not production"
+  ],
+  "rejection_count": 27,
+  "single_local_liar_honest_group_valid": true,
+  "valid_public_wrong_aggregate_proof_rejected_by_authorized_link": true
+}

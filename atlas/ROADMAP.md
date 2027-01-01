@@ -48,3 +48,5 @@ R5.7–R5.8 preparatory: exact finite 43-topology comparator and fixed-topology 
 R5.9 preparatory: nine matched procedures on six source scenarios and finite topology set, alongside existing R2 aggregate proof diagnostic on same node cases. Development extension R5.5–R5.9 implemented; **formal R5 remains open** pending R0–R4 and independent review. R6 external replication/closure next only after gates.
 
 R5.10–R5.11 preparatory: compatible-world identification, counterworld certificates, declared multi-parent common-failure graph. R5.12 restricted record-to-risk linkage next; all scientific gates remain open.
+
+R5.12–R5.13 preparatory: signed record-to-clearing receipt, exact authorized replay, existing aggregate threshold proof linkage, adversarial controls. Fully private end-to-end proof and independent review open.
