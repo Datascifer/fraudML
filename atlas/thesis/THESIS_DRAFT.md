@@ -78,3 +78,5 @@ Disjoint-group and total outside caps constrain feasible liabilities; exact proj
 Signed inventory with pinned upstream domains and ID anchor; known shared omission prevented by domain/anchor gate; hidden shared amount and anchor corruption survive. Synthetic only, no proof of completeness or independent review. See research/R5_DOMAINS_METHODS.md.
 
 Preparatory R5.7–R5.8 test topology candidate coverage and conditional numerical uncertainty separately from evidence integrity. Finite grid, overlapping reused data and positive residual gaps limit generalization. Manuscript §18 and R5_TOPOLOGY_METHODS.md.
+
+R5.9 integrates signed evidence, distinct declared failure domains, population-scope witness, conditional bounds, abstention and finite candidate-set stress. False anchored bounds and valid aggregate proofs on incomplete evidence illustrate the parent framework's distinction between execution/integrity and semantic/governance claims. See manuscript §19. External review and confirmatory study remain required.

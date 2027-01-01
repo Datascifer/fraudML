@@ -44,3 +44,5 @@ R5 coupled cap preparation (2027-01-01 ET): exact projected caps/max-total and s
 R5.5–R5.6 preparation: combined inventory scope and declared-domain quorum stress; source lineage assumptions and correlated failures explicit. See research/R5_DOMAINS_METHODS.md. No formal closure.
 
 R5.7–R5.8 preparatory: exact finite 43-topology comparator and fixed-topology aggregate-cap refinement with explicit optimization gap. No continuous-topology or external validation claim.
+
+R5.9 preparatory: nine matched procedures on six source scenarios and finite topology set, alongside existing R2 aggregate proof diagnostic on same node cases. Development extension R5.5–R5.9 implemented; **formal R5 remains open** pending R0–R4 and independent review. R6 external replication/closure next only after gates.
