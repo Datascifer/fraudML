@@ -1,0 +1,82 @@
+{
+  "grid": [
+    {
+      "assumed_cluster_sd": 0.05,
+      "assumed_effect_from_null_boundary": 0.02,
+      "illustrative_clusters_per_component": 54,
+      "implied_normal_approx_component_power": 0.902259494591412
+    },
+    {
+      "assumed_cluster_sd": 0.05,
+      "assumed_effect_from_null_boundary": 0.05,
+      "illustrative_clusters_per_component": 9,
+      "implied_normal_approx_component_power": 0.9123145367502967
+    },
+    {
+      "assumed_cluster_sd": 0.05,
+      "assumed_effect_from_null_boundary": 0.1,
+      "illustrative_clusters_per_component": 3,
+      "implied_normal_approx_component_power": 0.9655631977150569
+    },
+    {
+      "assumed_cluster_sd": 0.1,
+      "assumed_effect_from_null_boundary": 0.02,
+      "illustrative_clusters_per_component": 215,
+      "implied_normal_approx_component_power": 0.9010786294486617
+    },
+    {
+      "assumed_cluster_sd": 0.1,
+      "assumed_effect_from_null_boundary": 0.05,
+      "illustrative_clusters_per_component": 35,
+      "implied_normal_approx_component_power": 0.9054399044124041
+    },
+    {
+      "assumed_cluster_sd": 0.1,
+      "assumed_effect_from_null_boundary": 0.1,
+      "illustrative_clusters_per_component": 9,
+      "implied_normal_approx_component_power": 0.9123145367502967
+    },
+    {
+      "assumed_cluster_sd": 0.2,
+      "assumed_effect_from_null_boundary": 0.02,
+      "illustrative_clusters_per_component": 857,
+      "implied_normal_approx_component_power": 0.9001843317653233
+    },
+    {
+      "assumed_cluster_sd": 0.2,
+      "assumed_effect_from_null_boundary": 0.05,
+      "illustrative_clusters_per_component": 138,
+      "implied_normal_approx_component_power": 0.9018182077118546
+    },
+    {
+      "assumed_cluster_sd": 0.2,
+      "assumed_effect_from_null_boundary": 0.1,
+      "illustrative_clusters_per_component": 35,
+      "implied_normal_approx_component_power": 0.9054399044124041
+    }
+  ],
+  "illustrative_component_power": 0.9,
+  "illustrative_one_sided_alpha": 0.05,
+  "limitations": "Normal approximation with assumed cluster mean SD and distances from null boundaries; not power for conditional ratio outcomes; no finite-sample or calibration uncertainty correction. No recommended sample size. Fresh disjoint pilot and approved effect, margin, estimand and joint-gate simulation needed.",
+  "pilot_used": false,
+  "sample_size_selected": false,
+  "status": "hypothetical_planning_only",
+  "two_component_example": {
+    "assumptions": [
+      [
+        0.1,
+        0.05
+      ],
+      [
+        0.2,
+        0.05
+      ]
+    ],
+    "clusters": 138,
+    "marginal_powers": [
+      0.9999882538039035,
+      0.9018182077118546
+    ],
+    "union_bound_joint_power": 0.9018064615157582
+  }
+}

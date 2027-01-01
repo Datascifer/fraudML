@@ -24,3 +24,7 @@ Define per-seed paired cluster differences d_j = (1/12) sum_i [U_A(i)-U_B(i)], s
 3. Independently review protocol changes and precommit new pilot root before sampling; use seed domain disjoint from prior development and prior pilot. No hidden root is generated now.
 4. Assess pilot adequacy and cluster power; document negative results and design changes before independent preregistration. Freeze code/hash, metrics, sampling rules, holdout root commitment, exclusions and stop rules.
 5. Do not run confirmation until reviewed and registered. If feasible coverage cannot be achieved, report the negative result and reconsider architecture rather than choosing a convenient endpoint.
+
+### R3 development implementation and review packet
+
+See [R3_PROTOCOL_REVIEW.md](R3_PROTOCOL_REVIEW.md), R3_DEVELOPMENT_DIAGNOSTICS.json and R3_HYPOTHETICAL_POWER.json. Scores/cutoffs trained without truth labels on 32 already exposed clusters and applied unchanged on 32 other already exposed clusters; actual coverages vary. An experimental reconciliation-priority ranking loosens the decision gate and must not be treated as a certified conclusion. All matched strata retained; paired cluster resampling only diagnostic. No sample size/target/margin selected; no fresh pilot, no root or registration. Independent review checklists remain open.
