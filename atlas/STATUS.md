@@ -1,0 +1,38 @@
+# Milestone log
+
+| Date (ET) | Milestone | State | Evidence |
+|---|---|---|---|
+| 2026-12-31 | Roadmap | Complete | ROADMAP.md; branch created in fraudML; initial GitHub roadmap commit 83ba98b. |
+| 2026-12-31 | M0 rapid review and protocol | First-pass design complete; exhaustive systematic review open | 120 unique DOI records screened, 44 retained and 3 initially included abstracts; 22 supplementary abstracts screened, 6 PDFs retrieved and section-inspected, Xiezhi institutional thesis PDF checked; targeted evidence register only. Protocol v1.0, candidate gap revised; outstanding full-text and second-reader steps before M6. GitHub commit 9683879. |
+| 2026-12-31 | M1 core public data | Acquisition, preprocessing and scoped validation complete | 111/111 source hashes verified; 48/48 Ethereum objects, 24+24 bank quarters, scoped market and disclosure data; 1,548,473 exact ERC-20 events linked; 7 unit tests passed. See reports/VALIDATION.md and source_inventory.json. Revised scope excludes DefiLlama due to terms. |
+| 2026-12-31 | Manuscript | Working draft v0.2 | Methods, related work and measured acquisition QA only. No confirmatory outcomes or claims of first-ever mechanism. |
+| 2026-12-31 | M2 ATLAS-Bench | Development benchmark complete | 64 seeds, 256 unique ledgers, 768 paired views, 6,400 balanced posting lines; 6,144 development stress cases checked, repeat artifact digests equal; 30 tests passed. |
+| 2026-12-31 | M2 optional market sidecar | Complete, noncommercial research-only | Coin Metrics source hashes match M1; 4,061 observed + 8,122 synthetic = 12,183; local restricted payloads outside Git, public structural QA only. |
+| 2026-12-31 | Manuscript update | Working draft v0.3 | M2 methods and development QA, distinct optional market dataset; no H1 results. |
+| 2026-12-31 | M3 financial constraint engine | Complete, conditional research arithmetic | 4 predicates, 31 daily prefix checks, 768 persisted/6,144 stress case views (overlapping), independent exact endpoint and truth reference, zero false directional verdicts for the trusted/missing fixtures; corrupt evidence remains unsafe (492 false favorable reserve signs of 2,048 deliberately admitted corrupt views). 53 tests passed. See constraints/M3_VALIDATION.md. |
+| 2026-12-31 | Manuscript update | Working draft v0.4 | M3 conditional bound proof and measured development QA; separate no-proof/no-authorization claims. |
+| 2027-01-01 | M4 evidence reconciliation | Complete within synthetic research scope | Ed25519 pinned role keys, exact matching, conditional claim gates, signed/replayed receipts and local signed witness challenge/supersession. 6,144 overlapping stress views; 492 to 20 corrupt false favorable reserve signs after gate, with large abstention tradeoff; 73 tests passed. See evidence/M4_VALIDATION.md. |
+| 2027-01-01 | Manuscript update | Working draft v0.5 | M4 conditional support, signature/receipt and witness methods; measured development QA with limitations. |
+| 2027-01-01 | M5 | Limited proof implemented; full record link open | Real Ristretto255 Pedersen/Schnorr OR aggregate range/sign proof; signed adapter mapping. See experiments/M5_PROOF.md. |
+| 2027-01-01 | M6 | Disjoint pilot complete; HOLD preregistration | Local root commitment before sampling, 32 clusters, 128 views; pilot false favorable 5 to 1, clean coverage 32/32 to 6/32. No H1. |
+| 2027-01-01 | M7 | Exploratory complete; confirmation NOT RUN | 32 development clusters /128 views, 11 to 1 false favorable; 85 development and 81 pilot proofs. No confirmation root. See experiments/M6_M7_DESIGN_REVIEW.md. |
+| 2027-01-01 | M8 | Restricted exact solver/scenario complete; full proof/network inference partial | 144 exact clearing scenarios and exhaustive subset comparison, selected aggregate proof only. |
+| 2027-01-01 | M9 | Source-limited retrospective partial | M1 daily count aggregate, Coin Metrics hashes + M2 blend reproduction, private observed-only market metrics, documented timeline and hypothetical network cases. |
+| 2027-01-01 | M10 | Fresh-archive local reproduction complete; external independent open | 84 tests, 166 study proofs repeated, exact count results and 144 clearing cases rechecked, 87 file hashes. See experiments/M10_REPRODUCTION.json. |
+| 2027-01-01 | M11 | Draft integration complete; thesis finalization open | Manuscript v0.6, thesis and methods/network draft manuscripts; open M0/M5–M10 research gates. See thesis/COMPLETION_REVIEW.md. |
+
+Use Git add/commit and GitHub connected repository writes; local git fetch/pull verifies remote. No direct CLI authentication was available for Git push, so GitHub integration performed authenticated commits/ref updates instead. No forced updates, no paid cloud, no Supabase. Third-party data and derived restricted sidecar not committed; temporary storage only. A 12-case fully synthetic development example is committed; full core dataset regenerates from the source and manifest. No original unpublished parent paper distributed, only a newly drafted companion.
+
+
+### Post-M11 amendment — 2027-01-01 ET
+
+Research-only novelty resolution plan documented in research/NOVELTY_RESOLUTION.md; five priority claims retired, three candidate contributions held for further review and empirical testing. Protocol and thesis amended prospectively, working manuscript v0.7. No new pilot, confirmatory data, licensing change, or claim of completed novelty review. R0–R6 gates remain open.
+
+| Date (ET) | Milestone | State | Evidence |
+|---|---|---|---|
+| 2027-01-01 | R0 | Partial, narrowed candidate claims | 20 supplemental queries, 95 result occurrences with provisional link/version grouping (not unique included papers); 44 old DOI/title queries reissued; 28 old-record open attempts; source-level comparison and explicit access gaps. See R0_ADJUDICATION.md. |
+| 2027-01-01 | R1 | Development reference implemented; independent review open | 768 existing views; trusted directional reference 157/256, missing/corrupt 0/256 each; zero incorrect directional reference labels. See R1_REFERENCE.md. |
+| 2027-01-01 | Manuscript | Working draft v0.8 | Revised prior-art boundaries, scope and preliminary common support reference; confirmatory HOLD. |
+| 2027-01-01 | R2 | Development implementation and matched comparisons complete; independent review open | 768 reused views; 499 valid proofs and authorized replay checks; 49 matched directions, 9 unsupported reconciled vs 37/31 ranked issuer/independent; 3 vs 1 economic error for reconciled vs ranked independent. No full private row linkage. See R2_COMPARATIVE_METHODS.md. |
+| 2027-01-01 | R3 | Design memo only; HOLD pilot | No new root; cluster-level prospective endpoint and power considerations; no frozen thresholds, margins or sample size. |
+| 2027-01-01 | Manuscript | Working draft v0.9 | Revised exploration, proof/aggregation boundary, matched coverage and limits, negative result preserved. |

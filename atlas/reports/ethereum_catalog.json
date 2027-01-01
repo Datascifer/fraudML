@@ -1,0 +1,242 @@
+[
+  {
+    "etag": "\"e3724e287a96df9f40b0f117b76e80b1\"",
+    "key": "v1.0/eth/blocks/date=2023-03-06/part-00000-509b1280-f459-4814-8b8f-eefd6673c20c-c000.snappy.parquet",
+    "size": 6152210
+  },
+  {
+    "etag": "\"fadc73c914edaad906b6b597912ab661\"",
+    "key": "v1.0/eth/blocks/date=2023-03-07/part-00000-b4cf1401-e8ae-478c-9c6d-72e7f6cbd1a2-c000.snappy.parquet",
+    "size": 6172151
+  },
+  {
+    "etag": "\"63c8140080b1b9c993cbeb2ff60e597a\"",
+    "key": "v1.0/eth/blocks/date=2023-03-08/part-00000-a6aa5b61-8b9c-4f1c-9c72-0464b3bf4c67-c000.snappy.parquet",
+    "size": 6183506
+  },
+  {
+    "etag": "\"074e9cfd7ea7e974f913c1db074f8a75\"",
+    "key": "v1.0/eth/blocks/date=2023-03-09/part-00000-72dbd9a6-8e35-42a4-8521-29e04968db1f-c000.snappy.parquet",
+    "size": 6189739
+  },
+  {
+    "etag": "\"ba3392719dbf1970eab4f6be388cbbdf\"",
+    "key": "v1.0/eth/blocks/date=2023-03-10/part-00000-1d60a82d-3b22-48e4-a036-b7d3815dbf70-c000.snappy.parquet",
+    "size": 6159620
+  },
+  {
+    "etag": "\"bd5ee84de1318562ad5629bf23829034\"",
+    "key": "v1.0/eth/blocks/date=2023-03-11/part-00000-0568bbd6-d6a2-4476-888b-223a47570610-c000.snappy.parquet",
+    "size": 6157286
+  },
+  {
+    "etag": "\"4694f0521dc4cd2bf404b3bfde556df1\"",
+    "key": "v1.0/eth/blocks/date=2023-03-12/part-00000-f896d346-fee4-4747-89be-2221f92a8238-c000.snappy.parquet",
+    "size": 6168293
+  },
+  {
+    "etag": "\"0da7a8533f1cbd1c61c557b268ccff97\"",
+    "key": "v1.0/eth/blocks/date=2023-03-13/part-00000-de87cb26-3d9e-4815-b5e9-b3b9c4ae4d03-c000.snappy.parquet",
+    "size": 6186785
+  },
+  {
+    "etag": "\"954cd76fbbc4ef036b6baf62d404cb8f\"",
+    "key": "v1.0/eth/blocks/date=2023-03-14/part-00000-729d3518-ab7b-4d83-9e3d-9b15479068e0-c000.snappy.parquet",
+    "size": 6199817
+  },
+  {
+    "etag": "\"d03efe6cbcdda22aa740f229f27e4306\"",
+    "key": "v1.0/eth/blocks/date=2023-03-15/part-00000-c8def1a5-50f8-421c-b51c-7ba56df2d17a-c000.snappy.parquet",
+    "size": 6153067
+  },
+  {
+    "etag": "\"bbc1f727f73779dd50aa0143c297a010\"",
+    "key": "v1.0/eth/blocks/date=2023-03-16/part-00000-e8bdf406-0d70-45b7-ab99-3986e53b5180-c000.snappy.parquet",
+    "size": 6179119
+  },
+  {
+    "etag": "\"7414f664e98a392f85b31065fec9d135\"",
+    "key": "v1.0/eth/blocks/date=2023-03-17/part-00000-f6490ef4-eb6a-4003-a730-1064aa517208-c000.snappy.parquet",
+    "size": 6179754
+  },
+  {
+    "etag": "\"f5088ea71aef54f66421b0793dc7d173-8\"",
+    "key": "v1.0/eth/logs/date=2023-03-06/part-00000-252e6889-1479-4f58-9034-287a225af5b1-c000.snappy.parquet",
+    "size": 474363412
+  },
+  {
+    "etag": "\"229bef59c4e9eca44835c96abc503c93-8\"",
+    "key": "v1.0/eth/logs/date=2023-03-07/part-00000-cb6334e9-5dfb-4ef9-b71e-11860d607806-c000.snappy.parquet",
+    "size": 473654817
+  },
+  {
+    "etag": "\"5480e07e728c82461ce4e830b34a7922-8\"",
+    "key": "v1.0/eth/logs/date=2023-03-08/part-00000-a7d9a015-4a37-4d6c-afe0-4efc3a0564b9-c000.snappy.parquet",
+    "size": 478972650
+  },
+  {
+    "etag": "\"7ee3e58ce87a66b13ad2e889dfc707da-8\"",
+    "key": "v1.0/eth/logs/date=2023-03-09/part-00000-4886168e-ddda-4ae5-b5a2-4d53c9222d0f-c000.snappy.parquet",
+    "size": 483333000
+  },
+  {
+    "etag": "\"3032aa8230462e69d7cdafed2fd3a1a1-8\"",
+    "key": "v1.0/eth/logs/date=2023-03-10/part-00000-3db9a2fa-65b9-45ee-a8cb-87b5d4367421-c000.snappy.parquet",
+    "size": 483744317
+  },
+  {
+    "etag": "\"2887db674685fc43249f1ff6de0311ef-7\"",
+    "key": "v1.0/eth/logs/date=2023-03-11/part-00000-8d623792-d01a-4e65-b662-a697ef1f774f-c000.snappy.parquet",
+    "size": 441997265
+  },
+  {
+    "etag": "\"1bc39054a889026d1a819d1f2a52e8c8-7\"",
+    "key": "v1.0/eth/logs/date=2023-03-12/part-00000-cb49afe7-4633-46bc-b528-686aa378eb2d-c000.snappy.parquet",
+    "size": 468120138
+  },
+  {
+    "etag": "\"9ce67d9d2464ed6ecbeae2fda39ded88-7\"",
+    "key": "v1.0/eth/logs/date=2023-03-13/part-00000-2b4d1fd8-2a91-4f4f-aeae-99a922dcc953-c000.snappy.parquet",
+    "size": 456668908
+  },
+  {
+    "etag": "\"e6ca74bfe612993ab21af1dc8007bea9-7\"",
+    "key": "v1.0/eth/logs/date=2023-03-14/part-00000-47978141-99cf-4e5c-9bc5-5c752ee86bcc-c000.snappy.parquet",
+    "size": 453809323
+  },
+  {
+    "etag": "\"502f94baa3df51f662953b164df35738-7\"",
+    "key": "v1.0/eth/logs/date=2023-03-15/part-00000-d7cfba04-13a0-45a8-89e1-f249707f4b9a-c000.snappy.parquet",
+    "size": 459706498
+  },
+  {
+    "etag": "\"dee08e8a3aea65c43eb31714232f8261-7\"",
+    "key": "v1.0/eth/logs/date=2023-03-16/part-00000-8cd72f5d-d043-463b-ac6f-7faa33a1a7b8-c000.snappy.parquet",
+    "size": 466567248
+  },
+  {
+    "etag": "\"27587a0c7831a7ecee6babc034d53737-7\"",
+    "key": "v1.0/eth/logs/date=2023-03-17/part-00000-1f21254d-d0cc-4c4e-b2e0-340956ebea38-c000.snappy.parquet",
+    "size": 455179038
+  },
+  {
+    "etag": "\"6e4d0c74f225ba10af10e0c3e8b1458f-2\"",
+    "key": "v1.0/eth/token_transfers/date=2023-03-06/part-00000-22d62234-9640-403f-8722-e46f7b16510d-c000.snappy.parquet",
+    "size": 109393834
+  },
+  {
+    "etag": "\"527d9af6696d0d4542bde77a44c3c342-2\"",
+    "key": "v1.0/eth/token_transfers/date=2023-03-07/part-00000-2fb8d055-e53e-47de-81fe-e1679c441fb7-c000.snappy.parquet",
+    "size": 109916734
+  },
+  {
+    "etag": "\"3392993c6f58d6c1c1639bf8987d64ad-2\"",
+    "key": "v1.0/eth/token_transfers/date=2023-03-08/part-00000-eeacbe2a-8dfb-4992-a4ca-9b4360163c80-c000.snappy.parquet",
+    "size": 111330334
+  },
+  {
+    "etag": "\"cf1b246d78691704dc1cd5f15d79af4c-2\"",
+    "key": "v1.0/eth/token_transfers/date=2023-03-09/part-00000-44d57673-5b15-4cd2-9763-c415bcdf10b5-c000.snappy.parquet",
+    "size": 111635743
+  },
+  {
+    "etag": "\"b077e726354b83614916fb1c2b23b150-2\"",
+    "key": "v1.0/eth/token_transfers/date=2023-03-10/part-00000-bb3ddced-8907-413a-a6cb-2f96c4115cd5-c000.snappy.parquet",
+    "size": 118603958
+  },
+  {
+    "etag": "\"cb8f2a25beb97ce461ece23c0955886c-2\"",
+    "key": "v1.0/eth/token_transfers/date=2023-03-11/part-00000-4e909e49-d66f-43ad-8ad2-1544a49f1b61-c000.snappy.parquet",
+    "size": 117588159
+  },
+  {
+    "etag": "\"a691fd977177fb5b81e40dc2c696ee1b-2\"",
+    "key": "v1.0/eth/token_transfers/date=2023-03-12/part-00000-f2382ba6-c95a-4051-aa7d-abb95dc6e653-c000.snappy.parquet",
+    "size": 106745784
+  },
+  {
+    "etag": "\"a0ff0cf43d36307ad344f8c472a1cb38-2\"",
+    "key": "v1.0/eth/token_transfers/date=2023-03-13/part-00000-745b003d-eefe-4ed7-b3e7-e73025d5b46e-c000.snappy.parquet",
+    "size": 116446081
+  },
+  {
+    "etag": "\"3a420977f5b3bad994467557f630647b-2\"",
+    "key": "v1.0/eth/token_transfers/date=2023-03-14/part-00000-d256bf47-1c2d-4384-af1b-4b625a7f15ae-c000.snappy.parquet",
+    "size": 114453348
+  },
+  {
+    "etag": "\"810acc027d00c005ad6b7d538144015f-2\"",
+    "key": "v1.0/eth/token_transfers/date=2023-03-15/part-00000-76f65d39-168c-41e2-8fd4-217b05be18fb-c000.snappy.parquet",
+    "size": 110980627
+  },
+  {
+    "etag": "\"58cf50ba6875aebf1f093e4f3423ca1b-2\"",
+    "key": "v1.0/eth/token_transfers/date=2023-03-16/part-00000-02b57cdd-7250-44b1-9efb-d1a2174a9cfe-c000.snappy.parquet",
+    "size": 114679274
+  },
+  {
+    "etag": "\"980f795a38d1197ce5daa71f9ecfe991-2\"",
+    "key": "v1.0/eth/token_transfers/date=2023-03-17/part-00000-339dc961-fc20-4aab-a8c4-b9e47a43713e-c000.snappy.parquet",
+    "size": 109924331
+  },
+  {
+    "etag": "\"7a9d5009bf430ec7fd01428a767f8d62-9\"",
+    "key": "v1.0/eth/transactions/date=2023-03-06/part-00000-90bc5fcc-660a-452c-a79d-a49d82e2968a-c000.snappy.parquet",
+    "size": 595030490
+  },
+  {
+    "etag": "\"87f34e539500ac383bc9eff93e26672e-10\"",
+    "key": "v1.0/eth/transactions/date=2023-03-07/part-00000-a02d6d30-ed19-4234-a45a-61d3ee4ce1df-c000.snappy.parquet",
+    "size": 620809484
+  },
+  {
+    "etag": "\"4c2832377a9fee35ec247a4cf3cdac4c-10\"",
+    "key": "v1.0/eth/transactions/date=2023-03-08/part-00000-ba6f08db-782f-4878-9d82-948fce490981-c000.snappy.parquet",
+    "size": 641979754
+  },
+  {
+    "etag": "\"7effac185d1f112ba5c254814c0a5db1-11\"",
+    "key": "v1.0/eth/transactions/date=2023-03-09/part-00000-869f3ab0-d9c4-41c8-b5c2-6188e5d906e0-c000.snappy.parquet",
+    "size": 675162347
+  },
+  {
+    "etag": "\"11f7899de1f4d410f2b47a5e48379f81-11\"",
+    "key": "v1.0/eth/transactions/date=2023-03-10/part-00000-4d07da0a-ce01-4b1c-b9a1-3fc976d33f85-c000.snappy.parquet",
+    "size": 689631122
+  },
+  {
+    "etag": "\"62b2691eeef34f49f483b3e2ed954d78-10\"",
+    "key": "v1.0/eth/transactions/date=2023-03-11/part-00000-a912a64a-33e1-48f9-bb52-a793c2e85631-c000.snappy.parquet",
+    "size": 607168482
+  },
+  {
+    "etag": "\"379d2b001d297bd0635b00ecb228eba4-9\"",
+    "key": "v1.0/eth/transactions/date=2023-03-12/part-00000-c1ab4613-695d-493c-b3a9-a93f0043fb7e-c000.snappy.parquet",
+    "size": 581544491
+  },
+  {
+    "etag": "\"d8d8065929cf6a7109f7395540363ef2-10\"",
+    "key": "v1.0/eth/transactions/date=2023-03-13/part-00000-a9b429be-93d6-4809-aabd-d8cb2c4ece04-c000.snappy.parquet",
+    "size": 660439277
+  },
+  {
+    "etag": "\"837bc8373fe53ea5845c87701205e84c-11\"",
+    "key": "v1.0/eth/transactions/date=2023-03-14/part-00000-f8f4d8fe-a040-4fb0-a6bd-26bfb365d43a-c000.snappy.parquet",
+    "size": 704413235
+  },
+  {
+    "etag": "\"3b3ddb1c8c5db37f4a4d5cd569c66beb-11\"",
+    "key": "v1.0/eth/transactions/date=2023-03-15/part-00000-201a27c4-0d6c-4a4d-8fd7-2cb0155346f5-c000.snappy.parquet",
+    "size": 716120109
+  },
+  {
+    "etag": "\"302a1af5d057dda1c2c6bc0193ae0a21-12\"",
+    "key": "v1.0/eth/transactions/date=2023-03-16/part-00000-4ced814b-95e6-4c78-9c79-732e677678eb-c000.snappy.parquet",
+    "size": 769661913
+  },
+  {
+    "etag": "\"04e1d8f6d1c1c7e0658746205b022d6c-12\"",
+    "key": "v1.0/eth/transactions/date=2023-03-17/part-00000-9514fd64-397e-48a9-842d-554db53def57-c000.snappy.parquet",
+    "size": 745701007
+  }
+]

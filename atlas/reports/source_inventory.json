@@ -1,0 +1,1060 @@
+{
+  "bad": [],
+  "bytes": 15220759265,
+  "expected": 111,
+  "manifests": [
+    {
+      "bytes": 927,
+      "path": "raw/aws/license.txt",
+      "retrieved_utc": "2027-01-01T00:13:03.967074+00:00",
+      "sha256": "ef47b4ae2a1a8d38ef87b38dc5927967e7b472ffa3f7d125e89dbc8353a1e7af",
+      "source": "https://raw.githubusercontent.com/aws-samples/digital-assets-examples/main/LICENSE"
+    },
+    {
+      "bytes": 393418,
+      "path": "raw/circle/feb2023.pdf",
+      "retrieved_utc": "2027-01-01T00:13:00.240262+00:00",
+      "sha256": "a080c787fadf7c8a928e40977d375b0376df0fce39cde89801bdb7b069af590c",
+      "source": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2023%20USDC_Circle%20Examination%20Report%20February%202023.pdf"
+    },
+    {
+      "bytes": 217194,
+      "path": "raw/circle/mar2023-announcement.html",
+      "retrieved_utc": "2027-01-01T00:13:02.068962+00:00",
+      "sha256": "5bd1a29b63e26c4b5e31559fd0eef7474671561f89cbc1442883846c6342f5d4",
+      "source": "https://www.circle.com/pressroom/3-3-billion-of-usdc-reserve-risk-removed-dollar-de-peg-closes"
+    },
+    {
+      "bytes": 307543,
+      "path": "raw/circle/mar2023.pdf",
+      "retrieved_utc": "2027-01-01T00:12:59.813739+00:00",
+      "sha256": "f855c0b8815e07e7c292be0f419a71d5e776c7a2f703256ca756c6e0522dc0a1",
+      "source": "https://6778953.fs1.hubspotusercontent-na1.net/hubfs/6778953/USDCAttestationReports/2023/2023%20USDC_Circle%20Examination%20Report%20March%202023.pdf"
+    },
+    {
+      "bytes": 289,
+      "path": "raw/coinmetrics/LICENSE.txt",
+      "retrieved_utc": "2027-01-01T00:12:55.515389+00:00",
+      "sha256": "197c6cdd1642545c2300d4353b1ec4be6a3b888073ad969079c224998cbc0732",
+      "source": "https://raw.githubusercontent.com/coinmetrics/data/master/LICENSE"
+    },
+    {
+      "bytes": 847568,
+      "path": "raw/coinmetrics/dai.csv",
+      "retrieved_utc": "2027-01-01T00:12:56.177762+00:00",
+      "sha256": "9c2620fdeb8be72768b519ba338b3d1506aadcd6eaf605204f34e8fc41ae2444",
+      "source": "https://raw.githubusercontent.com/coinmetrics/data/master/csv/dai.csv"
+    },
+    {
+      "bytes": 876977,
+      "path": "raw/coinmetrics/usdc.csv",
+      "retrieved_utc": "2027-01-01T00:12:56.210145+00:00",
+      "sha256": "6851af28f5e3f2f205090631063b969708c9d1135535a6d8cc085e2ed2932af2",
+      "source": "https://raw.githubusercontent.com/coinmetrics/data/master/csv/usdc.csv"
+    },
+    {
+      "bytes": 1136,
+      "path": "raw/ethereum-etl/LICENSE",
+      "retrieved_utc": "2027-01-01T00:13:03.956739+00:00",
+      "sha256": "49be7564fffb0dfe8cd4c89e421ac0aef1f52908c3bf5af40aea357ba1b6037d",
+      "source": "https://raw.githubusercontent.com/blockchain-etl/ethereum-etl/develop/LICENSE"
+    },
+    {
+      "bytes": 5244,
+      "path": "raw/ethereum-etl/README.md",
+      "retrieved_utc": "2027-01-01T00:13:03.930971+00:00",
+      "sha256": "ba653943363084d7534a4a776124cd9d9f9a2fb3890521f44fcdab69279377cf",
+      "source": "https://raw.githubusercontent.com/blockchain-etl/ethereum-etl/develop/README.md"
+    },
+    {
+      "bytes": 6152210,
+      "path": "raw/ethereum/blocks/date=2023-03-06/part-00000-509b1280-f459-4814-8b8f-eefd6673c20c-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:13:24.286921+00:00",
+      "sha256": "e4230acf2168fd5dcf9a35a76336d19631b4d35ad4e8b79cbf374b889da4c515",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/blocks/date=2023-03-06/part-00000-509b1280-f459-4814-8b8f-eefd6673c20c-c000.snappy.parquet"
+    },
+    {
+      "bytes": 6172151,
+      "path": "raw/ethereum/blocks/date=2023-03-07/part-00000-b4cf1401-e8ae-478c-9c6d-72e7f6cbd1a2-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:13:24.248631+00:00",
+      "sha256": "dca871dfa4e63e10f08d5d2f15423acdf4867eb1052ece1f0260409b36dd9633",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/blocks/date=2023-03-07/part-00000-b4cf1401-e8ae-478c-9c6d-72e7f6cbd1a2-c000.snappy.parquet"
+    },
+    {
+      "bytes": 6183506,
+      "path": "raw/ethereum/blocks/date=2023-03-08/part-00000-a6aa5b61-8b9c-4f1c-9c72-0464b3bf4c67-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:13:24.040078+00:00",
+      "sha256": "9e09b452dfa0eff1ac5adc19a481eecf54895f4625ce2570e462db27e3098d4b",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/blocks/date=2023-03-08/part-00000-a6aa5b61-8b9c-4f1c-9c72-0464b3bf4c67-c000.snappy.parquet"
+    },
+    {
+      "bytes": 6189739,
+      "path": "raw/ethereum/blocks/date=2023-03-09/part-00000-72dbd9a6-8e35-42a4-8521-29e04968db1f-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:13:23.865089+00:00",
+      "sha256": "4c20fc7d1c19a853c87c9ca961a48401171a28d2e3692f85e809292057071757",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/blocks/date=2023-03-09/part-00000-72dbd9a6-8e35-42a4-8521-29e04968db1f-c000.snappy.parquet"
+    },
+    {
+      "bytes": 6159620,
+      "path": "raw/ethereum/blocks/date=2023-03-10/part-00000-1d60a82d-3b22-48e4-a036-b7d3815dbf70-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:13:24.210374+00:00",
+      "sha256": "22629fb85879518e856d530fb5262dd0edacdf330d5afe4d2faec709d2268ee1",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/blocks/date=2023-03-10/part-00000-1d60a82d-3b22-48e4-a036-b7d3815dbf70-c000.snappy.parquet"
+    },
+    {
+      "bytes": 6157286,
+      "path": "raw/ethereum/blocks/date=2023-03-11/part-00000-0568bbd6-d6a2-4476-888b-223a47570610-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:13:30.223153+00:00",
+      "sha256": "5bca567a14bc5d833fc6ec7334bd0e32459c1b9b7a0d4791e775f16e3fee1a05",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/blocks/date=2023-03-11/part-00000-0568bbd6-d6a2-4476-888b-223a47570610-c000.snappy.parquet"
+    },
+    {
+      "bytes": 6168293,
+      "path": "raw/ethereum/blocks/date=2023-03-12/part-00000-f896d346-fee4-4747-89be-2221f92a8238-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:13:30.332416+00:00",
+      "sha256": "f9bf619eefb3871d97753ab40c6e7e96929f4a7ee3cae057e28c7dd08733ef8b",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/blocks/date=2023-03-12/part-00000-f896d346-fee4-4747-89be-2221f92a8238-c000.snappy.parquet"
+    },
+    {
+      "bytes": 6186785,
+      "path": "raw/ethereum/blocks/date=2023-03-13/part-00000-de87cb26-3d9e-4815-b5e9-b3b9c4ae4d03-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:13:30.691185+00:00",
+      "sha256": "87c9505a2ef3db388bb95ad9cdc21980bbbeb1bd9a09172365d63c9849be96b8",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/blocks/date=2023-03-13/part-00000-de87cb26-3d9e-4815-b5e9-b3b9c4ae4d03-c000.snappy.parquet"
+    },
+    {
+      "bytes": 6199817,
+      "path": "raw/ethereum/blocks/date=2023-03-14/part-00000-729d3518-ab7b-4d83-9e3d-9b15479068e0-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:13:30.251800+00:00",
+      "sha256": "f0309893c9272e760db64ba876dbca452e8b9303129f16be099055166bad7bab",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/blocks/date=2023-03-14/part-00000-729d3518-ab7b-4d83-9e3d-9b15479068e0-c000.snappy.parquet"
+    },
+    {
+      "bytes": 6153067,
+      "path": "raw/ethereum/blocks/date=2023-03-15/part-00000-c8def1a5-50f8-421c-b51c-7ba56df2d17a-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:13:29.902531+00:00",
+      "sha256": "34c537b6a1fc904ac37e6caac85e9aa44e90e6ee6ffb42df849c2511ccc6e586",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/blocks/date=2023-03-15/part-00000-c8def1a5-50f8-421c-b51c-7ba56df2d17a-c000.snappy.parquet"
+    },
+    {
+      "bytes": 6179119,
+      "path": "raw/ethereum/blocks/date=2023-03-16/part-00000-e8bdf406-0d70-45b7-ab99-3986e53b5180-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:13:34.673993+00:00",
+      "sha256": "af3681b3e34bc1ca25d3bf4573ab58373f8793ac5c47e534dcd0040646756a88",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/blocks/date=2023-03-16/part-00000-e8bdf406-0d70-45b7-ab99-3986e53b5180-c000.snappy.parquet"
+    },
+    {
+      "bytes": 6179754,
+      "path": "raw/ethereum/blocks/date=2023-03-17/part-00000-f6490ef4-eb6a-4003-a730-1064aa517208-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:13:34.902182+00:00",
+      "sha256": "b3ceba15a29d77ba6835eac3c4b03456d9abe1ba2a019815bf59ac668b564daf",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/blocks/date=2023-03-17/part-00000-f6490ef4-eb6a-4003-a730-1064aa517208-c000.snappy.parquet"
+    },
+    {
+      "bytes": 474363412,
+      "path": "raw/ethereum/logs/date=2023-03-06/part-00000-252e6889-1479-4f58-9034-287a225af5b1-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:15:37.057878+00:00",
+      "sha256": "0fcae426befee779c5519760008cfc67cf942f994b6acf2f4813f0576411884d",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/logs/date=2023-03-06/part-00000-252e6889-1479-4f58-9034-287a225af5b1-c000.snappy.parquet"
+    },
+    {
+      "bytes": 473654817,
+      "path": "raw/ethereum/logs/date=2023-03-07/part-00000-cb6334e9-5dfb-4ef9-b71e-11860d607806-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:15:58.147473+00:00",
+      "sha256": "d3eb65d76c7183a7854c38a0948943cd4f310728b5750ce9cc56f490d7b69f7a",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/logs/date=2023-03-07/part-00000-cb6334e9-5dfb-4ef9-b71e-11860d607806-c000.snappy.parquet"
+    },
+    {
+      "bytes": 478972650,
+      "path": "raw/ethereum/logs/date=2023-03-08/part-00000-a7d9a015-4a37-4d6c-afe0-4efc3a0564b9-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:15:33.568730+00:00",
+      "sha256": "686ed4ab33cfeb62077796fb9c597cf57b2d4443e37460db40e9f33e226993da",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/logs/date=2023-03-08/part-00000-a7d9a015-4a37-4d6c-afe0-4efc3a0564b9-c000.snappy.parquet"
+    },
+    {
+      "bytes": 483333000,
+      "path": "raw/ethereum/logs/date=2023-03-09/part-00000-4886168e-ddda-4ae5-b5a2-4d53c9222d0f-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:15:50.463393+00:00",
+      "sha256": "2b1f724e96f4d265b3b305b0a595dd418c596029c2d283747f6738996ce59bc4",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/logs/date=2023-03-09/part-00000-4886168e-ddda-4ae5-b5a2-4d53c9222d0f-c000.snappy.parquet"
+    },
+    {
+      "bytes": 483744317,
+      "path": "raw/ethereum/logs/date=2023-03-10/part-00000-3db9a2fa-65b9-45ee-a8cb-87b5d4367421-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:15:50.242326+00:00",
+      "sha256": "450494230e51235fa981b4888d7a2edd54f953aab0e18a466c63ab6871861232",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/logs/date=2023-03-10/part-00000-3db9a2fa-65b9-45ee-a8cb-87b5d4367421-c000.snappy.parquet"
+    },
+    {
+      "bytes": 441997265,
+      "path": "raw/ethereum/logs/date=2023-03-11/part-00000-8d623792-d01a-4e65-b662-a697ef1f774f-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:17:39.211360+00:00",
+      "sha256": "5eda73998f79e96c6b3fba63d36a215a3760d8476d285f0e6ab082504c6a7c90",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/logs/date=2023-03-11/part-00000-8d623792-d01a-4e65-b662-a697ef1f774f-c000.snappy.parquet"
+    },
+    {
+      "bytes": 468120138,
+      "path": "raw/ethereum/logs/date=2023-03-12/part-00000-cb49afe7-4633-46bc-b528-686aa378eb2d-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:17:36.094018+00:00",
+      "sha256": "52072cbe580f0c2829c0aa62e3ad7fb1f223efe5ba795cc07df86362e262087f",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/logs/date=2023-03-12/part-00000-cb49afe7-4633-46bc-b528-686aa378eb2d-c000.snappy.parquet"
+    },
+    {
+      "bytes": 456668908,
+      "path": "raw/ethereum/logs/date=2023-03-13/part-00000-2b4d1fd8-2a91-4f4f-aeae-99a922dcc953-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:18:00.847991+00:00",
+      "sha256": "1afbc3785eb51d6946836d908294762b52e0791936e199fdd0484e2d1d022f3b",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/logs/date=2023-03-13/part-00000-2b4d1fd8-2a91-4f4f-aeae-99a922dcc953-c000.snappy.parquet"
+    },
+    {
+      "bytes": 453809323,
+      "path": "raw/ethereum/logs/date=2023-03-14/part-00000-47978141-99cf-4e5c-9bc5-5c752ee86bcc-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:18:00.848325+00:00",
+      "sha256": "f5a262b174839ac9c66796b34dcaeb07a99d555ad8cd728716a53896d0512c64",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/logs/date=2023-03-14/part-00000-47978141-99cf-4e5c-9bc5-5c752ee86bcc-c000.snappy.parquet"
+    },
+    {
+      "bytes": 459706498,
+      "path": "raw/ethereum/logs/date=2023-03-15/part-00000-d7cfba04-13a0-45a8-89e1-f249707f4b9a-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:18:08.480551+00:00",
+      "sha256": "f373dceffc0416461ea3c18797023f55d97f528382c210fa87231cd1ac096a41",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/logs/date=2023-03-15/part-00000-d7cfba04-13a0-45a8-89e1-f249707f4b9a-c000.snappy.parquet"
+    },
+    {
+      "bytes": 466567248,
+      "path": "raw/ethereum/logs/date=2023-03-16/part-00000-8cd72f5d-d043-463b-ac6f-7faa33a1a7b8-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:19:30.925452+00:00",
+      "sha256": "027b23c79054f9eacd4cdba0698074cdfa5e00bff5e036b7e0d1e2954f58cd36",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/logs/date=2023-03-16/part-00000-8cd72f5d-d043-463b-ac6f-7faa33a1a7b8-c000.snappy.parquet"
+    },
+    {
+      "bytes": 455179038,
+      "path": "raw/ethereum/logs/date=2023-03-17/part-00000-1f21254d-d0cc-4c4e-b2e0-340956ebea38-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:19:28.661475+00:00",
+      "sha256": "71687e0945ef45a2ec998b57f928f1082ff23a7ce3710161573b55e051bd73c0",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/logs/date=2023-03-17/part-00000-1f21254d-d0cc-4c4e-b2e0-340956ebea38-c000.snappy.parquet"
+    },
+    {
+      "bytes": 109393834,
+      "path": "raw/ethereum/token_transfers/date=2023-03-06/part-00000-22d62234-9640-403f-8722-e46f7b16510d-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:18:30.387648+00:00",
+      "sha256": "f8abb0973e1d9b759693bdb03aad32f9869697495fc3d0e590c1956ad185fc2a",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/token_transfers/date=2023-03-06/part-00000-22d62234-9640-403f-8722-e46f7b16510d-c000.snappy.parquet"
+    },
+    {
+      "bytes": 109916734,
+      "path": "raw/ethereum/token_transfers/date=2023-03-07/part-00000-2fb8d055-e53e-47de-81fe-e1679c441fb7-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:18:30.941833+00:00",
+      "sha256": "e308adc0c88dc71f4f5a70af113b8bf71e28b7157ba4d388c31fe063d941af9a",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/token_transfers/date=2023-03-07/part-00000-2fb8d055-e53e-47de-81fe-e1679c441fb7-c000.snappy.parquet"
+    },
+    {
+      "bytes": 111330334,
+      "path": "raw/ethereum/token_transfers/date=2023-03-08/part-00000-eeacbe2a-8dfb-4992-a4ca-9b4360163c80-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:18:39.104537+00:00",
+      "sha256": "62507f7e9de80775012bc3582dbb79f127c3ba570a0b5e59f1ea63b159754f02",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/token_transfers/date=2023-03-08/part-00000-eeacbe2a-8dfb-4992-a4ca-9b4360163c80-c000.snappy.parquet"
+    },
+    {
+      "bytes": 111635743,
+      "path": "raw/ethereum/token_transfers/date=2023-03-09/part-00000-44d57673-5b15-4cd2-9763-c415bcdf10b5-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:19:05.107717+00:00",
+      "sha256": "44d309ef063a8e54e047a7bd3352671577b3f9274c5290230716de56c8b70f83",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/token_transfers/date=2023-03-09/part-00000-44d57673-5b15-4cd2-9763-c415bcdf10b5-c000.snappy.parquet"
+    },
+    {
+      "bytes": 118603958,
+      "path": "raw/ethereum/token_transfers/date=2023-03-10/part-00000-bb3ddced-8907-413a-a6cb-2f96c4115cd5-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:18:55.539332+00:00",
+      "sha256": "7689d8d0c764717a752e91a9fd88b88ead4d8938bd02d7efa426b75d7330173c",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/token_transfers/date=2023-03-10/part-00000-bb3ddced-8907-413a-a6cb-2f96c4115cd5-c000.snappy.parquet"
+    },
+    {
+      "bytes": 117588159,
+      "path": "raw/ethereum/token_transfers/date=2023-03-11/part-00000-4e909e49-d66f-43ad-8ad2-1544a49f1b61-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:19:01.911574+00:00",
+      "sha256": "609f6874be5987026fe9ba9edaf6ee47470d8c684a812ed4e7d7db96513d8819",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/token_transfers/date=2023-03-11/part-00000-4e909e49-d66f-43ad-8ad2-1544a49f1b61-c000.snappy.parquet"
+    },
+    {
+      "bytes": 106745784,
+      "path": "raw/ethereum/token_transfers/date=2023-03-12/part-00000-f2382ba6-c95a-4051-aa7d-abb95dc6e653-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:19:29.679621+00:00",
+      "sha256": "f11cbd047a4cf3088d0c917e49242186886cd9a85ccaa2642be9a7a7bb817e77",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/token_transfers/date=2023-03-12/part-00000-f2382ba6-c95a-4051-aa7d-abb95dc6e653-c000.snappy.parquet"
+    },
+    {
+      "bytes": 116446081,
+      "path": "raw/ethereum/token_transfers/date=2023-03-13/part-00000-745b003d-eefe-4ed7-b3e7-e73025d5b46e-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:19:30.503982+00:00",
+      "sha256": "2c420b8fb9d92c05f0a5a4346eeab54130256b4a0018f57a588782e15fa8e067",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/token_transfers/date=2023-03-13/part-00000-745b003d-eefe-4ed7-b3e7-e73025d5b46e-c000.snappy.parquet"
+    },
+    {
+      "bytes": 114453348,
+      "path": "raw/ethereum/token_transfers/date=2023-03-14/part-00000-d256bf47-1c2d-4384-af1b-4b625a7f15ae-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:19:34.173588+00:00",
+      "sha256": "d16f88e31f178fa7be8e8156fe2fcd1ab8430b7a81b7962f55c3a08d673240ea",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/token_transfers/date=2023-03-14/part-00000-d256bf47-1c2d-4384-af1b-4b625a7f15ae-c000.snappy.parquet"
+    },
+    {
+      "bytes": 110980627,
+      "path": "raw/ethereum/token_transfers/date=2023-03-15/part-00000-76f65d39-168c-41e2-8fd4-217b05be18fb-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:20:08.783391+00:00",
+      "sha256": "110a729fa2f747188f196072b57690c1b5211773d1f218bfbfb36ac53b3b0f27",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/token_transfers/date=2023-03-15/part-00000-76f65d39-168c-41e2-8fd4-217b05be18fb-c000.snappy.parquet"
+    },
+    {
+      "bytes": 114679274,
+      "path": "raw/ethereum/token_transfers/date=2023-03-16/part-00000-02b57cdd-7250-44b1-9efb-d1a2174a9cfe-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:19:57.649762+00:00",
+      "sha256": "5b28b07bede917114a955bea576598457e51bced9fa3954576b7cc266d738c38",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/token_transfers/date=2023-03-16/part-00000-02b57cdd-7250-44b1-9efb-d1a2174a9cfe-c000.snappy.parquet"
+    },
+    {
+      "bytes": 109924331,
+      "path": "raw/ethereum/token_transfers/date=2023-03-17/part-00000-339dc961-fc20-4aab-a8c4-b9e47a43713e-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:20:08.708594+00:00",
+      "sha256": "d075d8669b41a5e57a7182c2e012d89c74020ac312e97335a07fd0a3da735abe",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/token_transfers/date=2023-03-17/part-00000-339dc961-fc20-4aab-a8c4-b9e47a43713e-c000.snappy.parquet"
+    },
+    {
+      "bytes": 595030490,
+      "path": "raw/ethereum/transactions/date=2023-03-06/part-00000-90bc5fcc-660a-452c-a79d-a49d82e2968a-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:22:38.887681+00:00",
+      "sha256": "9c3b5531f3510a1aa827cc05049c55036a0b81cdc30fce808726cbbb8d32dd50",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/transactions/date=2023-03-06/part-00000-90bc5fcc-660a-452c-a79d-a49d82e2968a-c000.snappy.parquet"
+    },
+    {
+      "bytes": 620809484,
+      "path": "raw/ethereum/transactions/date=2023-03-07/part-00000-a02d6d30-ed19-4234-a45a-61d3ee4ce1df-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:22:38.636049+00:00",
+      "sha256": "24d1d1a41ccc1e83ef0b66ec409daec0bbf76a13e8fb20e4b0261acb92b0b22f",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/transactions/date=2023-03-07/part-00000-a02d6d30-ed19-4234-a45a-61d3ee4ce1df-c000.snappy.parquet"
+    },
+    {
+      "bytes": 641979754,
+      "path": "raw/ethereum/transactions/date=2023-03-08/part-00000-ba6f08db-782f-4878-9d82-948fce490981-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:23:13.684764+00:00",
+      "sha256": "916e4226625e97640536813d77b1358c0ac4857a1644d4a58ac0f54d68f64c93",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/transactions/date=2023-03-08/part-00000-ba6f08db-782f-4878-9d82-948fce490981-c000.snappy.parquet"
+    },
+    {
+      "bytes": 675162347,
+      "path": "raw/ethereum/transactions/date=2023-03-09/part-00000-869f3ab0-d9c4-41c8-b5c2-6188e5d906e0-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:23:39.953764+00:00",
+      "sha256": "49e39ee85366f90e142ccb5bdc5b8cd3179dc9e42a095d2efbdaaa914921027d",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/transactions/date=2023-03-09/part-00000-869f3ab0-d9c4-41c8-b5c2-6188e5d906e0-c000.snappy.parquet"
+    },
+    {
+      "bytes": 689631122,
+      "path": "raw/ethereum/transactions/date=2023-03-10/part-00000-4d07da0a-ce01-4b1c-b9a1-3fc976d33f85-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:23:33.462808+00:00",
+      "sha256": "14c9f8170714c072322d2b7227674e89666f915d5e1967126e3ef5ee47975e9a",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/transactions/date=2023-03-10/part-00000-4d07da0a-ce01-4b1c-b9a1-3fc976d33f85-c000.snappy.parquet"
+    },
+    {
+      "bytes": 607168482,
+      "path": "raw/ethereum/transactions/date=2023-03-11/part-00000-a912a64a-33e1-48f9-bb52-a793c2e85631-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:25:46.910315+00:00",
+      "sha256": "3ca4c40d17f83170aa47e69e90a9d646a0742e881f9097cd43e53649cea1f4f6",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/transactions/date=2023-03-11/part-00000-a912a64a-33e1-48f9-bb52-a793c2e85631-c000.snappy.parquet"
+    },
+    {
+      "bytes": 581544491,
+      "path": "raw/ethereum/transactions/date=2023-03-12/part-00000-c1ab4613-695d-493c-b3a9-a93f0043fb7e-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:25:38.635705+00:00",
+      "sha256": "c12fe955a3b9c0cd1d92765d5aa6937c940261cd5c692c6b3656b35dd0b4a278",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/transactions/date=2023-03-12/part-00000-c1ab4613-695d-493c-b3a9-a93f0043fb7e-c000.snappy.parquet"
+    },
+    {
+      "bytes": 660439277,
+      "path": "raw/ethereum/transactions/date=2023-03-13/part-00000-a9b429be-93d6-4809-aabd-d8cb2c4ece04-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:26:26.265919+00:00",
+      "sha256": "203cdbf690f0e8bab6ae59c11ee1b33ecbaf1a59ac791c3e82101d8db83d13da",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/transactions/date=2023-03-13/part-00000-a9b429be-93d6-4809-aabd-d8cb2c4ece04-c000.snappy.parquet"
+    },
+    {
+      "bytes": 704413235,
+      "path": "raw/ethereum/transactions/date=2023-03-14/part-00000-f8f4d8fe-a040-4fb0-a6bd-26bfb365d43a-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:27:13.436147+00:00",
+      "sha256": "8d8fcf66adb8b9977ce234a16d65db200844508d0a358e41b4eb10f9204a2e73",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/transactions/date=2023-03-14/part-00000-f8f4d8fe-a040-4fb0-a6bd-26bfb365d43a-c000.snappy.parquet"
+    },
+    {
+      "bytes": 716120109,
+      "path": "raw/ethereum/transactions/date=2023-03-15/part-00000-201a27c4-0d6c-4a4d-8fd7-2cb0155346f5-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:27:28.762884+00:00",
+      "sha256": "d72e344557fc52532ff640a38f3f7c827debfafc3754c76874663331502f3061",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/transactions/date=2023-03-15/part-00000-201a27c4-0d6c-4a4d-8fd7-2cb0155346f5-c000.snappy.parquet"
+    },
+    {
+      "bytes": 769661913,
+      "path": "raw/ethereum/transactions/date=2023-03-16/part-00000-4ced814b-95e6-4c78-9c79-732e677678eb-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:29:14.707014+00:00",
+      "sha256": "c6c3923a6a7e3dff3ed52314bebc5b943a51e5ec25fc3d20372de6eadefc0243",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/transactions/date=2023-03-16/part-00000-4ced814b-95e6-4c78-9c79-732e677678eb-c000.snappy.parquet"
+    },
+    {
+      "bytes": 745701007,
+      "path": "raw/ethereum/transactions/date=2023-03-17/part-00000-9514fd64-397e-48a9-842d-554db53def57-c000.snappy.parquet",
+      "retrieved_utc": "2027-01-01T00:29:02.947034+00:00",
+      "sha256": "72aa356586c0334f4eb7796e3e0ed7f8dd15cba4b63c928564ff038dccbc4496",
+      "source": "https://aws-public-blockchain.s3.amazonaws.com/v1.0/eth/transactions/date=2023-03-17/part-00000-9514fd64-397e-48a9-842d-554db53def57-c000.snappy.parquet"
+    },
+    {
+      "bytes": 1151869,
+      "path": "raw/fdic/20190331.json",
+      "quarter": "20190331",
+      "requests": [
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20190331&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=0",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20190331&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=1000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20190331&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=2000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20190331&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=3000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20190331&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=4000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20190331&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=5000"
+      ],
+      "retrieved_utc": "2027-01-01T00:14:05.395611+00:00",
+      "rows": 5428,
+      "sha256": "71cac8242acc105e3d68b4698ad2144a7405801315e68a30c0fdaacf63de9e71",
+      "source": "https://api.fdic.gov/banks/financials"
+    },
+    {
+      "bytes": 1139365,
+      "path": "raw/fdic/20190630.json",
+      "quarter": "20190630",
+      "requests": [
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20190630&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=0",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20190630&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=1000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20190630&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=2000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20190630&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=3000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20190630&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=4000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20190630&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=5000"
+      ],
+      "retrieved_utc": "2027-01-01T00:14:11.135879+00:00",
+      "rows": 5369,
+      "sha256": "7ad8074d81f372b535bac9acdef4a7767f31681a909f63f7e8b2a08dfe508479",
+      "source": "https://api.fdic.gov/banks/financials"
+    },
+    {
+      "bytes": 1130111,
+      "path": "raw/fdic/20190930.json",
+      "quarter": "20190930",
+      "requests": [
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20190930&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=0",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20190930&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=1000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20190930&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=2000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20190930&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=3000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20190930&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=4000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20190930&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=5000"
+      ],
+      "retrieved_utc": "2027-01-01T00:14:11.067658+00:00",
+      "rows": 5325,
+      "sha256": "da8e18125d28ade3c15f02b034373f7eefde097d2e40021b2e1ee6664e8c0192",
+      "source": "https://api.fdic.gov/banks/financials"
+    },
+    {
+      "bytes": 1113074,
+      "path": "raw/fdic/20191231.json",
+      "quarter": "20191231",
+      "requests": [
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20191231&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=0",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20191231&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=1000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20191231&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=2000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20191231&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=3000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20191231&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=4000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20191231&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=5000"
+      ],
+      "retrieved_utc": "2027-01-01T00:14:11.093993+00:00",
+      "rows": 5244,
+      "sha256": "03f0571c7ad456be45cdbc61ead199204c8511e55b1fb4581a6fca61201aeabe",
+      "source": "https://api.fdic.gov/banks/financials"
+    },
+    {
+      "bytes": 1100058,
+      "path": "raw/fdic/20200331.json",
+      "quarter": "20200331",
+      "requests": [
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20200331&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=0",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20200331&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=1000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20200331&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=2000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20200331&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=3000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20200331&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=4000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20200331&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=5000"
+      ],
+      "retrieved_utc": "2027-01-01T00:14:10.814623+00:00",
+      "rows": 5182,
+      "sha256": "43333888b86cd54f6befb221d0b3f16c3d27b4452162f22f6d58b38f2afd9d92",
+      "source": "https://api.fdic.gov/banks/financials"
+    },
+    {
+      "bytes": 1089921,
+      "path": "raw/fdic/20200630.json",
+      "quarter": "20200630",
+      "requests": [
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20200630&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=0",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20200630&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=1000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20200630&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=2000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20200630&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=3000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20200630&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=4000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20200630&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=5000"
+      ],
+      "retrieved_utc": "2027-01-01T00:14:27.272196+00:00",
+      "rows": 5131,
+      "sha256": "99d9b2b39355fa387e5acf51eba04c801999957e2ad77802ea95c3421f2b92f3",
+      "source": "https://api.fdic.gov/banks/financials"
+    },
+    {
+      "bytes": 1083093,
+      "path": "raw/fdic/20200930.json",
+      "quarter": "20200930",
+      "requests": [
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20200930&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=0",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20200930&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=1000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20200930&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=2000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20200930&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=3000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20200930&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=4000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20200930&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=5000"
+      ],
+      "retrieved_utc": "2027-01-01T00:14:33.073494+00:00",
+      "rows": 5098,
+      "sha256": "080e1f793632e7c2535d607748e891bb87b69bcd9bfd563e62d71d991c80840e",
+      "source": "https://api.fdic.gov/banks/financials"
+    },
+    {
+      "bytes": 1076612,
+      "path": "raw/fdic/20201231.json",
+      "quarter": "20201231",
+      "requests": [
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20201231&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=0",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20201231&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=1000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20201231&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=2000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20201231&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=3000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20201231&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=4000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20201231&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=5000"
+      ],
+      "retrieved_utc": "2027-01-01T00:14:33.087646+00:00",
+      "rows": 5067,
+      "sha256": "5176da72326fe3c8d9fc22017fc35c022047c1d60e1c7c49ed01133d2c9acd86",
+      "source": "https://api.fdic.gov/banks/financials"
+    },
+    {
+      "bytes": 1072066,
+      "path": "raw/fdic/20210331.json",
+      "quarter": "20210331",
+      "requests": [
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20210331&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=0",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20210331&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=1000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20210331&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=2000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20210331&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=3000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20210331&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=4000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20210331&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=5000"
+      ],
+      "retrieved_utc": "2027-01-01T00:14:33.072536+00:00",
+      "rows": 5044,
+      "sha256": "7b58cbb9cab55509abe08a6f1d6c3885dd7a8e0da2bac611aa8ea3027d555681",
+      "source": "https://api.fdic.gov/banks/financials"
+    },
+    {
+      "bytes": 1066020,
+      "path": "raw/fdic/20210630.json",
+      "quarter": "20210630",
+      "requests": [
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20210630&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=0",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20210630&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=1000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20210630&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=2000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20210630&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=3000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20210630&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=4000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20210630&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=5000"
+      ],
+      "retrieved_utc": "2027-01-01T00:14:33.072807+00:00",
+      "rows": 5015,
+      "sha256": "d2b23bc72fbfac7fa6bf6f6499696af82695947ece464cf099e86c5138ab29fc",
+      "source": "https://api.fdic.gov/banks/financials"
+    },
+    {
+      "bytes": 1058502,
+      "path": "raw/fdic/20210930.json",
+      "quarter": "20210930",
+      "requests": [
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20210930&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=0",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20210930&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=1000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20210930&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=2000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20210930&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=3000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20210930&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=4000"
+      ],
+      "retrieved_utc": "2027-01-01T00:14:43.185077+00:00",
+      "rows": 4979,
+      "sha256": "cbb70468d5045ff5ee0a05270bb017d96127285e89d6b2b852ae3100dc18baa4",
+      "source": "https://api.fdic.gov/banks/financials"
+    },
+    {
+      "bytes": 1042567,
+      "path": "raw/fdic/20211231.json",
+      "quarter": "20211231",
+      "requests": [
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20211231&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=0",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20211231&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=1000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20211231&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=2000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20211231&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=3000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20211231&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=4000"
+      ],
+      "retrieved_utc": "2027-01-01T00:14:49.173393+00:00",
+      "rows": 4904,
+      "sha256": "aac55b1ff3fd23bde9f5be2980e6166b0c1f923347061250d98b39817f5ada98",
+      "source": "https://api.fdic.gov/banks/financials"
+    },
+    {
+      "bytes": 1033285,
+      "path": "raw/fdic/20220331.json",
+      "quarter": "20220331",
+      "requests": [
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20220331&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=0",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20220331&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=1000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20220331&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=2000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20220331&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=3000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20220331&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=4000"
+      ],
+      "retrieved_utc": "2027-01-01T00:14:49.202877+00:00",
+      "rows": 4861,
+      "sha256": "fc926fa59d15b542cf1eca4126dcd4195f1d458a8aadd10bab49fa75640997f0",
+      "source": "https://api.fdic.gov/banks/financials"
+    },
+    {
+      "bytes": 1028254,
+      "path": "raw/fdic/20220630.json",
+      "quarter": "20220630",
+      "requests": [
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20220630&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=0",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20220630&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=1000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20220630&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=2000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20220630&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=3000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20220630&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=4000"
+      ],
+      "retrieved_utc": "2027-01-01T00:14:49.197699+00:00",
+      "rows": 4838,
+      "sha256": "103983114661b0a63f581799bec82223cf69cad91c22d9a4264c44bbdff88a15",
+      "source": "https://api.fdic.gov/banks/financials"
+    },
+    {
+      "bytes": 1022863,
+      "path": "raw/fdic/20220930.json",
+      "quarter": "20220930",
+      "requests": [
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20220930&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=0",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20220930&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=1000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20220930&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=2000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20220930&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=3000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20220930&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=4000"
+      ],
+      "retrieved_utc": "2027-01-01T00:14:49.148595+00:00",
+      "rows": 4813,
+      "sha256": "e0bbef3f207bd2c2e2831912ed6e3b1edc13b0f20e86b1c67564001b9dd2b41d",
+      "source": "https://api.fdic.gov/banks/financials"
+    },
+    {
+      "bytes": 1014440,
+      "path": "raw/fdic/20221231.json",
+      "quarter": "20221231",
+      "requests": [
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20221231&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=0",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20221231&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=1000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20221231&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=2000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20221231&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=3000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20221231&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=4000"
+      ],
+      "retrieved_utc": "2027-01-01T00:14:56.270634+00:00",
+      "rows": 4773,
+      "sha256": "8be0b4e0a171f8ac47e43a07137e5ce8d78bf7e1069902831ba8941f95ad4ca1",
+      "source": "https://api.fdic.gov/banks/financials"
+    },
+    {
+      "bytes": 1007426,
+      "path": "raw/fdic/20230331.json",
+      "quarter": "20230331",
+      "requests": [
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20230331&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=0",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20230331&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=1000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20230331&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=2000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20230331&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=3000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20230331&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=4000"
+      ],
+      "retrieved_utc": "2027-01-01T00:15:06.439285+00:00",
+      "rows": 4740,
+      "sha256": "c38a9a3511bf52aee4830daa4b9ed3c630000b298ca80f8ea1ae39745cfccabf",
+      "source": "https://api.fdic.gov/banks/financials"
+    },
+    {
+      "bytes": 1001898,
+      "path": "raw/fdic/20230630.json",
+      "quarter": "20230630",
+      "requests": [
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20230630&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=0",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20230630&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=1000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20230630&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=2000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20230630&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=3000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20230630&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=4000"
+      ],
+      "retrieved_utc": "2027-01-01T00:15:05.863366+00:00",
+      "rows": 4714,
+      "sha256": "cf9533cb82701b4fe2e16f8440537d7021e0e591dc80e478f185074b80a88fb8",
+      "source": "https://api.fdic.gov/banks/financials"
+    },
+    {
+      "bytes": 995950,
+      "path": "raw/fdic/20230930.json",
+      "quarter": "20230930",
+      "requests": [
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20230930&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=0",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20230930&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=1000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20230930&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=2000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20230930&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=3000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20230930&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=4000"
+      ],
+      "retrieved_utc": "2027-01-01T00:15:06.391625+00:00",
+      "rows": 4686,
+      "sha256": "de864db065bcea3129a662c93a4fbd7d12462c53115a3dde05b626c86df5cea0",
+      "source": "https://api.fdic.gov/banks/financials"
+    },
+    {
+      "bytes": 990196,
+      "path": "raw/fdic/20231231.json",
+      "quarter": "20231231",
+      "requests": [
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20231231&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=0",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20231231&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=1000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20231231&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=2000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20231231&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=3000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20231231&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=4000"
+      ],
+      "retrieved_utc": "2027-01-01T00:15:05.778463+00:00",
+      "rows": 4658,
+      "sha256": "494f6fb2f82658847f2d6e46e7009612735be4a8329c8d7cb1ffbc55110c0219",
+      "source": "https://api.fdic.gov/banks/financials"
+    },
+    {
+      "bytes": 986444,
+      "path": "raw/fdic/20240331.json",
+      "quarter": "20240331",
+      "requests": [
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20240331&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=0",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20240331&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=1000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20240331&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=2000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20240331&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=3000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20240331&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=4000"
+      ],
+      "retrieved_utc": "2027-01-01T00:15:17.539087+00:00",
+      "rows": 4640,
+      "sha256": "c321358cd2f93952b2a0d0bf30354ff00e05a033c59e7e876a977801bdb62942",
+      "source": "https://api.fdic.gov/banks/financials"
+    },
+    {
+      "bytes": 980122,
+      "path": "raw/fdic/20240630.json",
+      "quarter": "20240630",
+      "requests": [
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20240630&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=0",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20240630&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=1000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20240630&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=2000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20240630&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=3000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20240630&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=4000"
+      ],
+      "retrieved_utc": "2027-01-01T00:15:25.396826+00:00",
+      "rows": 4610,
+      "sha256": "67ea6b69d0c615de7fd1dabf6c004910b01805e9769e135df04ccee78bcd201c",
+      "source": "https://api.fdic.gov/banks/financials"
+    },
+    {
+      "bytes": 975816,
+      "path": "raw/fdic/20240930.json",
+      "quarter": "20240930",
+      "requests": [
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20240930&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=0",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20240930&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=1000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20240930&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=2000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20240930&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=3000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20240930&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=4000"
+      ],
+      "retrieved_utc": "2027-01-01T00:15:25.497916+00:00",
+      "rows": 4589,
+      "sha256": "e3a6eaa16d03f90ce9f7f929479361a9d8f2b37dda39ee682e90b24ddfb064cf",
+      "source": "https://api.fdic.gov/banks/financials"
+    },
+    {
+      "bytes": 969632,
+      "path": "raw/fdic/20241231.json",
+      "quarter": "20241231",
+      "requests": [
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20241231&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=0",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20241231&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=1000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20241231&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=2000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20241231&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=3000",
+        "https://api.fdic.gov/banks/financials?filters=REPDTE%3A20241231&fields=CERT%2CREPDTE%2CNAME%2CASSET%2CDEP%2CLIAB%2CEQ&limit=1000&sort_by=CERT&sort_order=ASC&offset=4000"
+      ],
+      "retrieved_utc": "2027-01-01T00:15:25.336947+00:00",
+      "rows": 4560,
+      "sha256": "eae418670ce585fdbbb603ec71be4b1e29013871b005c8a277961b5ffe6877a2",
+      "source": "https://api.fdic.gov/banks/financials"
+    },
+    {
+      "bytes": 134825,
+      "path": "raw/fed/stablecoins-2024.html",
+      "retrieved_utc": "2027-01-01T00:13:03.087425+00:00",
+      "sha256": "b1350b3873dfb231e539fbf043acb06204d703cad747fd8bd69910f5c836339a",
+      "source": "https://www.federalreserve.gov/econres/notes/feds-notes/primary-and-secondary-markets-for-stablecoins-20240223.html"
+    },
+    {
+      "bytes": 126903,
+      "path": "raw/fed/stablecoins-2025.html",
+      "retrieved_utc": "2027-01-01T00:13:03.063755+00:00",
+      "sha256": "6a70c96725a2e280f539e00d44fa333260eae82506c806604395c931b522ffcc",
+      "source": "https://www.federalreserve.gov/econres/notes/feds-notes/in-the-shadow-of-bank-run-lessons-from-the-silicon-valley-bank-failure-and-its-impact-on-stablecoins-20251217.html"
+    },
+    {
+      "bytes": 131484,
+      "path": "raw/fed/svb-review.html",
+      "retrieved_utc": "2027-01-01T00:13:03.091139+00:00",
+      "sha256": "23bb7a531b37b7c243cee22584f7c0835f1bb979f229dd4819a8e1f5942b24b1",
+      "source": "https://www.federalreserve.gov/publications/2023-april-svb-executive-summary.htm"
+    },
+    {
+      "bytes": 7340120,
+      "members": 50,
+      "path": "raw/ffiec/20190331.zip",
+      "quarter": "20190331",
+      "retrieved_utc": "2027-01-01T00:13:09.378366+00:00",
+      "sha256": "644e558a2cb9798e8f5d0b463c40a9cdcea7d982713ec835c378de0a66fd6a76",
+      "source": "https://cdr.ffiec.gov/public/pws/downloadbulkdata.aspx"
+    },
+    {
+      "bytes": 7523107,
+      "members": 50,
+      "path": "raw/ffiec/20190630.zip",
+      "quarter": "20190630",
+      "retrieved_utc": "2027-01-01T00:13:09.409794+00:00",
+      "sha256": "a94bcb5a036428bdc4a85563481c905c8b61ede006de937174c4e7962cbd148d",
+      "source": "https://cdr.ffiec.gov/public/pws/downloadbulkdata.aspx"
+    },
+    {
+      "bytes": 6715923,
+      "members": 51,
+      "path": "raw/ffiec/20190930.zip",
+      "quarter": "20190930",
+      "retrieved_utc": "2027-01-01T00:13:09.348927+00:00",
+      "sha256": "0117dc4acd70b1c97f7082ff0daf85b5386a41bd5cb578786dad6de5a601afcf",
+      "source": "https://cdr.ffiec.gov/public/pws/downloadbulkdata.aspx"
+    },
+    {
+      "bytes": 7651046,
+      "members": 51,
+      "path": "raw/ffiec/20191231.zip",
+      "quarter": "20191231",
+      "retrieved_utc": "2027-01-01T00:13:09.386641+00:00",
+      "sha256": "76759cc9ecd6570e9cdc11abaa1982af1a982b215e4674256a920cf426bef433",
+      "source": "https://cdr.ffiec.gov/public/pws/downloadbulkdata.aspx"
+    },
+    {
+      "bytes": 6358272,
+      "members": 51,
+      "path": "raw/ffiec/20200331.zip",
+      "quarter": "20200331",
+      "retrieved_utc": "2027-01-01T00:13:09.328747+00:00",
+      "sha256": "8adeb627e825855250f7f0299e39301feec3a60f38eb1fbc8a74c7b3aede10dc",
+      "source": "https://cdr.ffiec.gov/public/pws/downloadbulkdata.aspx"
+    },
+    {
+      "bytes": 7011260,
+      "members": 51,
+      "path": "raw/ffiec/20200630.zip",
+      "quarter": "20200630",
+      "retrieved_utc": "2027-01-01T00:13:20.749041+00:00",
+      "sha256": "89ad4acaddea1385590c0fd4c6cba8bcda25383d455782518bb5dc547e91f218",
+      "source": "https://cdr.ffiec.gov/public/pws/downloadbulkdata.aspx"
+    },
+    {
+      "bytes": 6410868,
+      "members": 51,
+      "path": "raw/ffiec/20200930.zip",
+      "quarter": "20200930",
+      "retrieved_utc": "2027-01-01T00:13:20.721494+00:00",
+      "sha256": "357474e433fb8cd672e09312b850beeaa041da11ed64809eddb56c878456d659",
+      "source": "https://cdr.ffiec.gov/public/pws/downloadbulkdata.aspx"
+    },
+    {
+      "bytes": 7200596,
+      "members": 51,
+      "path": "raw/ffiec/20201231.zip",
+      "quarter": "20201231",
+      "retrieved_utc": "2027-01-01T00:13:20.751776+00:00",
+      "sha256": "4b4228ca49d1a6e92210cbbc2d6eab43ff447a7201726c1a905967072096e061",
+      "source": "https://cdr.ffiec.gov/public/pws/downloadbulkdata.aspx"
+    },
+    {
+      "bytes": 6226567,
+      "members": 51,
+      "path": "raw/ffiec/20210331.zip",
+      "quarter": "20210331",
+      "retrieved_utc": "2027-01-01T00:13:20.490661+00:00",
+      "sha256": "92bc2920c195dfb1ad0f3e6014d7aca9c82c01184fa1da83b69643dabd150ce1",
+      "source": "https://cdr.ffiec.gov/public/pws/downloadbulkdata.aspx"
+    },
+    {
+      "bytes": 6825605,
+      "members": 51,
+      "path": "raw/ffiec/20210630.zip",
+      "quarter": "20210630",
+      "retrieved_utc": "2027-01-01T00:13:20.691294+00:00",
+      "sha256": "a478eb6d4b29c7d56e473be846377727768e675c0db06e92dedb03ae5fe37c15",
+      "source": "https://cdr.ffiec.gov/public/pws/downloadbulkdata.aspx"
+    },
+    {
+      "bytes": 6258847,
+      "members": 51,
+      "path": "raw/ffiec/20210930.zip",
+      "quarter": "20210930",
+      "retrieved_utc": "2027-01-01T00:13:31.125666+00:00",
+      "sha256": "eca457a07e04a655a63a4791ff913ff7567f1249507eb30f95fa811e99e248d3",
+      "source": "https://cdr.ffiec.gov/public/pws/downloadbulkdata.aspx"
+    },
+    {
+      "bytes": 6997860,
+      "members": 51,
+      "path": "raw/ffiec/20211231.zip",
+      "quarter": "20211231",
+      "retrieved_utc": "2027-01-01T00:13:32.178505+00:00",
+      "sha256": "70b9137a40ad4d4c70185d46e71c42312c639a4ea28daf58e71a65cef6104d95",
+      "source": "https://cdr.ffiec.gov/public/pws/downloadbulkdata.aspx"
+    },
+    {
+      "bytes": 6032974,
+      "members": 51,
+      "path": "raw/ffiec/20220331.zip",
+      "quarter": "20220331",
+      "retrieved_utc": "2027-01-01T00:13:32.165243+00:00",
+      "sha256": "bbbb7896d79bde0b8f7dfecd078b9624f762b31d89cbfc62bc25c895172e71ca",
+      "source": "https://cdr.ffiec.gov/public/pws/downloadbulkdata.aspx"
+    },
+    {
+      "bytes": 6653616,
+      "members": 51,
+      "path": "raw/ffiec/20220630.zip",
+      "quarter": "20220630",
+      "retrieved_utc": "2027-01-01T00:13:32.122744+00:00",
+      "sha256": "0e5d3a438c7b5b2c1516bf405fc365797ceb2bce9ea59c96828c77609ed2cbd9",
+      "source": "https://cdr.ffiec.gov/public/pws/downloadbulkdata.aspx"
+    },
+    {
+      "bytes": 6090342,
+      "members": 51,
+      "path": "raw/ffiec/20220930.zip",
+      "quarter": "20220930",
+      "retrieved_utc": "2027-01-01T00:13:32.105847+00:00",
+      "sha256": "11a8c85f2d8706b8aa33faa065f6058964cbe5218ef60e2f0365133cd9f641c1",
+      "source": "https://cdr.ffiec.gov/public/pws/downloadbulkdata.aspx"
+    },
+    {
+      "bytes": 6902765,
+      "members": 51,
+      "path": "raw/ffiec/20221231.zip",
+      "quarter": "20221231",
+      "retrieved_utc": "2027-01-01T00:13:43.223013+00:00",
+      "sha256": "08e151307917e7baaa656d6eb17d6fe167688a7473ad577723c9a7d983b52247",
+      "source": "https://cdr.ffiec.gov/public/pws/downloadbulkdata.aspx"
+    },
+    {
+      "bytes": 5975878,
+      "members": 51,
+      "path": "raw/ffiec/20230331.zip",
+      "quarter": "20230331",
+      "retrieved_utc": "2027-01-01T00:13:42.044978+00:00",
+      "sha256": "423d194ea849fbc713def81e9d079b4bd550aa41365fec01318549076cd7d9bd",
+      "source": "https://cdr.ffiec.gov/public/pws/downloadbulkdata.aspx"
+    },
+    {
+      "bytes": 6584983,
+      "members": 51,
+      "path": "raw/ffiec/20230630.zip",
+      "quarter": "20230630",
+      "retrieved_utc": "2027-01-01T00:16:22.813322+00:00",
+      "sha256": "8882c93e19d982316ce98102cf12764a513e38d0833d40f0d7b8399d25778fac",
+      "source": "https://cdr.ffiec.gov/public/pws/downloadbulkdata.aspx"
+    },
+    {
+      "bytes": 6016902,
+      "members": 51,
+      "path": "raw/ffiec/20230930.zip",
+      "quarter": "20230930",
+      "retrieved_utc": "2027-01-01T00:13:43.227243+00:00",
+      "sha256": "5d11ec119cda2a9a5614c869db9e6601d2a84ca21e80385157f5d3030e09d79f",
+      "source": "https://cdr.ffiec.gov/public/pws/downloadbulkdata.aspx"
+    },
+    {
+      "bytes": 6823541,
+      "members": 51,
+      "path": "raw/ffiec/20231231.zip",
+      "quarter": "20231231",
+      "retrieved_utc": "2027-01-01T00:13:43.303241+00:00",
+      "sha256": "620ff11c5c98a3519522e78595cad0634740fddf10e5ff5e6f5b385bf610b57d",
+      "source": "https://cdr.ffiec.gov/public/pws/downloadbulkdata.aspx"
+    },
+    {
+      "bytes": 5772952,
+      "members": 48,
+      "path": "raw/ffiec/20240331.zip",
+      "quarter": "20240331",
+      "retrieved_utc": "2027-01-01T00:16:37.506082+00:00",
+      "sha256": "6f82cc8fcf9ddca629481e2f1e0205328a27911064a0ad5de95780ab15bdd2e6",
+      "source": "https://cdr.ffiec.gov/public/pws/downloadbulkdata.aspx"
+    },
+    {
+      "bytes": 6365134,
+      "members": 48,
+      "path": "raw/ffiec/20240630.zip",
+      "quarter": "20240630",
+      "retrieved_utc": "2027-01-01T00:13:54.096996+00:00",
+      "sha256": "38309337daa4660afb716626302ad48d732ee1da78681a472e600e748e4b9211",
+      "source": "https://cdr.ffiec.gov/public/pws/downloadbulkdata.aspx"
+    },
+    {
+      "bytes": 5840623,
+      "members": 48,
+      "path": "raw/ffiec/20240930.zip",
+      "quarter": "20240930",
+      "retrieved_utc": "2027-01-01T00:16:51.912459+00:00",
+      "sha256": "a5348b9293e4e3f05521f87cfbd9f3926a7fdebce0436eae6896b835d65b63a8",
+      "source": "https://cdr.ffiec.gov/public/pws/downloadbulkdata.aspx"
+    },
+    {
+      "bytes": 6605716,
+      "members": 48,
+      "path": "raw/ffiec/20241231.zip",
+      "quarter": "20241231",
+      "retrieved_utc": "2027-01-01T00:13:52.513246+00:00",
+      "sha256": "ed8b4a6d2dea9bf9a090d9c9978f0dc5cd16466163d6a3a51258e02c9b8984d1",
+      "source": "https://cdr.ffiec.gov/public/pws/downloadbulkdata.aspx"
+    },
+    {
+      "bytes": 4282477,
+      "path": "raw/sec/svbfg-companyfacts.json",
+      "retrieved_utc": "2027-01-01T00:12:56.445199+00:00",
+      "sha256": "2b1278480cfaa1439509ba399dcff93565427be053b9b9f43e4c27f581a15c31",
+      "source": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000719739.json"
+    },
+    {
+      "bytes": 4864,
+      "path": "raw/sky/psm.md",
+      "retrieved_utc": "2027-01-01T00:13:04.012771+00:00",
+      "sha256": "15b261adf3234ce12bdeb3b07acd320d2ab1143162ca9f6249380fea13e5d70b",
+      "source": "https://raw.githubusercontent.com/sky-ecosystem/governance-manual/main/module-index/module-psm.md"
+    },
+    {
+      "bytes": 555456,
+      "path": "raw/treasury/yield-curve-rates-1990-2024.csv",
+      "retrieved_utc": "2027-01-01T00:12:56.543756+00:00",
+      "sha256": "258a594eb64e9d21d9e8574b0b8580b0a5230dce56bb284ec6aa49a9a260897f",
+      "source": "https://home.treasury.gov/system/files/276/yield-curve-rates-1990-2024.csv"
+    }
+  ],
+  "missing": [],
+  "verified": 111
+}

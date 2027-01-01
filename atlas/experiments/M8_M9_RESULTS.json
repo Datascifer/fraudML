@@ -1,0 +1,1507 @@
+{
+  "m8": {
+    "checked_cases": 144,
+    "rows": [
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 4,
+        "outside_shortfall": "0",
+        "shock": 0,
+        "topology": "ring",
+        "victim": 0
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 4,
+        "outside_shortfall": "0",
+        "shock": 0,
+        "topology": "ring",
+        "victim": 1
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 4,
+        "outside_shortfall": "0",
+        "shock": 0,
+        "topology": "ring",
+        "victim": 2
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 4,
+        "outside_shortfall": "0",
+        "shock": 0,
+        "topology": "ring",
+        "victim": 3
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 4,
+        "outside_shortfall": "0",
+        "shock": 20,
+        "topology": "ring",
+        "victim": 0
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 4,
+        "outside_shortfall": "0",
+        "shock": 20,
+        "topology": "ring",
+        "victim": 1
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 4,
+        "outside_shortfall": "0",
+        "shock": 20,
+        "topology": "ring",
+        "victim": 2
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 4,
+        "outside_shortfall": "0",
+        "shock": 20,
+        "topology": "ring",
+        "victim": 3
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "12",
+        "n": 4,
+        "outside_shortfall": "8",
+        "shock": 40,
+        "topology": "ring",
+        "victim": 0
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "12",
+        "n": 4,
+        "outside_shortfall": "8",
+        "shock": 40,
+        "topology": "ring",
+        "victim": 1
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "12",
+        "n": 4,
+        "outside_shortfall": "8",
+        "shock": 40,
+        "topology": "ring",
+        "victim": 2
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "12",
+        "n": 4,
+        "outside_shortfall": "8",
+        "shock": 40,
+        "topology": "ring",
+        "victim": 3
+      },
+      {
+        "defaults": 2,
+        "internal_shortfall": "132/5",
+        "n": 4,
+        "outside_shortfall": "88/5",
+        "shock": 60,
+        "topology": "ring",
+        "victim": 0
+      },
+      {
+        "defaults": 2,
+        "internal_shortfall": "132/5",
+        "n": 4,
+        "outside_shortfall": "88/5",
+        "shock": 60,
+        "topology": "ring",
+        "victim": 1
+      },
+      {
+        "defaults": 2,
+        "internal_shortfall": "132/5",
+        "n": 4,
+        "outside_shortfall": "88/5",
+        "shock": 60,
+        "topology": "ring",
+        "victim": 2
+      },
+      {
+        "defaults": 2,
+        "internal_shortfall": "132/5",
+        "n": 4,
+        "outside_shortfall": "88/5",
+        "shock": 60,
+        "topology": "ring",
+        "victim": 3
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 4,
+        "outside_shortfall": "0",
+        "shock": 0,
+        "topology": "dense",
+        "victim": 0
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 4,
+        "outside_shortfall": "0",
+        "shock": 0,
+        "topology": "dense",
+        "victim": 1
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 4,
+        "outside_shortfall": "0",
+        "shock": 0,
+        "topology": "dense",
+        "victim": 2
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 4,
+        "outside_shortfall": "0",
+        "shock": 0,
+        "topology": "dense",
+        "victim": 3
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 4,
+        "outside_shortfall": "0",
+        "shock": 20,
+        "topology": "dense",
+        "victim": 0
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 4,
+        "outside_shortfall": "0",
+        "shock": 20,
+        "topology": "dense",
+        "victim": 1
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 4,
+        "outside_shortfall": "0",
+        "shock": 20,
+        "topology": "dense",
+        "victim": 2
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 4,
+        "outside_shortfall": "0",
+        "shock": 20,
+        "topology": "dense",
+        "victim": 3
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "12",
+        "n": 4,
+        "outside_shortfall": "8",
+        "shock": 40,
+        "topology": "dense",
+        "victim": 0
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "12",
+        "n": 4,
+        "outside_shortfall": "8",
+        "shock": 40,
+        "topology": "dense",
+        "victim": 1
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "12",
+        "n": 4,
+        "outside_shortfall": "8",
+        "shock": 40,
+        "topology": "dense",
+        "victim": 2
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "12",
+        "n": 4,
+        "outside_shortfall": "8",
+        "shock": 40,
+        "topology": "dense",
+        "victim": 3
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "24",
+        "n": 4,
+        "outside_shortfall": "16",
+        "shock": 60,
+        "topology": "dense",
+        "victim": 0
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "24",
+        "n": 4,
+        "outside_shortfall": "16",
+        "shock": 60,
+        "topology": "dense",
+        "victim": 1
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "24",
+        "n": 4,
+        "outside_shortfall": "16",
+        "shock": 60,
+        "topology": "dense",
+        "victim": 2
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "24",
+        "n": 4,
+        "outside_shortfall": "16",
+        "shock": 60,
+        "topology": "dense",
+        "victim": 3
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 6,
+        "outside_shortfall": "0",
+        "shock": 0,
+        "topology": "ring",
+        "victim": 0
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 6,
+        "outside_shortfall": "0",
+        "shock": 0,
+        "topology": "ring",
+        "victim": 1
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 6,
+        "outside_shortfall": "0",
+        "shock": 0,
+        "topology": "ring",
+        "victim": 2
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 6,
+        "outside_shortfall": "0",
+        "shock": 0,
+        "topology": "ring",
+        "victim": 3
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 6,
+        "outside_shortfall": "0",
+        "shock": 0,
+        "topology": "ring",
+        "victim": 4
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 6,
+        "outside_shortfall": "0",
+        "shock": 0,
+        "topology": "ring",
+        "victim": 5
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 6,
+        "outside_shortfall": "0",
+        "shock": 20,
+        "topology": "ring",
+        "victim": 0
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 6,
+        "outside_shortfall": "0",
+        "shock": 20,
+        "topology": "ring",
+        "victim": 1
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 6,
+        "outside_shortfall": "0",
+        "shock": 20,
+        "topology": "ring",
+        "victim": 2
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 6,
+        "outside_shortfall": "0",
+        "shock": 20,
+        "topology": "ring",
+        "victim": 3
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 6,
+        "outside_shortfall": "0",
+        "shock": 20,
+        "topology": "ring",
+        "victim": 4
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 6,
+        "outside_shortfall": "0",
+        "shock": 20,
+        "topology": "ring",
+        "victim": 5
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "12",
+        "n": 6,
+        "outside_shortfall": "8",
+        "shock": 40,
+        "topology": "ring",
+        "victim": 0
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "12",
+        "n": 6,
+        "outside_shortfall": "8",
+        "shock": 40,
+        "topology": "ring",
+        "victim": 1
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "12",
+        "n": 6,
+        "outside_shortfall": "8",
+        "shock": 40,
+        "topology": "ring",
+        "victim": 2
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "12",
+        "n": 6,
+        "outside_shortfall": "8",
+        "shock": 40,
+        "topology": "ring",
+        "victim": 3
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "12",
+        "n": 6,
+        "outside_shortfall": "8",
+        "shock": 40,
+        "topology": "ring",
+        "victim": 4
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "12",
+        "n": 6,
+        "outside_shortfall": "8",
+        "shock": 40,
+        "topology": "ring",
+        "victim": 5
+      },
+      {
+        "defaults": 2,
+        "internal_shortfall": "132/5",
+        "n": 6,
+        "outside_shortfall": "88/5",
+        "shock": 60,
+        "topology": "ring",
+        "victim": 0
+      },
+      {
+        "defaults": 2,
+        "internal_shortfall": "132/5",
+        "n": 6,
+        "outside_shortfall": "88/5",
+        "shock": 60,
+        "topology": "ring",
+        "victim": 1
+      },
+      {
+        "defaults": 2,
+        "internal_shortfall": "132/5",
+        "n": 6,
+        "outside_shortfall": "88/5",
+        "shock": 60,
+        "topology": "ring",
+        "victim": 2
+      },
+      {
+        "defaults": 2,
+        "internal_shortfall": "132/5",
+        "n": 6,
+        "outside_shortfall": "88/5",
+        "shock": 60,
+        "topology": "ring",
+        "victim": 3
+      },
+      {
+        "defaults": 2,
+        "internal_shortfall": "132/5",
+        "n": 6,
+        "outside_shortfall": "88/5",
+        "shock": 60,
+        "topology": "ring",
+        "victim": 4
+      },
+      {
+        "defaults": 2,
+        "internal_shortfall": "132/5",
+        "n": 6,
+        "outside_shortfall": "88/5",
+        "shock": 60,
+        "topology": "ring",
+        "victim": 5
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 6,
+        "outside_shortfall": "0",
+        "shock": 0,
+        "topology": "dense",
+        "victim": 0
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 6,
+        "outside_shortfall": "0",
+        "shock": 0,
+        "topology": "dense",
+        "victim": 1
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 6,
+        "outside_shortfall": "0",
+        "shock": 0,
+        "topology": "dense",
+        "victim": 2
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 6,
+        "outside_shortfall": "0",
+        "shock": 0,
+        "topology": "dense",
+        "victim": 3
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 6,
+        "outside_shortfall": "0",
+        "shock": 0,
+        "topology": "dense",
+        "victim": 4
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 6,
+        "outside_shortfall": "0",
+        "shock": 0,
+        "topology": "dense",
+        "victim": 5
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 6,
+        "outside_shortfall": "0",
+        "shock": 20,
+        "topology": "dense",
+        "victim": 0
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 6,
+        "outside_shortfall": "0",
+        "shock": 20,
+        "topology": "dense",
+        "victim": 1
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 6,
+        "outside_shortfall": "0",
+        "shock": 20,
+        "topology": "dense",
+        "victim": 2
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 6,
+        "outside_shortfall": "0",
+        "shock": 20,
+        "topology": "dense",
+        "victim": 3
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 6,
+        "outside_shortfall": "0",
+        "shock": 20,
+        "topology": "dense",
+        "victim": 4
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 6,
+        "outside_shortfall": "0",
+        "shock": 20,
+        "topology": "dense",
+        "victim": 5
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "12",
+        "n": 6,
+        "outside_shortfall": "8",
+        "shock": 40,
+        "topology": "dense",
+        "victim": 0
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "12",
+        "n": 6,
+        "outside_shortfall": "8",
+        "shock": 40,
+        "topology": "dense",
+        "victim": 1
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "12",
+        "n": 6,
+        "outside_shortfall": "8",
+        "shock": 40,
+        "topology": "dense",
+        "victim": 2
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "12",
+        "n": 6,
+        "outside_shortfall": "8",
+        "shock": 40,
+        "topology": "dense",
+        "victim": 3
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "12",
+        "n": 6,
+        "outside_shortfall": "8",
+        "shock": 40,
+        "topology": "dense",
+        "victim": 4
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "12",
+        "n": 6,
+        "outside_shortfall": "8",
+        "shock": 40,
+        "topology": "dense",
+        "victim": 5
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "24",
+        "n": 6,
+        "outside_shortfall": "16",
+        "shock": 60,
+        "topology": "dense",
+        "victim": 0
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "24",
+        "n": 6,
+        "outside_shortfall": "16",
+        "shock": 60,
+        "topology": "dense",
+        "victim": 1
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "24",
+        "n": 6,
+        "outside_shortfall": "16",
+        "shock": 60,
+        "topology": "dense",
+        "victim": 2
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "24",
+        "n": 6,
+        "outside_shortfall": "16",
+        "shock": 60,
+        "topology": "dense",
+        "victim": 3
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "24",
+        "n": 6,
+        "outside_shortfall": "16",
+        "shock": 60,
+        "topology": "dense",
+        "victim": 4
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "24",
+        "n": 6,
+        "outside_shortfall": "16",
+        "shock": 60,
+        "topology": "dense",
+        "victim": 5
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 8,
+        "outside_shortfall": "0",
+        "shock": 0,
+        "topology": "ring",
+        "victim": 0
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 8,
+        "outside_shortfall": "0",
+        "shock": 0,
+        "topology": "ring",
+        "victim": 1
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 8,
+        "outside_shortfall": "0",
+        "shock": 0,
+        "topology": "ring",
+        "victim": 2
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 8,
+        "outside_shortfall": "0",
+        "shock": 0,
+        "topology": "ring",
+        "victim": 3
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 8,
+        "outside_shortfall": "0",
+        "shock": 0,
+        "topology": "ring",
+        "victim": 4
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 8,
+        "outside_shortfall": "0",
+        "shock": 0,
+        "topology": "ring",
+        "victim": 5
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 8,
+        "outside_shortfall": "0",
+        "shock": 0,
+        "topology": "ring",
+        "victim": 6
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 8,
+        "outside_shortfall": "0",
+        "shock": 0,
+        "topology": "ring",
+        "victim": 7
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 8,
+        "outside_shortfall": "0",
+        "shock": 20,
+        "topology": "ring",
+        "victim": 0
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 8,
+        "outside_shortfall": "0",
+        "shock": 20,
+        "topology": "ring",
+        "victim": 1
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 8,
+        "outside_shortfall": "0",
+        "shock": 20,
+        "topology": "ring",
+        "victim": 2
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 8,
+        "outside_shortfall": "0",
+        "shock": 20,
+        "topology": "ring",
+        "victim": 3
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 8,
+        "outside_shortfall": "0",
+        "shock": 20,
+        "topology": "ring",
+        "victim": 4
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 8,
+        "outside_shortfall": "0",
+        "shock": 20,
+        "topology": "ring",
+        "victim": 5
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 8,
+        "outside_shortfall": "0",
+        "shock": 20,
+        "topology": "ring",
+        "victim": 6
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 8,
+        "outside_shortfall": "0",
+        "shock": 20,
+        "topology": "ring",
+        "victim": 7
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "12",
+        "n": 8,
+        "outside_shortfall": "8",
+        "shock": 40,
+        "topology": "ring",
+        "victim": 0
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "12",
+        "n": 8,
+        "outside_shortfall": "8",
+        "shock": 40,
+        "topology": "ring",
+        "victim": 1
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "12",
+        "n": 8,
+        "outside_shortfall": "8",
+        "shock": 40,
+        "topology": "ring",
+        "victim": 2
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "12",
+        "n": 8,
+        "outside_shortfall": "8",
+        "shock": 40,
+        "topology": "ring",
+        "victim": 3
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "12",
+        "n": 8,
+        "outside_shortfall": "8",
+        "shock": 40,
+        "topology": "ring",
+        "victim": 4
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "12",
+        "n": 8,
+        "outside_shortfall": "8",
+        "shock": 40,
+        "topology": "ring",
+        "victim": 5
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "12",
+        "n": 8,
+        "outside_shortfall": "8",
+        "shock": 40,
+        "topology": "ring",
+        "victim": 6
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "12",
+        "n": 8,
+        "outside_shortfall": "8",
+        "shock": 40,
+        "topology": "ring",
+        "victim": 7
+      },
+      {
+        "defaults": 2,
+        "internal_shortfall": "132/5",
+        "n": 8,
+        "outside_shortfall": "88/5",
+        "shock": 60,
+        "topology": "ring",
+        "victim": 0
+      },
+      {
+        "defaults": 2,
+        "internal_shortfall": "132/5",
+        "n": 8,
+        "outside_shortfall": "88/5",
+        "shock": 60,
+        "topology": "ring",
+        "victim": 1
+      },
+      {
+        "defaults": 2,
+        "internal_shortfall": "132/5",
+        "n": 8,
+        "outside_shortfall": "88/5",
+        "shock": 60,
+        "topology": "ring",
+        "victim": 2
+      },
+      {
+        "defaults": 2,
+        "internal_shortfall": "132/5",
+        "n": 8,
+        "outside_shortfall": "88/5",
+        "shock": 60,
+        "topology": "ring",
+        "victim": 3
+      },
+      {
+        "defaults": 2,
+        "internal_shortfall": "132/5",
+        "n": 8,
+        "outside_shortfall": "88/5",
+        "shock": 60,
+        "topology": "ring",
+        "victim": 4
+      },
+      {
+        "defaults": 2,
+        "internal_shortfall": "132/5",
+        "n": 8,
+        "outside_shortfall": "88/5",
+        "shock": 60,
+        "topology": "ring",
+        "victim": 5
+      },
+      {
+        "defaults": 2,
+        "internal_shortfall": "132/5",
+        "n": 8,
+        "outside_shortfall": "88/5",
+        "shock": 60,
+        "topology": "ring",
+        "victim": 6
+      },
+      {
+        "defaults": 2,
+        "internal_shortfall": "132/5",
+        "n": 8,
+        "outside_shortfall": "88/5",
+        "shock": 60,
+        "topology": "ring",
+        "victim": 7
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 8,
+        "outside_shortfall": "0",
+        "shock": 0,
+        "topology": "dense",
+        "victim": 0
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 8,
+        "outside_shortfall": "0",
+        "shock": 0,
+        "topology": "dense",
+        "victim": 1
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 8,
+        "outside_shortfall": "0",
+        "shock": 0,
+        "topology": "dense",
+        "victim": 2
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 8,
+        "outside_shortfall": "0",
+        "shock": 0,
+        "topology": "dense",
+        "victim": 3
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 8,
+        "outside_shortfall": "0",
+        "shock": 0,
+        "topology": "dense",
+        "victim": 4
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 8,
+        "outside_shortfall": "0",
+        "shock": 0,
+        "topology": "dense",
+        "victim": 5
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 8,
+        "outside_shortfall": "0",
+        "shock": 0,
+        "topology": "dense",
+        "victim": 6
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 8,
+        "outside_shortfall": "0",
+        "shock": 0,
+        "topology": "dense",
+        "victim": 7
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 8,
+        "outside_shortfall": "0",
+        "shock": 20,
+        "topology": "dense",
+        "victim": 0
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 8,
+        "outside_shortfall": "0",
+        "shock": 20,
+        "topology": "dense",
+        "victim": 1
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 8,
+        "outside_shortfall": "0",
+        "shock": 20,
+        "topology": "dense",
+        "victim": 2
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 8,
+        "outside_shortfall": "0",
+        "shock": 20,
+        "topology": "dense",
+        "victim": 3
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 8,
+        "outside_shortfall": "0",
+        "shock": 20,
+        "topology": "dense",
+        "victim": 4
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 8,
+        "outside_shortfall": "0",
+        "shock": 20,
+        "topology": "dense",
+        "victim": 5
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 8,
+        "outside_shortfall": "0",
+        "shock": 20,
+        "topology": "dense",
+        "victim": 6
+      },
+      {
+        "defaults": 0,
+        "internal_shortfall": "0",
+        "n": 8,
+        "outside_shortfall": "0",
+        "shock": 20,
+        "topology": "dense",
+        "victim": 7
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "12",
+        "n": 8,
+        "outside_shortfall": "8",
+        "shock": 40,
+        "topology": "dense",
+        "victim": 0
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "12",
+        "n": 8,
+        "outside_shortfall": "8",
+        "shock": 40,
+        "topology": "dense",
+        "victim": 1
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "12",
+        "n": 8,
+        "outside_shortfall": "8",
+        "shock": 40,
+        "topology": "dense",
+        "victim": 2
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "12",
+        "n": 8,
+        "outside_shortfall": "8",
+        "shock": 40,
+        "topology": "dense",
+        "victim": 3
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "12",
+        "n": 8,
+        "outside_shortfall": "8",
+        "shock": 40,
+        "topology": "dense",
+        "victim": 4
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "12",
+        "n": 8,
+        "outside_shortfall": "8",
+        "shock": 40,
+        "topology": "dense",
+        "victim": 5
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "12",
+        "n": 8,
+        "outside_shortfall": "8",
+        "shock": 40,
+        "topology": "dense",
+        "victim": 6
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "12",
+        "n": 8,
+        "outside_shortfall": "8",
+        "shock": 40,
+        "topology": "dense",
+        "victim": 7
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "24",
+        "n": 8,
+        "outside_shortfall": "16",
+        "shock": 60,
+        "topology": "dense",
+        "victim": 0
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "24",
+        "n": 8,
+        "outside_shortfall": "16",
+        "shock": 60,
+        "topology": "dense",
+        "victim": 1
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "24",
+        "n": 8,
+        "outside_shortfall": "16",
+        "shock": 60,
+        "topology": "dense",
+        "victim": 2
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "24",
+        "n": 8,
+        "outside_shortfall": "16",
+        "shock": 60,
+        "topology": "dense",
+        "victim": 3
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "24",
+        "n": 8,
+        "outside_shortfall": "16",
+        "shock": 60,
+        "topology": "dense",
+        "victim": 4
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "24",
+        "n": 8,
+        "outside_shortfall": "16",
+        "shock": 60,
+        "topology": "dense",
+        "victim": 5
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "24",
+        "n": 8,
+        "outside_shortfall": "16",
+        "shock": 60,
+        "topology": "dense",
+        "victim": 6
+      },
+      {
+        "defaults": 1,
+        "internal_shortfall": "24",
+        "n": 8,
+        "outside_shortfall": "16",
+        "shock": 60,
+        "topology": "dense",
+        "victim": 7
+      }
+    ],
+    "selected_proof": {
+      "bytes": 65395,
+      "statement": "attested aggregate outside claims >= paid; no fixed-point proof",
+      "verified": true
+    },
+    "status": "exact_restricted_regular_synthetic"
+  },
+  "m9": {
+    "observed": {
+      "daily_counts": {
+        "2023-03-06": {
+          "DAI_burn": 42,
+          "DAI_mint": 55,
+          "DAI_transfer": 6609,
+          "USDC_burn": 193,
+          "USDC_mint": 67,
+          "USDC_transfer": 66038
+        },
+        "2023-03-07": {
+          "DAI_burn": 60,
+          "DAI_mint": 46,
+          "DAI_transfer": 7762,
+          "USDC_burn": 348,
+          "USDC_mint": 54,
+          "USDC_transfer": 74703
+        },
+        "2023-03-08": {
+          "DAI_burn": 80,
+          "DAI_mint": 79,
+          "DAI_transfer": 7249,
+          "USDC_burn": 42,
+          "USDC_mint": 65,
+          "USDC_transfer": 71324
+        },
+        "2023-03-09": {
+          "DAI_burn": 262,
+          "DAI_mint": 114,
+          "DAI_transfer": 9806,
+          "USDC_burn": 210,
+          "USDC_mint": 50,
+          "USDC_transfer": 89397
+        },
+        "2023-03-10": {
+          "DAI_burn": 471,
+          "DAI_mint": 462,
+          "DAI_transfer": 16667,
+          "USDC_burn": 363,
+          "USDC_mint": 79,
+          "USDC_transfer": 149375
+        },
+        "2023-03-11": {
+          "DAI_burn": 1126,
+          "DAI_mint": 758,
+          "DAI_transfer": 58036,
+          "USDC_burn": 525,
+          "USDC_mint": 10,
+          "USDC_transfer": 320284
+        },
+        "2023-03-12": {
+          "DAI_burn": 406,
+          "DAI_mint": 492,
+          "DAI_transfer": 24341,
+          "USDC_burn": 198,
+          "USDC_mint": 21,
+          "USDC_transfer": 121267
+        },
+        "2023-03-13": {
+          "DAI_burn": 279,
+          "DAI_mint": 404,
+          "DAI_transfer": 21543,
+          "USDC_burn": 282,
+          "USDC_mint": 23,
+          "USDC_transfer": 122486
+        },
+        "2023-03-14": {
+          "DAI_burn": 224,
+          "DAI_mint": 179,
+          "DAI_transfer": 14174,
+          "USDC_burn": 18,
+          "USDC_mint": 15,
+          "USDC_transfer": 95000
+        },
+        "2023-03-15": {
+          "DAI_burn": 125,
+          "DAI_mint": 70,
+          "DAI_transfer": 12042,
+          "USDC_burn": 73,
+          "USDC_mint": 17,
+          "USDC_transfer": 79444
+        },
+        "2023-03-16": {
+          "DAI_burn": 154,
+          "DAI_mint": 64,
+          "DAI_transfer": 9670,
+          "USDC_burn": 143,
+          "USDC_mint": 38,
+          "USDC_transfer": 74408
+        },
+        "2023-03-17": {
+          "DAI_burn": 106,
+          "DAI_mint": 105,
+          "DAI_transfer": 10750,
+          "USDC_burn": 60,
+          "USDC_mint": 18,
+          "USDC_transfer": 77023
+        }
+      },
+      "event_count": 1548473,
+      "note": "Counts of ERC-20 events are not monetary amounts, unique users, fiat settlements or causal effects.",
+      "source": "M1 QA stored aggregate counts; raw historical payloads not reprocessed",
+      "source_digest": "a0f4ef09ea95ceaf781d7b3682e920608acbf606c580fd5df7f0e308e3982895",
+      "total": {
+        "DAI_burn": 3335,
+        "DAI_mint": 2828,
+        "DAI_transfer": 198649,
+        "USDC_burn": 2455,
+        "USDC_mint": 457,
+        "USDC_transfer": 1340749
+      },
+      "window_utc": "2023-03-06 through 2023-03-17"
+    },
+    "scenarios": [
+      {
+        "coupled_scenario": false,
+        "hypothetical_svb_asset_impairment": "0",
+        "outside_shortfall_billion_model_units": "0",
+        "payments": [
+          "133/10",
+          "40",
+          "5"
+        ]
+      },
+      {
+        "coupled_scenario": false,
+        "hypothetical_svb_asset_impairment": "1/4",
+        "outside_shortfall_billion_model_units": "133/40",
+        "payments": [
+          "399/40",
+          "40",
+          "5"
+        ]
+      },
+      {
+        "coupled_scenario": false,
+        "hypothetical_svb_asset_impairment": "1/2",
+        "outside_shortfall_billion_model_units": "133/20",
+        "payments": [
+          "133/20",
+          "40",
+          "5"
+        ]
+      },
+      {
+        "coupled_scenario": false,
+        "hypothetical_svb_asset_impairment": "1",
+        "outside_shortfall_billion_model_units": "133/10",
+        "payments": [
+          "0",
+          "40",
+          "5"
+        ]
+      },
+      {
+        "coupled_scenario": true,
+        "hypothetical_svb_asset_impairment": "0",
+        "outside_shortfall_billion_model_units": "0",
+        "payments": [
+          "133/10",
+          "40",
+          "5"
+        ]
+      },
+      {
+        "coupled_scenario": true,
+        "hypothetical_svb_asset_impairment": "1/4",
+        "outside_shortfall_billion_model_units": "133/40",
+        "payments": [
+          "399/40",
+          "1567/40",
+          "3967/800"
+        ]
+      },
+      {
+        "coupled_scenario": true,
+        "hypothetical_svb_asset_impairment": "1/2",
+        "outside_shortfall_billion_model_units": "133/20",
+        "payments": [
+          "133/20",
+          "767/20",
+          "1967/400"
+        ]
+      },
+      {
+        "coupled_scenario": true,
+        "hypothetical_svb_asset_impairment": "1",
+        "outside_shortfall_billion_model_units": "133/10",
+        "payments": [
+          "0",
+          "367/10",
+          "967/200"
+        ]
+      }
+    ],
+    "status": "partial_retrospective_no_raw_reprocessing"
+  }
+}

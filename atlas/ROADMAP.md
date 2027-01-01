@@ -1,0 +1,34 @@
+# ATLAS research roadmap
+
+Adaptive Trust, Liquidity and Systemic Risk Analytics. This project is the primary empirical financial case study of the author's May 2026 verifiable high-autonomy systems framework. It is a research implementation, with no live financial execution or regulatory certification.
+
+| Milestone | Indicative weeks | Deliverable and closure evidence | Dependency |
+|---|---:|---|---|
+| M0 | 1–3 | Search strategy, screened literature, competing-work matrix, bounded novelty statement, research protocol and threat model | Parent manuscript |
+| M1 | 4–5 | Frozen source scope, acquisition, checksums, coverage, preprocessing, licenses, validation and exceptions | M0 and access audit |
+| M2 | 6–9 | ATLAS-Bench synthetic double-entry ledger, hidden truth, fixtures, dataset card, leakage-safe partitions | M1 |
+| M3 | 10–13 | Exact accounting, reserve/equity/terminal and prefix liquidity predicates, uncertainty bounds, independent reference checks and property tests | M2 |
+| M4 | 14–17 | Independent evidence reconciliation, epoch binding, final claim gates beyond M3 conditional states, witness, escalation and challenge | M3 |
+| M5 | 18–22 | Real zero-knowledge proof for selected financial predicates, independent verifier, bounded arithmetic, actual measurements | M4 |
+| M6 | 23–24 | Pilot, sample-size justification, statistical and experimental preregistration | M3–M5 |
+| M7 | 25–29 | Frozen confirmatory comparisons, coverage-error frontier, security and overhead, confidence intervals, ablation | M6 |
+| M8 | 30–33 | Eisenberg–Noe baseline, sparse/dense uncertainty, checked clearing, stress scenarios, selected proof | M3,M5,M7 |
+| M9 | 34–37 | SVB–USDC–DAI retrospective case, event timeline, no-link/coupled sensitivity and observed vs assumed inventory | M1,M8 |
+| M10 | 38–41 | Independent reproduction, release manifests and reproducibility package | M7–M9 |
+| M11 | 42–45 | Thesis integration and methods/benchmark and network-risk manuscripts | M10 |
+| M12 | Later | Individually scoped MPC, forecasting, JEPA, post-quantum archival signatures, Delta authorization, cross-domain studies | Core results |
+
+The core studies are financial verification and historical evidence, not autonomous trading. No Supabase, paid data, cloud queries, financial accounts or live actions are necessary for M0/M1. Raw/derived third-party records stay outside Git, with source-specific terms and reproducible retrieval; commit only code, manifests and permitted documentation. Research milestones close according to measured criteria and recorded exceptions, not the calendar.
+
+Initial scope: US commercial bank quarter data 2019–2024, Treasury yields 2019–2024, SVB banking/holding-company disclosures, Circle reports Feb–Mar 2023, historical Ethereum March 6–17 2023 UTC (blocks/logs/token transfers/transactions), USDC/DAI daily market/supply data, PSM public documentation and retrospective reports. Use verified canonical chain/token identity and separate observed versus assumed inputs. Unknown liabilities remain explicitly unobserved.
+
+Status: M0 first-pass protocol and review completed (exhaustive review still open), M1 scoped acquisition/validation, M2 development ledger benchmark and optional noncommercial market-context blend complete. M3 conditional financial constraint engine and independent reference validation complete; M4 synthetic signed evidence reconciliation and local witness complete. M5 restricted aggregate proof implemented (full record linkage open); M6 disjoint pilot completed, preregistration HOLD; M7 exploratory comparator completed, confirmatory not run; M8 exact restricted clearing and selected aggregate proof, M9 source-limited retrospective and verified market reacquisition, M10 clean-package reproduction (not independent external), M11 manuscript/thesis drafts. See STATUS.md and thesis/COMPLETION_REVIEW.md. No confirmatory root generated or inspected.
+
+
+## Post-M11 research closure
+
+[Novelty resolution and closure roadmap R0–R6](research/NOVELTY_RESOLUTION.md) governs the revised investigation: literature adjudication, common evidence reference, proof/benchmark linkage, fresh prospective pilot, preregistered confirmation, evidence-to-network uncertainty propagation, external replication and manuscript closure. The five retired first-ever claims are not tasks to prove; three candidate contributions must each be adjudicated independently. No confirmatory run until independent review and registration. No new public name selected.
+
+R0/R1 update (2027-01-01 ET): expanded retrieval and selected adjudication completed, not exhaustive or independently reviewed. R1 reserve-only common reference prototype implemented on existing development cases; further reference design/review needed. R2–R6 remain dependent on the open gates above. No new confirmation or pilot.
+
+R2 update (2027-01-01 ET): ten matched development approaches, authorized-reader proof linkage (not private row-to-aggregate proof), fixed-count controls including margin rank, and R3 prospective design memo. R2 remains partial pending independent code/security review and external comparator scope. R3 pilot and R4 confirmation remain on HOLD. R5/R6 not started under the new roadmap.

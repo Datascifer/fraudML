@@ -1,0 +1,35 @@
+{
+  "confirmatory": false,
+  "counts_by_regime": {
+    "corrupt": {
+      "INSUFFICIENT": 256,
+      "custody_admissible": 179,
+      "directional_reference_errors": 0,
+      "registry_admissible": 77,
+      "truth_ADVERSE": 104,
+      "truth_FAVORABLE": 152
+    },
+    "missing": {
+      "INSUFFICIENT": 256,
+      "custody_admissible": 256,
+      "directional_reference_errors": 0,
+      "registry_admissible": 0,
+      "truth_ADVERSE": 104,
+      "truth_FAVORABLE": 152
+    },
+    "trusted": {
+      "ADVERSE": 67,
+      "FAVORABLE": 90,
+      "INSUFFICIENT": 99,
+      "custody_admissible": 256,
+      "directional_reference_errors": 0,
+      "registry_admissible": 256,
+      "truth_ADVERSE": 104,
+      "truth_FAVORABLE": 152
+    }
+  },
+  "reference_policy": "R1-draft-v0.1",
+  "seeds": 64,
+  "status": "development_only",
+  "views": 768
+}

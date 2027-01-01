@@ -1,0 +1,11 @@
+# Conditional financial network stress under incomplete exposure evidence
+**Companion network-risk manuscript draft, 2027-01-01; source-limited exploratory reconstruction**
+
+## Abstract
+We extend the ATLAS evidence framework with exact proportional clearing over regular one-currency synthetic debt networks and a retrospective source-limited SVB–USDC–DAI scenario. In 144 model cases, exact solver outcomes matched exhaustive default-set enumeration. Eighteen of 72 paired sparse/dense scenarios with identical margins differed in outside loss, demonstrating sensitivity, not empirical hidden-edge recovery. The historical study reaggregates scoped M1 Ethereum event counts, confirms historical Coin Metrics source checksums and calculates local noncommercial event statistics. Hypothetical linked/unlinked impairment scenarios change payment distributions but not aggregate outside shortfall for the chosen model. No causal, forecast, actual exposure or actual insolvency claim.
+
+## Model, inputs and methods
+Established [Eisenberg–Noe model](https://doi.org/10.1287/mnsc.47.2.236.9835); proportional limited liability, positive outside claims, no price, seniority, intraday or dynamic feedback. Exact Fraction solver and independent subset reference; separate outside/social-candidate and internal missed payments. [M8 methods and uncertainty](../experiments/M8_NETWORK.md). [M9 historical methods and sources](../experiments/M9_HISTORY.md). Public sources do not identify full bank/issuer obligations, daily reserve amounts, or hidden bilateral exposures.
+
+## Results and limitations
+M8 144 exact cases; maximal paired outside shortfall difference 8/5 invented units. One aggregate comparison proof verified, not a proof of the fixed point. M9 1,548,473 previously validated events, 12 observed market days per asset, no reprocessing full raw Ethereum here. Circle's $3.3B exposure and agency action contextualize potential access vs permanent loss. Four stylized shocks and two linked/unlinked models, not empirically calibrated. Historical PSM transmission already documented by Fed research. Complete PSM amounts, topology uncertainty, price dynamics, source-time alignment, external replication and model validity before empirical network-risk submission.

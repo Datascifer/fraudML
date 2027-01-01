@@ -1,0 +1,50 @@
+{
+  "cutoff": "2026-12-31",
+  "retrieved_at": "2027-01-01T00:13:32.757775+00:00",
+  "searches": [
+    {
+      "query_id": "S1",
+      "query": "proof of solvency cryptographic proof liabilities distributed auditing",
+      "url": "https://api.crossref.org/works?query.bibliographic=proof+of+solvency+cryptographic+proof+liabilities+distributed+auditing&filter=until-pub-date%3A2026-12-31&rows=20&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Ctype%2CURL%2Ccontainer-title",
+      "total_reported": 512392,
+      "retrieved": 20
+    },
+    {
+      "query_id": "S2",
+      "query": "zero knowledge proof financial accounting liabilities reconciliation collateral",
+      "url": "https://api.crossref.org/works?query.bibliographic=zero+knowledge+proof+financial+accounting+liabilities+reconciliation+collateral&filter=until-pub-date%3A2026-12-31&rows=20&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Ctype%2CURL%2Ccontainer-title",
+      "total_reported": 2009041,
+      "retrieved": 20
+    },
+    {
+      "query_id": "S3",
+      "query": "privacy preserving financial network analytics secure multiparty computation systemic risk stress testing",
+      "url": "https://api.crossref.org/works?query.bibliographic=privacy+preserving+financial+network+analytics+secure+multiparty+computation+systemic+risk+stress+testing&filter=until-pub-date%3A2026-12-31&rows=20&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Ctype%2CURL%2Ccontainer-title",
+      "total_reported": 196346,
+      "retrieved": 20
+    },
+    {
+      "query_id": "S4",
+      "query": "financial contagion clearing liquidity interbank network reconstruction",
+      "url": "https://api.crossref.org/works?query.bibliographic=financial+contagion+clearing+liquidity+interbank+network+reconstruction&filter=until-pub-date%3A2026-12-31&rows=20&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Ctype%2CURL%2Ccontainer-title",
+      "total_reported": 2294858,
+      "retrieved": 20
+    },
+    {
+      "query_id": "S5",
+      "query": "stablecoin reserves backing financial stability bank runs USDC Dai",
+      "url": "https://api.crossref.org/works?query.bibliographic=stablecoin+reserves+backing+financial+stability+bank+runs+USDC+Dai&filter=until-pub-date%3A2026-12-31&rows=20&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Ctype%2CURL%2Ccontainer-title",
+      "total_reported": 1933355,
+      "retrieved": 20
+    },
+    {
+      "query_id": "S6",
+      "query": "verifiable computation financial stress testing attestation transparency evidence",
+      "url": "https://api.crossref.org/works?query.bibliographic=verifiable+computation+financial+stress+testing+attestation+transparency+evidence&filter=until-pub-date%3A2026-12-31&rows=20&select=DOI%2Ctitle%2Cauthor%2Cpublished%2Ctype%2CURL%2Ccontainer-title",
+      "total_reported": 3561614,
+      "retrieved": 20
+    }
+  ],
+  "record_count": 120,
+  "unique_doi_count": 120
+}

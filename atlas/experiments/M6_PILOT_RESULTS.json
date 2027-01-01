@@ -1,0 +1,97 @@
+{
+  "case_views": 128,
+  "clean": {
+    "reconciled": {
+      "ADVERSE": 4,
+      "FAVORABLE": 2,
+      "INSUFFICIENT": 26
+    },
+    "self_report": {
+      "ADVERSE": 17,
+      "FAVORABLE": 15
+    }
+  },
+  "limitations": "no holdout, no unsupported label or H1, trusted aggregate attestation, no record circuit; pilot not confirmatory",
+  "pair_clean_directional_coverage_delta": {
+    "mean": -0.8125,
+    "n": 32,
+    "sd": 0.39655776945626603
+  },
+  "pair_false_favorable_delta": {
+    "mean": -0.03125,
+    "n": 32,
+    "sd": 0.08400268812903088
+  },
+  "pilot_root_revealed_after_run": "ca282b0476b199fdaad646000b05b842cd706fcc084cfd92206cc9586af3e7a2",
+  "pilot_root_sha256": "4c69056074dc475cb4a3779b178266777ffa83a6dedc1cd177bf4adf57d85f97",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "process_max_rss_kib": 21888,
+  "python": "3.12.16",
+  "seed_clusters": 32,
+  "selection": "one view per stratum per seed, regime index (index+stratum_index)%3; pilot seed domain >= 2^256",
+  "states": {
+    "reconciled": {
+      "ADVERSE": 4,
+      "FAVORABLE": 4,
+      "INSUFFICIENT": 120,
+      "false_adverse": 0,
+      "false_favorable": 1
+    },
+    "self_report": {
+      "ADVERSE": 23,
+      "FAVORABLE": 50,
+      "INSUFFICIENT": 55,
+      "false_adverse": 0,
+      "false_favorable": 5
+    }
+  },
+  "status": "independent_seed_pilot_not_confirmatory",
+  "timings": {
+    "reconciled": {
+      "proof_bytes": {
+        "max": 65387,
+        "median": 65386.0,
+        "min": 65385,
+        "n": 8,
+        "p95_nearest_rank": 65387
+      },
+      "prove_ms": {
+        "max": 124.73352100005286,
+        "median": 91.18019950000189,
+        "min": 67.34085599998707,
+        "n": 8,
+        "p95_nearest_rank": 124.73352100005286
+      },
+      "verify_ms": {
+        "max": 125.86614199994983,
+        "median": 97.43085450003264,
+        "min": 76.66821700001947,
+        "n": 8,
+        "p95_nearest_rank": 125.86614199994983
+      }
+    },
+    "self_report": {
+      "proof_bytes": {
+        "max": 65388,
+        "median": 65388,
+        "min": 65386,
+        "n": 73,
+        "p95_nearest_rank": 65388
+      },
+      "prove_ms": {
+        "max": 195.03317699991385,
+        "median": 88.95287699999699,
+        "min": 65.19706200003839,
+        "n": 73,
+        "p95_nearest_rank": 122.67469599999004
+      },
+      "verify_ms": {
+        "max": 160.59643999994933,
+        "median": 97.31436200002008,
+        "min": 74.648039000067,
+        "n": 73,
+        "p95_nearest_rank": 140.24992499992095
+      }
+    }
+  }
+}
