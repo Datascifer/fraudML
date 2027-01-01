@@ -121,3 +121,5 @@ R5.5–R5.6: [population completeness and common-source failure](research/R5_DOM
 R5.7–R5.8: [finite topology stress and bounded refinement](research/R5_TOPOLOGY_METHODS.md); exact finite candidate set, conditional cap optimization.
 
 R5.9: [integrated matched evidence-to-network study](research/R5_INTEGRATED_METHODS.md). Run `PYTHONPATH=src python -m atlas_systemic.r5_integrated_development` from atlas/. No private clearing proof, new data or confirmation.
+
+R5.10–R5.11: [identification and declared failure graph](research/R5_IDENTIFICATION_METHODS.md). Conditional only; no real dependency graph.

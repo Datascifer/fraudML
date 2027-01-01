@@ -1,0 +1,243 @@
+{
+  "classification_counts": {
+    "identified_above": 4254,
+    "identified_at_most": 3368,
+    "not_identified": 4042
+  },
+  "development_only": true,
+  "finite_threshold_cases": 11664,
+  "finite_world_evaluations": 38880,
+  "graphs": {
+    "anchor_shared": {
+      "a1+a2": {
+        "minimum_cover": [
+          "A"
+        ],
+        "robust_to_one_modeled_failure": false,
+        "single_failure_causes": [
+          "A",
+          "common"
+        ]
+      },
+      "a1+a2+b1": {
+        "minimum_cover": [
+          "common"
+        ],
+        "robust_to_one_modeled_failure": false,
+        "single_failure_causes": [
+          "common"
+        ]
+      },
+      "a1+a2+b1+anchor": {
+        "minimum_cover": [
+          "common"
+        ],
+        "robust_to_one_modeled_failure": false,
+        "single_failure_causes": [
+          "common"
+        ]
+      },
+      "a1+b1": {
+        "minimum_cover": [
+          "common"
+        ],
+        "robust_to_one_modeled_failure": false,
+        "single_failure_causes": [
+          "common"
+        ]
+      },
+      "a2+b1": {
+        "minimum_cover": [
+          "common"
+        ],
+        "robust_to_one_modeled_failure": false,
+        "single_failure_causes": [
+          "common"
+        ]
+      }
+    },
+    "multi_parent": {
+      "a1+a2": {
+        "minimum_cover": [
+          "A"
+        ],
+        "robust_to_one_modeled_failure": false,
+        "single_failure_causes": [
+          "A"
+        ]
+      },
+      "a1+a2+b1": {
+        "minimum_cover": [
+          "A",
+          "B"
+        ],
+        "robust_to_one_modeled_failure": true,
+        "single_failure_causes": []
+      },
+      "a1+a2+b1+anchor": {
+        "minimum_cover": [
+          "A",
+          "B",
+          "P"
+        ],
+        "robust_to_one_modeled_failure": true,
+        "single_failure_causes": []
+      },
+      "a1+b1": {
+        "minimum_cover": [
+          "cloud"
+        ],
+        "robust_to_one_modeled_failure": false,
+        "single_failure_causes": [
+          "cloud"
+        ]
+      },
+      "a2+b1": {
+        "minimum_cover": [
+          "A",
+          "B"
+        ],
+        "robust_to_one_modeled_failure": true,
+        "single_failure_causes": []
+      }
+    },
+    "separate": {
+      "a1+a2": {
+        "minimum_cover": [
+          "A"
+        ],
+        "robust_to_one_modeled_failure": false,
+        "single_failure_causes": [
+          "A"
+        ]
+      },
+      "a1+a2+b1": {
+        "minimum_cover": [
+          "A",
+          "B"
+        ],
+        "robust_to_one_modeled_failure": true,
+        "single_failure_causes": []
+      },
+      "a1+a2+b1+anchor": {
+        "minimum_cover": [
+          "A",
+          "B",
+          "P"
+        ],
+        "robust_to_one_modeled_failure": true,
+        "single_failure_causes": []
+      },
+      "a1+b1": {
+        "minimum_cover": [
+          "A",
+          "B"
+        ],
+        "robust_to_one_modeled_failure": true,
+        "single_failure_causes": []
+      },
+      "a2+b1": {
+        "minimum_cover": [
+          "A",
+          "B"
+        ],
+        "robust_to_one_modeled_failure": true,
+        "single_failure_causes": []
+      }
+    },
+    "shared": {
+      "a1+a2": {
+        "minimum_cover": [
+          "A"
+        ],
+        "robust_to_one_modeled_failure": false,
+        "single_failure_causes": [
+          "A",
+          "common"
+        ]
+      },
+      "a1+a2+b1": {
+        "minimum_cover": [
+          "common"
+        ],
+        "robust_to_one_modeled_failure": false,
+        "single_failure_causes": [
+          "common"
+        ]
+      },
+      "a1+a2+b1+anchor": {
+        "minimum_cover": [
+          "P",
+          "common"
+        ],
+        "robust_to_one_modeled_failure": true,
+        "single_failure_causes": []
+      },
+      "a1+b1": {
+        "minimum_cover": [
+          "common"
+        ],
+        "robust_to_one_modeled_failure": false,
+        "single_failure_causes": [
+          "common"
+        ]
+      },
+      "a2+b1": {
+        "minimum_cover": [
+          "common"
+        ],
+        "robust_to_one_modeled_failure": false,
+        "single_failure_causes": [
+          "common"
+        ]
+      }
+    },
+    "unknown": {
+      "a1+a2": {
+        "minimum_cover": [
+          "A"
+        ],
+        "robust_to_one_modeled_failure": false,
+        "single_failure_causes": [
+          "A"
+        ]
+      },
+      "a1+a2+b1": {
+        "minimum_cover": null,
+        "robust_to_one_modeled_failure": false
+      },
+      "a1+a2+b1+anchor": {
+        "minimum_cover": null,
+        "robust_to_one_modeled_failure": false
+      },
+      "a1+b1": {
+        "minimum_cover": null,
+        "robust_to_one_modeled_failure": false
+      },
+      "a2+b1": {
+        "minimum_cover": null,
+        "robust_to_one_modeled_failure": false
+      }
+    }
+  },
+  "scope": "exhaustive small illustrative scenarios, declared graph only, no new pilot",
+  "signed_observation_collision": {
+    "all_signatures_valid": true,
+    "losses_cents": [
+      "0",
+      "5"
+    ],
+    "observation_digest": "9b831bad68c6237db1493645e4932b74eea96ae2d6e9f07069224d4ee8c64439",
+    "transcripts_identical": true,
+    "worlds": [
+      [
+        5,
+        5
+      ],
+      [
+        10,
+        5
+      ]
+    ]
+  }
+}

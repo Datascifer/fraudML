@@ -96,3 +96,5 @@ R5.5–R5.6: checked FSB third-party risk toolkit, W3C PROV-DM and PCAOB staff P
 R5.7–R5.8 internal review: network reconstruction and robust stress testing predate ATLAS; candidate enumeration finite only. Exact cap refinement conditional on source validity, no independent review. See R5_TOPOLOGY_METHODS.md.
 
 R5.9 internal review: do not infer genuine independence from distinct signer keys or declared domains; authenticated ID equality does not establish amount accuracy. Exact numerical bounds conditioned on faulty evidence can fail. Compare abstention and errors jointly; do not treat absence as correct. Existing aggregate proof not linked to clearing. Independent financial, cryptographic, and statistical reviewers still required.
+
+R5.10–R5.11 internal review: incomplete-world transcript equivalence is not a crypto break; minima, caps, graph correctness and fault budgets require independent justification.
