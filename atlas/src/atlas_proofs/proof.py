@@ -60,7 +60,18 @@ def _bind(binding):
     require(binding["direction"] in (FAVORABLE,ADVERSE),"direction")
 
 def prove(left,right,binding,attestor_key):
-    """The trusted adapter attests aggregate commitments; the proof hides values."""
+    """Original public proof interface; discard private audit openings."""
+    proof, _ = prove_with_openings(left, right, binding, attestor_key)
+    return proof
+
+
+def prove_with_openings(left,right,binding,attestor_key):
+    """Generate proof plus separate PRIVATE openings for an authorized auditor.
+
+    Never serialize blinders into the public proof. Revealing them removes
+    commitment hiding (leaving a bounded discrete-log problem); an auditor
+    with the rows can recompute and see the exact aggregate amounts.
+    """
     _bind(binding)
     require(type(left) is int and type(right) is int and 0<=left<=MAX_TOTAL and 0<=right<=MAX_TOTAL,"aggregate domain")
     favorable=binding["direction"]==FAVORABLE
@@ -74,8 +85,9 @@ def prove(left,right,binding,attestor_key):
     signed=sign(DOMAIN,statement,attestor_key)
     # Bind attestor signature and all public commitments into Fiat-Shamir.
     transcript=digest(signed)
-    return {"statement":signed,"ranges":[range_prove(left,r,A,transcript,"left"),
+    proof = {"statement":signed,"ranges":[range_prove(left,r,A,transcript,"left"),
             range_prove(right,s,B,transcript,"right"),range_prove(delta,d,D,transcript,"difference")]}
+    return proof, {"left_blind": scalar(r).hex(), "right_blind": scalar(s).hex()}
 
 def verify_proof(proof,expected_binding,attestor_public):
     """Independent verification without openings or financial rows; false on malformed proof."""
