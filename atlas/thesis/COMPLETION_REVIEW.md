@@ -29,3 +29,7 @@ All milestones through M11 have been addressed in order, but **completion of the
 ## Research program summarized
 
 The main contribution is a bounded empirical framework that distinguishes computation, signed evidence, economic validity and governance. Real cryptography can verify a narrowly defined statement while the broader financial assertion fails; the pilot shows safety from abstention may exact an unacceptable coverage cost. A high-quality thesis can report negative or limited outcomes, but the planned confirmatory claim still requires its promised study design. Preserve all results and limitations in the manuscript rather than silently redefining success.
+
+### R5 additional development review — 2027-01-01 ET
+
+Multi-node rehearsal with matched economic states and two overlapping panels reveals the whole-network effect of invalid issuer scope and the inadequacy of merely counting finite intervals. Preserve the adverse coverage/utility finding; investigate independently substantiated aggregate caps and authorization scope without changing M4. No R3 fresh pilot, R4 confirmation or formal R5 completion. External second-reader, reference/security review and preregistration remain essential. See ../research/R5_MULTINODE_METHODS.md.

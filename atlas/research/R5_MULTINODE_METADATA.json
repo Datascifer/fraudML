@@ -1,0 +1,115 @@
+{
+  "ambiguity_example": {
+    "external_resources_cents": [
+      5,
+      5
+    ],
+    "honest_scope_bound": {
+      "lower_cents": "0",
+      "upper_cents": null
+    },
+    "identical_disclosed_outside_cents": [
+      5,
+      5
+    ],
+    "internal_claims_cents": [
+      [
+        0,
+        4
+      ],
+      [
+        4,
+        0
+      ]
+    ],
+    "latent_outside_worlds_cents": [
+      [
+        5,
+        5
+      ],
+      [
+        10,
+        5
+      ]
+    ],
+    "losses_exact_cents": [
+      "0",
+      "5"
+    ],
+    "scope": "hypothetical observational equivalence; no actual signed ledger or prevalence"
+  },
+  "confirmatory": false,
+  "distinct_development_ledgers": 256,
+  "evidence_patterns": {
+    "all_trusted": [],
+    "four_corrupt": [
+      "corrupt",
+      "corrupt",
+      "corrupt",
+      "corrupt"
+    ],
+    "four_missing": [
+      "missing",
+      "missing",
+      "missing",
+      "missing"
+    ],
+    "mixed_missing_corrupt": [
+      "missing",
+      "corrupt"
+    ],
+    "one_corrupt": [
+      "corrupt"
+    ],
+    "one_missing": [
+      "missing"
+    ],
+    "two_corrupt": [
+      "corrupt",
+      "corrupt"
+    ],
+    "two_missing": [
+      "missing",
+      "missing"
+    ]
+  },
+  "fresh_pilot": false,
+  "limitations": [
+    "panels overlap in clean ledgers; no pooling or independent-observation inference",
+    "nested joint failures are controlled assignments, not observed correlation or shared-custodian model",
+    "same hypothetical fixed internal claims and instant resource mapping as R5; no integrated accounting or observed exposures",
+    "outside upper unbounded if any admitted outside upper unknown; threshold direction conditional",
+    "clean issuer correct by construction; mixed stratum includes invalid issuer context",
+    "oracle reference privileged; no proof of clearing, probability estimate or actual solvency"
+  ],
+  "panel_files": {
+    "clean_only": "R5_MULTINODE_CLEAN_ONLY.json",
+    "mixed_strata": "R5_MULTINODE_MIXED_STRATA.json"
+  },
+  "seed_clusters": 64,
+  "shocks_cents": {
+    "common": [
+      12000000,
+      12000000,
+      12000000,
+      12000000
+    ],
+    "none": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "single": [
+      12000000,
+      0,
+      0,
+      0
+    ]
+  },
+  "status": "reused_development_only",
+  "thresholds_cents": [
+    0,
+    12000000
+  ]
+}

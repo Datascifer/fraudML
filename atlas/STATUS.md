@@ -41,3 +41,6 @@ Research-only novelty resolution plan documented in research/NOVELTY_RESOLUTION.
 | 2027-01-01 | Manuscript | Working draft v0.10 | Fixed-cutoff selective assurance and power/review assumptions revised. |
 | 2027-01-01 | R5 | Preparatory development only; formal gate open | 3,072 known-topology views on 768 reused focal cases; 1,536 explicit two-topology set views; conditional loss bounds, 824 corrupt independent truth misses vs 30 each strict/role-local; role-local adds 172 trusted/112 corrupt finite bounds, no extra observed misses. No private clearing proof or new data. |
 | 2027-01-01 | Manuscript | Working draft v0.11 | Restricted network evidence-bound derivation, matched outcomes and limitations. R3 pilot/R4 confirmation HOLD. |
+
+| 2027-01-01 | R5 multi-node | Preparatory only; formal R5 gate open | 64 mixed and 16 overlapping clean-only networks, 3,840 known-topology and 1,920 two-topology views; 121 local tests passed; all references contain model truth. Mixed context blocks finite strict/role-local upper; corruption threshold diagnostics. R5_MULTINODE_METHODS.md. |
+| 2027-01-01 | Manuscript | Working draft v0.12 | Joint evidence failure, conditional threshold, non-identification, negative usability finding. R0–R4 gates unchanged. |
