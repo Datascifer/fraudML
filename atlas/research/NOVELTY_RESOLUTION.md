@@ -84,3 +84,5 @@ R5_CAPS_METHODS.md extends fixed nominal W with disjoint/group cap feasible set,
 R5.5–R5.6 preparatory: source/domain quorum and ID anchor mitigate known shared-source omission but cannot identify hidden shared lineage or wrong amounts. N6–N8 unresolved. See R5_DOMAINS_METHODS.md.
 
 R5.7–R5.8: topology-set sensitivity and conditional numerical gap quantified, neither new mechanism nor established novelty. N6–N8 stay open.
+
+R5.9 integrated controlled development: same latent economics across provenance/scope failures, conditional stress bounds, refusal and finite topology candidates; separate real aggregate proof diagnostic. This is candidate evidence supporting N6–N8 research relevance, NOT adjudication of originality or proof of general methods superiority. Hidden common-source value failure and coverage trade-offs preserved; no prospective inference.

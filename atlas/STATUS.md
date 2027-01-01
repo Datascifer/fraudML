@@ -50,3 +50,5 @@ Research-only novelty resolution plan documented in research/NOVELTY_RESOLUTION.
 | 2027-01-01 | R5.5–R5.6 | Preparatory experiment | Signed inventory quorum versus declared domain and ID anchor; correlated omission/amount and outages; hidden dependence remains unresolved. Manuscript v0.14. |
 
 | 2027-01-01 | R5.7–R5.8 | Development only | 43 finite candidates; ring/dense misses candidate loss in 31/48 mixed and 6/12 clean groups; 120 refinement views; manuscript v0.15. Formal R5 open. |
+
+| 2027-01-01 | R5.9 | Integrated development only | 720 condition cells / 6,480 method cells, 96 matched node proof diagnostic views; manuscript v0.16. Signed/declared/anchored shared amount failure persists; conditional risk bound not financial truth. |
