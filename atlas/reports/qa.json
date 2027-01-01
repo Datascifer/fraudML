@@ -1,0 +1,1659 @@
+{
+  "bank": {
+    "cross_source": {
+      "comparisons": {
+        "assets_kusd__assets_kusd": {
+          "compared": 117860,
+          "exact": 117860,
+          "max_abs_kusd": 0,
+          "within_1_kusd": 117860
+        },
+        "equity_kusd__equity_bank_kusd": {
+          "compared": 117860,
+          "exact": 117860,
+          "max_abs_kusd": 0,
+          "within_1_kusd": 117860
+        },
+        "equity_kusd__equity_total_kusd": {
+          "compared": 117860,
+          "exact": 115078,
+          "max_abs_kusd": 811000,
+          "within_1_kusd": 115120
+        },
+        "liabilities_kusd__liabilities_kusd": {
+          "compared": 117860,
+          "exact": 117860,
+          "max_abs_kusd": 0,
+          "within_1_kusd": 117860
+        }
+      },
+      "fdic_only": 408,
+      "ffiec_only": 2,
+      "matched": 117860
+    },
+    "fdic_total": 118268,
+    "ffiec_total": 117863,
+    "quarters": {
+      "20190331": {
+        "common_cert": 5411,
+        "fdic_identity": {
+          "checked": 5411,
+          "exact": 4910,
+          "max_abs_kusd": 799209,
+          "nonzero": 501
+        },
+        "fdic_only_certs": 17,
+        "fdic_rows": 5428,
+        "ffiec_identity": {
+          "checked": 5411,
+          "exact": 5031,
+          "max_abs_kusd": 1,
+          "nonzero": 380
+        },
+        "ffiec_missing": {
+          "assets_kusd": 0,
+          "deposits_total_kusd": 7,
+          "equity_total_kusd": 0,
+          "liabilities_kusd": 0
+        },
+        "ffiec_only_certs": 0,
+        "ffiec_por_rows": 5411,
+        "ffiec_rc_rows": 5411,
+        "ffiec_scope": {
+          "RCFD": 75,
+          "RCON": 5336
+        },
+        "por_missing_rc": 0,
+        "rc_missing_por": 0,
+        "status": "parsed"
+      },
+      "20190630": {
+        "common_cert": 5352,
+        "fdic_identity": {
+          "checked": 5352,
+          "exact": 4877,
+          "max_abs_kusd": 796751,
+          "nonzero": 475
+        },
+        "fdic_only_certs": 17,
+        "fdic_rows": 5369,
+        "ffiec_identity": {
+          "checked": 5352,
+          "exact": 4996,
+          "max_abs_kusd": 1,
+          "nonzero": 356
+        },
+        "ffiec_missing": {
+          "assets_kusd": 0,
+          "deposits_total_kusd": 7,
+          "equity_total_kusd": 0,
+          "liabilities_kusd": 0
+        },
+        "ffiec_only_certs": 0,
+        "ffiec_por_rows": 5352,
+        "ffiec_rc_rows": 5352,
+        "ffiec_scope": {
+          "RCFD": 73,
+          "RCON": 5279
+        },
+        "por_missing_rc": 0,
+        "rc_missing_por": 0,
+        "status": "parsed"
+      },
+      "20190930": {
+        "common_cert": 5308,
+        "fdic_identity": {
+          "checked": 5308,
+          "exact": 4822,
+          "max_abs_kusd": 800710,
+          "nonzero": 486
+        },
+        "fdic_only_certs": 17,
+        "fdic_rows": 5325,
+        "ffiec_identity": {
+          "checked": 5308,
+          "exact": 4941,
+          "max_abs_kusd": 1,
+          "nonzero": 367
+        },
+        "ffiec_missing": {
+          "assets_kusd": 0,
+          "deposits_total_kusd": 7,
+          "equity_total_kusd": 0,
+          "liabilities_kusd": 0
+        },
+        "ffiec_only_certs": 0,
+        "ffiec_por_rows": 5308,
+        "ffiec_rc_rows": 5308,
+        "ffiec_scope": {
+          "RCFD": 72,
+          "RCON": 5236
+        },
+        "por_missing_rc": 0,
+        "rc_missing_por": 0,
+        "status": "parsed"
+      },
+      "20191231": {
+        "common_cert": 5227,
+        "fdic_identity": {
+          "checked": 5227,
+          "exact": 4758,
+          "max_abs_kusd": 800627,
+          "nonzero": 469
+        },
+        "fdic_only_certs": 17,
+        "fdic_rows": 5244,
+        "ffiec_identity": {
+          "checked": 5227,
+          "exact": 4877,
+          "max_abs_kusd": 1,
+          "nonzero": 350
+        },
+        "ffiec_missing": {
+          "assets_kusd": 0,
+          "deposits_total_kusd": 6,
+          "equity_total_kusd": 0,
+          "liabilities_kusd": 0
+        },
+        "ffiec_only_certs": 0,
+        "ffiec_por_rows": 5227,
+        "ffiec_rc_rows": 5227,
+        "ffiec_scope": {
+          "RCFD": 72,
+          "RCON": 5155
+        },
+        "por_missing_rc": 0,
+        "rc_missing_por": 0,
+        "status": "parsed"
+      },
+      "20200331": {
+        "common_cert": 5165,
+        "fdic_identity": {
+          "checked": 5165,
+          "exact": 4681,
+          "max_abs_kusd": 800532,
+          "nonzero": 484
+        },
+        "fdic_only_certs": 17,
+        "fdic_rows": 5182,
+        "ffiec_identity": {
+          "checked": 5165,
+          "exact": 4795,
+          "max_abs_kusd": 1,
+          "nonzero": 370
+        },
+        "ffiec_missing": {
+          "assets_kusd": 0,
+          "deposits_total_kusd": 11,
+          "equity_total_kusd": 0,
+          "liabilities_kusd": 0
+        },
+        "ffiec_only_certs": 0,
+        "ffiec_por_rows": 5165,
+        "ffiec_rc_rows": 5165,
+        "ffiec_scope": {
+          "RCFD": 84,
+          "RCON": 5081
+        },
+        "por_missing_rc": 0,
+        "rc_missing_por": 0,
+        "status": "parsed"
+      },
+      "20200630": {
+        "common_cert": 5114,
+        "fdic_identity": {
+          "checked": 5114,
+          "exact": 4648,
+          "max_abs_kusd": 800567,
+          "nonzero": 466
+        },
+        "fdic_only_certs": 17,
+        "fdic_rows": 5131,
+        "ffiec_identity": {
+          "checked": 5114,
+          "exact": 4758,
+          "max_abs_kusd": 1,
+          "nonzero": 356
+        },
+        "ffiec_missing": {
+          "assets_kusd": 0,
+          "deposits_total_kusd": 17,
+          "equity_total_kusd": 0,
+          "liabilities_kusd": 0
+        },
+        "ffiec_only_certs": 0,
+        "ffiec_por_rows": 5114,
+        "ffiec_rc_rows": 5114,
+        "ffiec_scope": {
+          "RCFD": 85,
+          "RCON": 5029
+        },
+        "por_missing_rc": 0,
+        "rc_missing_por": 0,
+        "status": "parsed"
+      },
+      "20200930": {
+        "common_cert": 5081,
+        "fdic_identity": {
+          "checked": 5081,
+          "exact": 4604,
+          "max_abs_kusd": 800435,
+          "nonzero": 477
+        },
+        "fdic_only_certs": 17,
+        "fdic_rows": 5098,
+        "ffiec_identity": {
+          "checked": 5082,
+          "exact": 4720,
+          "max_abs_kusd": 1,
+          "nonzero": 362
+        },
+        "ffiec_missing": {
+          "assets_kusd": 0,
+          "deposits_total_kusd": 18,
+          "equity_total_kusd": 0,
+          "liabilities_kusd": 0
+        },
+        "ffiec_only_certs": 0,
+        "ffiec_por_rows": 5082,
+        "ffiec_rc_rows": 5082,
+        "ffiec_scope": {
+          "RCFD": 85,
+          "RCON": 4997
+        },
+        "por_missing_rc": 0,
+        "rc_missing_por": 0,
+        "status": "parsed"
+      },
+      "20201231": {
+        "common_cert": 5050,
+        "fdic_identity": {
+          "checked": 5050,
+          "exact": 4609,
+          "max_abs_kusd": 800323,
+          "nonzero": 441
+        },
+        "fdic_only_certs": 17,
+        "fdic_rows": 5067,
+        "ffiec_identity": {
+          "checked": 5050,
+          "exact": 4726,
+          "max_abs_kusd": 1,
+          "nonzero": 324
+        },
+        "ffiec_missing": {
+          "assets_kusd": 0,
+          "deposits_total_kusd": 18,
+          "equity_total_kusd": 0,
+          "liabilities_kusd": 0
+        },
+        "ffiec_only_certs": 0,
+        "ffiec_por_rows": 5050,
+        "ffiec_rc_rows": 5050,
+        "ffiec_scope": {
+          "RCFD": 85,
+          "RCON": 4965
+        },
+        "por_missing_rc": 0,
+        "rc_missing_por": 0,
+        "status": "parsed"
+      },
+      "20210331": {
+        "common_cert": 5027,
+        "fdic_identity": {
+          "checked": 5027,
+          "exact": 4545,
+          "max_abs_kusd": 800204,
+          "nonzero": 482
+        },
+        "fdic_only_certs": 17,
+        "fdic_rows": 5044,
+        "ffiec_identity": {
+          "checked": 5027,
+          "exact": 4664,
+          "max_abs_kusd": 1,
+          "nonzero": 363
+        },
+        "ffiec_missing": {
+          "assets_kusd": 0,
+          "deposits_total_kusd": 20,
+          "equity_total_kusd": 0,
+          "liabilities_kusd": 0
+        },
+        "ffiec_only_certs": 0,
+        "ffiec_por_rows": 5027,
+        "ffiec_rc_rows": 5027,
+        "ffiec_scope": {
+          "RCFD": 86,
+          "RCON": 4941
+        },
+        "por_missing_rc": 0,
+        "rc_missing_por": 0,
+        "status": "parsed"
+      },
+      "20210630": {
+        "common_cert": 4998,
+        "fdic_identity": {
+          "checked": 4998,
+          "exact": 4876,
+          "max_abs_kusd": 805087,
+          "nonzero": 122
+        },
+        "fdic_only_certs": 17,
+        "fdic_rows": 5015,
+        "ffiec_identity": {
+          "checked": 4998,
+          "exact": 4998,
+          "max_abs_kusd": 0,
+          "nonzero": 0
+        },
+        "ffiec_missing": {
+          "assets_kusd": 0,
+          "deposits_total_kusd": 20,
+          "equity_total_kusd": 0,
+          "liabilities_kusd": 0
+        },
+        "ffiec_only_certs": 0,
+        "ffiec_por_rows": 4998,
+        "ffiec_rc_rows": 4998,
+        "ffiec_scope": {
+          "RCFD": 85,
+          "RCON": 4913
+        },
+        "por_missing_rc": 0,
+        "rc_missing_por": 0,
+        "status": "parsed"
+      },
+      "20210930": {
+        "common_cert": 4962,
+        "fdic_identity": {
+          "checked": 4962,
+          "exact": 4840,
+          "max_abs_kusd": 804910,
+          "nonzero": 122
+        },
+        "fdic_only_certs": 17,
+        "fdic_rows": 4979,
+        "ffiec_identity": {
+          "checked": 4962,
+          "exact": 4962,
+          "max_abs_kusd": 0,
+          "nonzero": 0
+        },
+        "ffiec_missing": {
+          "assets_kusd": 0,
+          "deposits_total_kusd": 20,
+          "equity_total_kusd": 0,
+          "liabilities_kusd": 0
+        },
+        "ffiec_only_certs": 0,
+        "ffiec_por_rows": 4962,
+        "ffiec_rc_rows": 4962,
+        "ffiec_scope": {
+          "RCFD": 85,
+          "RCON": 4877
+        },
+        "por_missing_rc": 0,
+        "rc_missing_por": 0,
+        "status": "parsed"
+      },
+      "20211231": {
+        "common_cert": 4887,
+        "fdic_identity": {
+          "checked": 4887,
+          "exact": 4770,
+          "max_abs_kusd": 637796,
+          "nonzero": 117
+        },
+        "fdic_only_certs": 17,
+        "fdic_rows": 4904,
+        "ffiec_identity": {
+          "checked": 4887,
+          "exact": 4887,
+          "max_abs_kusd": 0,
+          "nonzero": 0
+        },
+        "ffiec_missing": {
+          "assets_kusd": 0,
+          "deposits_total_kusd": 19,
+          "equity_total_kusd": 0,
+          "liabilities_kusd": 0
+        },
+        "ffiec_only_certs": 0,
+        "ffiec_por_rows": 4887,
+        "ffiec_rc_rows": 4887,
+        "ffiec_scope": {
+          "RCFD": 84,
+          "RCON": 4803
+        },
+        "por_missing_rc": 0,
+        "rc_missing_por": 0,
+        "status": "parsed"
+      },
+      "20220331": {
+        "common_cert": 4844,
+        "fdic_identity": {
+          "checked": 4844,
+          "exact": 4731,
+          "max_abs_kusd": 637589,
+          "nonzero": 113
+        },
+        "fdic_only_certs": 17,
+        "fdic_rows": 4861,
+        "ffiec_identity": {
+          "checked": 4844,
+          "exact": 4844,
+          "max_abs_kusd": 0,
+          "nonzero": 0
+        },
+        "ffiec_missing": {
+          "assets_kusd": 0,
+          "deposits_total_kusd": 20,
+          "equity_total_kusd": 0,
+          "liabilities_kusd": 0
+        },
+        "ffiec_only_certs": 0,
+        "ffiec_por_rows": 4844,
+        "ffiec_rc_rows": 4844,
+        "ffiec_scope": {
+          "RCFD": 86,
+          "RCON": 4758
+        },
+        "por_missing_rc": 0,
+        "rc_missing_por": 0,
+        "status": "parsed"
+      },
+      "20220630": {
+        "common_cert": 4821,
+        "fdic_identity": {
+          "checked": 4821,
+          "exact": 4710,
+          "max_abs_kusd": 633324,
+          "nonzero": 111
+        },
+        "fdic_only_certs": 17,
+        "fdic_rows": 4838,
+        "ffiec_identity": {
+          "checked": 4821,
+          "exact": 4821,
+          "max_abs_kusd": 0,
+          "nonzero": 0
+        },
+        "ffiec_missing": {
+          "assets_kusd": 0,
+          "deposits_total_kusd": 20,
+          "equity_total_kusd": 0,
+          "liabilities_kusd": 0
+        },
+        "ffiec_only_certs": 0,
+        "ffiec_por_rows": 4821,
+        "ffiec_rc_rows": 4821,
+        "ffiec_scope": {
+          "RCFD": 85,
+          "RCON": 4736
+        },
+        "por_missing_rc": 0,
+        "rc_missing_por": 0,
+        "status": "parsed"
+      },
+      "20220930": {
+        "common_cert": 4796,
+        "fdic_identity": {
+          "checked": 4796,
+          "exact": 4685,
+          "max_abs_kusd": 634767,
+          "nonzero": 111
+        },
+        "fdic_only_certs": 17,
+        "fdic_rows": 4813,
+        "ffiec_identity": {
+          "checked": 4796,
+          "exact": 4796,
+          "max_abs_kusd": 0,
+          "nonzero": 0
+        },
+        "ffiec_missing": {
+          "assets_kusd": 0,
+          "deposits_total_kusd": 23,
+          "equity_total_kusd": 0,
+          "liabilities_kusd": 0
+        },
+        "ffiec_only_certs": 0,
+        "ffiec_por_rows": 4796,
+        "ffiec_rc_rows": 4796,
+        "ffiec_scope": {
+          "RCFD": 84,
+          "RCON": 4712
+        },
+        "por_missing_rc": 0,
+        "rc_missing_por": 0,
+        "status": "parsed"
+      },
+      "20221231": {
+        "common_cert": 4756,
+        "fdic_identity": {
+          "checked": 4756,
+          "exact": 4644,
+          "max_abs_kusd": 634708,
+          "nonzero": 112
+        },
+        "fdic_only_certs": 17,
+        "fdic_rows": 4773,
+        "ffiec_identity": {
+          "checked": 4756,
+          "exact": 4756,
+          "max_abs_kusd": 0,
+          "nonzero": 0
+        },
+        "ffiec_missing": {
+          "assets_kusd": 0,
+          "deposits_total_kusd": 23,
+          "equity_total_kusd": 0,
+          "liabilities_kusd": 0
+        },
+        "ffiec_only_certs": 0,
+        "ffiec_por_rows": 4756,
+        "ffiec_rc_rows": 4756,
+        "ffiec_scope": {
+          "RCFD": 83,
+          "RCON": 4673
+        },
+        "por_missing_rc": 0,
+        "rc_missing_por": 0,
+        "status": "parsed"
+      },
+      "20230331": {
+        "common_cert": 4723,
+        "fdic_identity": {
+          "checked": 4723,
+          "exact": 4616,
+          "max_abs_kusd": 681000,
+          "nonzero": 107
+        },
+        "fdic_only_certs": 17,
+        "fdic_rows": 4740,
+        "ffiec_identity": {
+          "checked": 4724,
+          "exact": 4724,
+          "max_abs_kusd": 0,
+          "nonzero": 0
+        },
+        "ffiec_missing": {
+          "assets_kusd": 0,
+          "deposits_total_kusd": 24,
+          "equity_total_kusd": 0,
+          "liabilities_kusd": 0
+        },
+        "ffiec_only_certs": 1,
+        "ffiec_por_rows": 4724,
+        "ffiec_rc_rows": 4724,
+        "ffiec_scope": {
+          "RCFD": 81,
+          "RCON": 4643
+        },
+        "por_missing_rc": 0,
+        "rc_missing_por": 0,
+        "status": "parsed"
+      },
+      "20230630": {
+        "common_cert": 4697,
+        "fdic_identity": {
+          "checked": 4697,
+          "exact": 4590,
+          "max_abs_kusd": 657000,
+          "nonzero": 107
+        },
+        "fdic_only_certs": 17,
+        "fdic_rows": 4714,
+        "ffiec_identity": {
+          "checked": 4697,
+          "exact": 4697,
+          "max_abs_kusd": 0,
+          "nonzero": 0
+        },
+        "ffiec_missing": {
+          "assets_kusd": 0,
+          "deposits_total_kusd": 23,
+          "equity_total_kusd": 0,
+          "liabilities_kusd": 0
+        },
+        "ffiec_only_certs": 0,
+        "ffiec_por_rows": 4697,
+        "ffiec_rc_rows": 4697,
+        "ffiec_scope": {
+          "RCFD": 79,
+          "RCON": 4618
+        },
+        "por_missing_rc": 0,
+        "rc_missing_por": 0,
+        "status": "parsed"
+      },
+      "20230930": {
+        "common_cert": 4669,
+        "fdic_identity": {
+          "checked": 4669,
+          "exact": 4560,
+          "max_abs_kusd": 660000,
+          "nonzero": 109
+        },
+        "fdic_only_certs": 17,
+        "fdic_rows": 4686,
+        "ffiec_identity": {
+          "checked": 4669,
+          "exact": 4669,
+          "max_abs_kusd": 0,
+          "nonzero": 0
+        },
+        "ffiec_missing": {
+          "assets_kusd": 0,
+          "deposits_total_kusd": 23,
+          "equity_total_kusd": 0,
+          "liabilities_kusd": 0
+        },
+        "ffiec_only_certs": 0,
+        "ffiec_por_rows": 4669,
+        "ffiec_rc_rows": 4669,
+        "ffiec_scope": {
+          "RCFD": 81,
+          "RCON": 4588
+        },
+        "por_missing_rc": 0,
+        "rc_missing_por": 0,
+        "status": "parsed"
+      },
+      "20231231": {
+        "common_cert": 4641,
+        "fdic_identity": {
+          "checked": 4641,
+          "exact": 4533,
+          "max_abs_kusd": 766000,
+          "nonzero": 108
+        },
+        "fdic_only_certs": 17,
+        "fdic_rows": 4658,
+        "ffiec_identity": {
+          "checked": 4641,
+          "exact": 4641,
+          "max_abs_kusd": 0,
+          "nonzero": 0
+        },
+        "ffiec_missing": {
+          "assets_kusd": 0,
+          "deposits_total_kusd": 23,
+          "equity_total_kusd": 0,
+          "liabilities_kusd": 0
+        },
+        "ffiec_only_certs": 0,
+        "ffiec_por_rows": 4641,
+        "ffiec_rc_rows": 4641,
+        "ffiec_scope": {
+          "RCFD": 81,
+          "RCON": 4560
+        },
+        "por_missing_rc": 0,
+        "rc_missing_por": 0,
+        "status": "parsed"
+      },
+      "20240331": {
+        "common_cert": 4623,
+        "fdic_identity": {
+          "checked": 4623,
+          "exact": 4516,
+          "max_abs_kusd": 789000,
+          "nonzero": 107
+        },
+        "fdic_only_certs": 17,
+        "fdic_rows": 4640,
+        "ffiec_identity": {
+          "checked": 4623,
+          "exact": 4623,
+          "max_abs_kusd": 0,
+          "nonzero": 0
+        },
+        "ffiec_missing": {
+          "assets_kusd": 0,
+          "deposits_total_kusd": 24,
+          "equity_total_kusd": 0,
+          "liabilities_kusd": 0
+        },
+        "ffiec_only_certs": 0,
+        "ffiec_por_rows": 4623,
+        "ffiec_rc_rows": 4623,
+        "ffiec_scope": {
+          "RCFD": 82,
+          "RCON": 4541
+        },
+        "por_missing_rc": 0,
+        "rc_missing_por": 0,
+        "status": "parsed"
+      },
+      "20240630": {
+        "common_cert": 4593,
+        "fdic_identity": {
+          "checked": 4593,
+          "exact": 4489,
+          "max_abs_kusd": 811000,
+          "nonzero": 104
+        },
+        "fdic_only_certs": 17,
+        "fdic_rows": 4610,
+        "ffiec_identity": {
+          "checked": 4594,
+          "exact": 4594,
+          "max_abs_kusd": 0,
+          "nonzero": 0
+        },
+        "ffiec_missing": {
+          "assets_kusd": 0,
+          "deposits_total_kusd": 22,
+          "equity_total_kusd": 0,
+          "liabilities_kusd": 0
+        },
+        "ffiec_only_certs": 1,
+        "ffiec_por_rows": 4594,
+        "ffiec_rc_rows": 4594,
+        "ffiec_scope": {
+          "RCFD": 82,
+          "RCON": 4512
+        },
+        "por_missing_rc": 0,
+        "rc_missing_por": 0,
+        "status": "parsed"
+      },
+      "20240930": {
+        "common_cert": 4572,
+        "fdic_identity": {
+          "checked": 4572,
+          "exact": 4470,
+          "max_abs_kusd": 796000,
+          "nonzero": 102
+        },
+        "fdic_only_certs": 17,
+        "fdic_rows": 4589,
+        "ffiec_identity": {
+          "checked": 4572,
+          "exact": 4572,
+          "max_abs_kusd": 0,
+          "nonzero": 0
+        },
+        "ffiec_missing": {
+          "assets_kusd": 0,
+          "deposits_total_kusd": 22,
+          "equity_total_kusd": 0,
+          "liabilities_kusd": 0
+        },
+        "ffiec_only_certs": 0,
+        "ffiec_por_rows": 4572,
+        "ffiec_rc_rows": 4572,
+        "ffiec_scope": {
+          "RCFD": 82,
+          "RCON": 4490
+        },
+        "por_missing_rc": 0,
+        "rc_missing_por": 0,
+        "status": "parsed"
+      },
+      "20241231": {
+        "common_cert": 4543,
+        "fdic_identity": {
+          "checked": 4543,
+          "exact": 4445,
+          "max_abs_kusd": 760000,
+          "nonzero": 98
+        },
+        "fdic_only_certs": 17,
+        "fdic_rows": 4560,
+        "ffiec_identity": {
+          "checked": 4543,
+          "exact": 4543,
+          "max_abs_kusd": 0,
+          "nonzero": 0
+        },
+        "ffiec_missing": {
+          "assets_kusd": 0,
+          "deposits_total_kusd": 22,
+          "equity_total_kusd": 0,
+          "liabilities_kusd": 0
+        },
+        "ffiec_only_certs": 0,
+        "ffiec_por_rows": 4543,
+        "ffiec_rc_rows": 4543,
+        "ffiec_scope": {
+          "RCFD": 82,
+          "RCON": 4461
+        },
+        "por_missing_rc": 0,
+        "rc_missing_por": 0,
+        "status": "parsed"
+      }
+    }
+  },
+  "disclosures": {
+    "circle": {
+      "feb2023.pdf": {
+        "extracted_chars": 8432,
+        "pages": 6,
+        "scope": "point-in-time reserve exam, not audit of all company liabilities"
+      },
+      "mar2023.pdf": {
+        "extracted_chars": 7514,
+        "pages": 5,
+        "scope": "point-in-time reserve exam, not audit of all company liabilities"
+      }
+    },
+    "sec_balance_with_nci": 0,
+    "sec_concepts": 4
+  },
+  "ethereum": {
+    "2023-03-06": {
+      "counts": {
+        "DAI_burn": 42,
+        "DAI_mint": 55,
+        "DAI_transfer": 6609,
+        "USDC_burn": 193,
+        "USDC_mint": 67,
+        "USDC_transfer": 66038
+      },
+      "event_sha256": "4b93a9017d0b542a3bba823df3a172fc4811228807e6211ce58280433d959f6f",
+      "exact_events": 73004,
+      "first_block": 16765616,
+      "first_parent_hash": "0xe963aa5e487070bcc567a33415c6f9bc1e267b32b8263ed461a84243b06f8e5f",
+      "float_precision_loss_rows": 4290,
+      "last_block": 16772727,
+      "last_hash": "0x1ab1b02b2ea02ac39317e397977854d4a6aadf5c2c136f4a22928b1650168d38",
+      "matched_transactions": 52801,
+      "mismatches": {
+        "from_address": 0,
+        "missing_tx": 0,
+        "only_log": 0,
+        "to_address": 0
+      },
+      "objects": {
+        "blocks": {
+          "rows": 7112,
+          "schema": "difficulty: double\nhash: string\nminer: string\nnonce: string\nnumber: int64\nsize: int64\ntimestamp: timestamp[ns]\ntotal_difficulty: double\nbase_fee_per_gas: int64\ngas_limit: int64\ngas_used: int64\nextra_data: string\nlogs_bloom: string\nparent_hash: string\nstate_root: string\nreceipts_root: string\ntransactions_root: string\nsha3_uncles: string\ntransaction_count: int64\ndate: string\nlast_modified: timestamp[ns]"
+        },
+        "logs": {
+          "rows": 2495248,
+          "schema": "address: string\ntopics: list<element: string>\n  child 0, element: string\ndata: string\ntransaction_index: int64\nlog_index: int64\ntransaction_hash: string\nblock_number: int64\nblock_hash: string\nblock_timestamp: timestamp[ns]\ndate: string\nlast_modified: timestamp[ns]"
+        },
+        "token_transfers": {
+          "rows": 1261746,
+          "schema": "token_address: string\nfrom_address: string\nto_address: string\nvalue: double\ntransaction_hash: string\nlog_index: int64\nblock_number: int64\nblock_hash: string\nblock_timestamp: timestamp[ns]\ndate: string\nlast_modified: timestamp[ns]"
+        },
+        "transactions": {
+          "rows": 1037182,
+          "schema": "gas: int64\nhash: string\ninput: string\nnonce: int64\nvalue: double\nblock_number: int64\nblock_hash: string\ntransaction_index: int64\nfrom_address: string\nto_address: string\ngas_price: int64\nreceipt_cumulative_gas_used: int64\nreceipt_gas_used: int64\nreceipt_contract_address: string\nreceipt_status: int64\nreceipt_effective_gas_price: int64\ntransaction_type: int64\nmax_fee_per_gas: int64\nmax_priority_fee_per_gas: int64\nblock_timestamp: timestamp[ns]\ndate: string\nlast_modified: timestamp[ns]"
+        }
+      },
+      "source_fingerprints": {
+        "blocks": "e4230acf2168fd5dcf9a35a76336d19631b4d35ad4e8b79cbf374b889da4c515",
+        "logs": "0fcae426befee779c5519760008cfc67cf942f994b6acf2f4813f0576411884d",
+        "token_transfers": "f8abb0973e1d9b759693bdb03aad32f9869697495fc3d0e590c1956ad185fc2a",
+        "transactions": "9c3b5531f3510a1aa827cc05049c55036a0b81cdc30fce808726cbbb8d32dd50"
+      },
+      "status": "validated",
+      "transfer_rows": 73004
+    },
+    "2023-03-07": {
+      "counts": {
+        "DAI_burn": 60,
+        "DAI_mint": 46,
+        "DAI_transfer": 7762,
+        "USDC_burn": 348,
+        "USDC_mint": 54,
+        "USDC_transfer": 74703
+      },
+      "event_sha256": "e2fc93171b75ef35c7367e11aee3b97e6162bab8e275f18fc6b74c6fe624d5c9",
+      "exact_events": 82973,
+      "first_block": 16772728,
+      "first_parent_hash": "0x1ab1b02b2ea02ac39317e397977854d4a6aadf5c2c136f4a22928b1650168d38",
+      "float_precision_loss_rows": 5508,
+      "last_block": 16779843,
+      "last_hash": "0xc506ec6ceaa4c532e53757067770c6cf7a4f58f776c4d210771db5bf443ce1a3",
+      "matched_transactions": 60051,
+      "mismatches": {
+        "from_address": 0,
+        "missing_tx": 0,
+        "only_log": 0,
+        "to_address": 0
+      },
+      "objects": {
+        "blocks": {
+          "rows": 7116,
+          "schema": "difficulty: double\nhash: string\nminer: string\nnonce: string\nnumber: int64\nsize: int64\ntimestamp: timestamp[ns]\ntotal_difficulty: double\nbase_fee_per_gas: int64\ngas_limit: int64\ngas_used: int64\nextra_data: string\nlogs_bloom: string\nparent_hash: string\nstate_root: string\nreceipts_root: string\ntransactions_root: string\nsha3_uncles: string\ntransaction_count: int64\ndate: string\nlast_modified: timestamp[ns]"
+        },
+        "logs": {
+          "rows": 2481068,
+          "schema": "address: string\ntopics: list<element: string>\n  child 0, element: string\ndata: string\ntransaction_index: int64\nlog_index: int64\ntransaction_hash: string\nblock_number: int64\nblock_hash: string\nblock_timestamp: timestamp[ns]\ndate: string\nlast_modified: timestamp[ns]"
+        },
+        "token_transfers": {
+          "rows": 1235779,
+          "schema": "token_address: string\nfrom_address: string\nto_address: string\nvalue: double\ntransaction_hash: string\nlog_index: int64\nblock_number: int64\nblock_hash: string\nblock_timestamp: timestamp[ns]\ndate: string\nlast_modified: timestamp[ns]"
+        },
+        "transactions": {
+          "rows": 1035152,
+          "schema": "gas: int64\nhash: string\ninput: string\nnonce: int64\nvalue: double\nblock_number: int64\nblock_hash: string\ntransaction_index: int64\nfrom_address: string\nto_address: string\ngas_price: int64\nreceipt_cumulative_gas_used: int64\nreceipt_gas_used: int64\nreceipt_contract_address: string\nreceipt_status: int64\nreceipt_effective_gas_price: int64\ntransaction_type: int64\nmax_fee_per_gas: int64\nmax_priority_fee_per_gas: int64\nblock_timestamp: timestamp[ns]\ndate: string\nlast_modified: timestamp[ns]"
+        }
+      },
+      "source_fingerprints": {
+        "blocks": "dca871dfa4e63e10f08d5d2f15423acdf4867eb1052ece1f0260409b36dd9633",
+        "logs": "d3eb65d76c7183a7854c38a0948943cd4f310728b5750ce9cc56f490d7b69f7a",
+        "token_transfers": "e308adc0c88dc71f4f5a70af113b8bf71e28b7157ba4d388c31fe063d941af9a",
+        "transactions": "24d1d1a41ccc1e83ef0b66ec409daec0bbf76a13e8fb20e4b0261acb92b0b22f"
+      },
+      "status": "validated",
+      "transfer_rows": 82973
+    },
+    "2023-03-08": {
+      "counts": {
+        "DAI_burn": 80,
+        "DAI_mint": 79,
+        "DAI_transfer": 7249,
+        "USDC_burn": 42,
+        "USDC_mint": 65,
+        "USDC_transfer": 71324
+      },
+      "event_sha256": "5172720d91809579f48ca7e5af366e7f402ac8eac07c46c7b3a7f2519ce7313f",
+      "exact_events": 78839,
+      "first_block": 16779844,
+      "first_parent_hash": "0xc506ec6ceaa4c532e53757067770c6cf7a4f58f776c4d210771db5bf443ce1a3",
+      "float_precision_loss_rows": 5009,
+      "last_block": 16786948,
+      "last_hash": "0xf19e23b6a49943ef241275da255b8ce46f16f2eeedb1a2a448fd5cd788bcbfa4",
+      "matched_transactions": 55949,
+      "mismatches": {
+        "from_address": 0,
+        "missing_tx": 0,
+        "only_log": 0,
+        "to_address": 0
+      },
+      "objects": {
+        "blocks": {
+          "rows": 7105,
+          "schema": "difficulty: double\nhash: string\nminer: string\nnonce: string\nnumber: int64\nsize: int64\ntimestamp: timestamp[ns]\ntotal_difficulty: double\nbase_fee_per_gas: int64\ngas_limit: int64\ngas_used: int64\nextra_data: string\nlogs_bloom: string\nparent_hash: string\nstate_root: string\nreceipts_root: string\ntransactions_root: string\nsha3_uncles: string\ntransaction_count: int64\ndate: string\nlast_modified: timestamp[ns]"
+        },
+        "logs": {
+          "rows": 2535760,
+          "schema": "address: string\ntopics: list<element: string>\n  child 0, element: string\ndata: string\ntransaction_index: int64\nlog_index: int64\ntransaction_hash: string\nblock_number: int64\nblock_hash: string\nblock_timestamp: timestamp[ns]\ndate: string\nlast_modified: timestamp[ns]"
+        },
+        "token_transfers": {
+          "rows": 1289308,
+          "schema": "token_address: string\nfrom_address: string\nto_address: string\nvalue: double\ntransaction_hash: string\nlog_index: int64\nblock_number: int64\nblock_hash: string\nblock_timestamp: timestamp[ns]\ndate: string\nlast_modified: timestamp[ns]"
+        },
+        "transactions": {
+          "rows": 1011772,
+          "schema": "gas: int64\nhash: string\ninput: string\nnonce: int64\nvalue: double\nblock_number: int64\nblock_hash: string\ntransaction_index: int64\nfrom_address: string\nto_address: string\ngas_price: int64\nreceipt_cumulative_gas_used: int64\nreceipt_gas_used: int64\nreceipt_contract_address: string\nreceipt_status: int64\nreceipt_effective_gas_price: int64\ntransaction_type: int64\nmax_fee_per_gas: int64\nmax_priority_fee_per_gas: int64\nblock_timestamp: timestamp[ns]\ndate: string\nlast_modified: timestamp[ns]"
+        }
+      },
+      "source_fingerprints": {
+        "blocks": "9e09b452dfa0eff1ac5adc19a481eecf54895f4625ce2570e462db27e3098d4b",
+        "logs": "686ed4ab33cfeb62077796fb9c597cf57b2d4443e37460db40e9f33e226993da",
+        "token_transfers": "62507f7e9de80775012bc3582dbb79f127c3ba570a0b5e59f1ea63b159754f02",
+        "transactions": "916e4226625e97640536813d77b1358c0ac4857a1644d4a58ac0f54d68f64c93"
+      },
+      "status": "validated",
+      "transfer_rows": 78839
+    },
+    "2023-03-09": {
+      "counts": {
+        "DAI_burn": 262,
+        "DAI_mint": 114,
+        "DAI_transfer": 9806,
+        "USDC_burn": 210,
+        "USDC_mint": 50,
+        "USDC_transfer": 89397
+      },
+      "event_sha256": "84878d4832416e564d1010fb413fbbe9372e6764eefea765617a451d2fc606f1",
+      "exact_events": 99839,
+      "first_block": 16786949,
+      "first_parent_hash": "0xf19e23b6a49943ef241275da255b8ce46f16f2eeedb1a2a448fd5cd788bcbfa4",
+      "float_precision_loss_rows": 7131,
+      "last_block": 16794061,
+      "last_hash": "0x58a4b7c7fb0f7e0757de582730dbff58563cf1468dba52934d3ac53c097edc6a",
+      "matched_transactions": 69301,
+      "mismatches": {
+        "from_address": 0,
+        "missing_tx": 0,
+        "only_log": 0,
+        "to_address": 0
+      },
+      "objects": {
+        "blocks": {
+          "rows": 7113,
+          "schema": "difficulty: double\nhash: string\nminer: string\nnonce: string\nnumber: int64\nsize: int64\ntimestamp: timestamp[ns]\ntotal_difficulty: double\nbase_fee_per_gas: int64\ngas_limit: int64\ngas_used: int64\nextra_data: string\nlogs_bloom: string\nparent_hash: string\nstate_root: string\nreceipts_root: string\ntransactions_root: string\nsha3_uncles: string\ntransaction_count: int64\ndate: string\nlast_modified: timestamp[ns]"
+        },
+        "logs": {
+          "rows": 2510050,
+          "schema": "address: string\ntopics: list<element: string>\n  child 0, element: string\ndata: string\ntransaction_index: int64\nlog_index: int64\ntransaction_hash: string\nblock_number: int64\nblock_hash: string\nblock_timestamp: timestamp[ns]\ndate: string\nlast_modified: timestamp[ns]"
+        },
+        "token_transfers": {
+          "rows": 1284657,
+          "schema": "token_address: string\nfrom_address: string\nto_address: string\nvalue: double\ntransaction_hash: string\nlog_index: int64\nblock_number: int64\nblock_hash: string\nblock_timestamp: timestamp[ns]\ndate: string\nlast_modified: timestamp[ns]"
+        },
+        "transactions": {
+          "rows": 1037747,
+          "schema": "gas: int64\nhash: string\ninput: string\nnonce: int64\nvalue: double\nblock_number: int64\nblock_hash: string\ntransaction_index: int64\nfrom_address: string\nto_address: string\ngas_price: int64\nreceipt_cumulative_gas_used: int64\nreceipt_gas_used: int64\nreceipt_contract_address: string\nreceipt_status: int64\nreceipt_effective_gas_price: int64\ntransaction_type: int64\nmax_fee_per_gas: int64\nmax_priority_fee_per_gas: int64\nblock_timestamp: timestamp[ns]\ndate: string\nlast_modified: timestamp[ns]"
+        }
+      },
+      "source_fingerprints": {
+        "blocks": "4c20fc7d1c19a853c87c9ca961a48401171a28d2e3692f85e809292057071757",
+        "logs": "2b1f724e96f4d265b3b305b0a595dd418c596029c2d283747f6738996ce59bc4",
+        "token_transfers": "44d309ef063a8e54e047a7bd3352671577b3f9274c5290230716de56c8b70f83",
+        "transactions": "49e39ee85366f90e142ccb5bdc5b8cd3179dc9e42a095d2efbdaaa914921027d"
+      },
+      "status": "validated",
+      "transfer_rows": 99839
+    },
+    "2023-03-10": {
+      "counts": {
+        "DAI_burn": 471,
+        "DAI_mint": 462,
+        "DAI_transfer": 16667,
+        "USDC_burn": 363,
+        "USDC_mint": 79,
+        "USDC_transfer": 149375
+      },
+      "event_sha256": "176feb33cb0551ce63c4335a2954cc333ed838c97b4a3aae4a3b47100411e49e",
+      "exact_events": 167417,
+      "first_block": 16794062,
+      "first_parent_hash": "0x58a4b7c7fb0f7e0757de582730dbff58563cf1468dba52934d3ac53c097edc6a",
+      "float_precision_loss_rows": 13210,
+      "last_block": 16801143,
+      "last_hash": "0xc28e23405dd8f0e633f0e86062d50ab6497c417ce7d6eaf27efebd7cd8d82989",
+      "matched_transactions": 110569,
+      "mismatches": {
+        "from_address": 0,
+        "missing_tx": 0,
+        "only_log": 0,
+        "to_address": 0
+      },
+      "objects": {
+        "blocks": {
+          "rows": 7082,
+          "schema": "difficulty: double\nhash: string\nminer: string\nnonce: string\nnumber: int64\nsize: int64\ntimestamp: timestamp[ns]\ntotal_difficulty: double\nbase_fee_per_gas: int64\ngas_limit: int64\ngas_used: int64\nextra_data: string\nlogs_bloom: string\nparent_hash: string\nstate_root: string\nreceipts_root: string\ntransactions_root: string\nsha3_uncles: string\ntransaction_count: int64\ndate: string\nlast_modified: timestamp[ns]"
+        },
+        "logs": {
+          "rows": 2525520,
+          "schema": "address: string\ntopics: list<element: string>\n  child 0, element: string\ndata: string\ntransaction_index: int64\nlog_index: int64\ntransaction_hash: string\nblock_number: int64\nblock_hash: string\nblock_timestamp: timestamp[ns]\ndate: string\nlast_modified: timestamp[ns]"
+        },
+        "token_transfers": {
+          "rows": 1323841,
+          "schema": "token_address: string\nfrom_address: string\nto_address: string\nvalue: double\ntransaction_hash: string\nlog_index: int64\nblock_number: int64\nblock_hash: string\nblock_timestamp: timestamp[ns]\ndate: string\nlast_modified: timestamp[ns]"
+        },
+        "transactions": {
+          "rows": 1065950,
+          "schema": "gas: int64\nhash: string\ninput: string\nnonce: int64\nvalue: double\nblock_number: int64\nblock_hash: string\ntransaction_index: int64\nfrom_address: string\nto_address: string\ngas_price: int64\nreceipt_cumulative_gas_used: int64\nreceipt_gas_used: int64\nreceipt_contract_address: string\nreceipt_status: int64\nreceipt_effective_gas_price: int64\ntransaction_type: int64\nmax_fee_per_gas: int64\nmax_priority_fee_per_gas: int64\nblock_timestamp: timestamp[ns]\ndate: string\nlast_modified: timestamp[ns]"
+        }
+      },
+      "source_fingerprints": {
+        "blocks": "22629fb85879518e856d530fb5262dd0edacdf330d5afe4d2faec709d2268ee1",
+        "logs": "450494230e51235fa981b4888d7a2edd54f953aab0e18a466c63ab6871861232",
+        "token_transfers": "7689d8d0c764717a752e91a9fd88b88ead4d8938bd02d7efa426b75d7330173c",
+        "transactions": "14c9f8170714c072322d2b7227674e89666f915d5e1967126e3ef5ee47975e9a"
+      },
+      "status": "validated",
+      "transfer_rows": 167417
+    },
+    "2023-03-11": {
+      "counts": {
+        "DAI_burn": 1126,
+        "DAI_mint": 758,
+        "DAI_transfer": 58036,
+        "USDC_burn": 525,
+        "USDC_mint": 10,
+        "USDC_transfer": 320284
+      },
+      "event_sha256": "8c1d60cd8ac0077e7fdf4360af6c5c455b865e0d2b2f68cdcf6faedd41c26a07",
+      "exact_events": 380739,
+      "first_block": 16801144,
+      "first_parent_hash": "0xc28e23405dd8f0e633f0e86062d50ab6497c417ce7d6eaf27efebd7cd8d82989",
+      "float_precision_loss_rows": 49886,
+      "last_block": 16808257,
+      "last_hash": "0x8a1a97e749ed9657ca260f7edb98a6740d4d83b76324b9ec7f0b81b26db4a4a4",
+      "matched_transactions": 223135,
+      "mismatches": {
+        "from_address": 0,
+        "missing_tx": 0,
+        "only_log": 0,
+        "to_address": 0
+      },
+      "objects": {
+        "blocks": {
+          "rows": 7114,
+          "schema": "difficulty: double\nhash: string\nminer: string\nnonce: string\nnumber: int64\nsize: int64\ntimestamp: timestamp[ns]\ntotal_difficulty: double\nbase_fee_per_gas: int64\ngas_limit: int64\ngas_used: int64\nextra_data: string\nlogs_bloom: string\nparent_hash: string\nstate_root: string\nreceipts_root: string\ntransactions_root: string\nsha3_uncles: string\ntransaction_count: int64\ndate: string\nlast_modified: timestamp[ns]"
+        },
+        "logs": {
+          "rows": 2398849,
+          "schema": "address: string\ntopics: list<element: string>\n  child 0, element: string\ndata: string\ntransaction_index: int64\nlog_index: int64\ntransaction_hash: string\nblock_number: int64\nblock_hash: string\nblock_timestamp: timestamp[ns]\ndate: string\nlast_modified: timestamp[ns]"
+        },
+        "token_transfers": {
+          "rows": 1302694,
+          "schema": "token_address: string\nfrom_address: string\nto_address: string\nvalue: double\ntransaction_hash: string\nlog_index: int64\nblock_number: int64\nblock_hash: string\nblock_timestamp: timestamp[ns]\ndate: string\nlast_modified: timestamp[ns]"
+        },
+        "transactions": {
+          "rows": 1031282,
+          "schema": "gas: int64\nhash: string\ninput: string\nnonce: int64\nvalue: double\nblock_number: int64\nblock_hash: string\ntransaction_index: int64\nfrom_address: string\nto_address: string\ngas_price: int64\nreceipt_cumulative_gas_used: int64\nreceipt_gas_used: int64\nreceipt_contract_address: string\nreceipt_status: int64\nreceipt_effective_gas_price: int64\ntransaction_type: int64\nmax_fee_per_gas: int64\nmax_priority_fee_per_gas: int64\nblock_timestamp: timestamp[ns]\ndate: string\nlast_modified: timestamp[ns]"
+        }
+      },
+      "source_fingerprints": {
+        "blocks": "5bca567a14bc5d833fc6ec7334bd0e32459c1b9b7a0d4791e775f16e3fee1a05",
+        "logs": "5eda73998f79e96c6b3fba63d36a215a3760d8476d285f0e6ab082504c6a7c90",
+        "token_transfers": "609f6874be5987026fe9ba9edaf6ee47470d8c684a812ed4e7d7db96513d8819",
+        "transactions": "3ca4c40d17f83170aa47e69e90a9d646a0742e881f9097cd43e53649cea1f4f6"
+      },
+      "status": "validated",
+      "transfer_rows": 380739
+    },
+    "2023-03-12": {
+      "counts": {
+        "DAI_burn": 406,
+        "DAI_mint": 492,
+        "DAI_transfer": 24341,
+        "USDC_burn": 198,
+        "USDC_mint": 21,
+        "USDC_transfer": 121267
+      },
+      "event_sha256": "58b2ea9284a0d284805d161769999dbaecf8ea54ab3ef4f4cc89371c2e931cdc",
+      "exact_events": 146725,
+      "first_block": 16808258,
+      "first_parent_hash": "0x8a1a97e749ed9657ca260f7edb98a6740d4d83b76324b9ec7f0b81b26db4a4a4",
+      "float_precision_loss_rows": 19607,
+      "last_block": 16815366,
+      "last_hash": "0x6192d594f0ce5d6d3e77a7b3d315f25777a0ea5597720b3fd9994582492bd581",
+      "matched_transactions": 90678,
+      "mismatches": {
+        "from_address": 0,
+        "missing_tx": 0,
+        "only_log": 0,
+        "to_address": 0
+      },
+      "objects": {
+        "blocks": {
+          "rows": 7109,
+          "schema": "difficulty: double\nhash: string\nminer: string\nnonce: string\nnumber: int64\nsize: int64\ntimestamp: timestamp[ns]\ntotal_difficulty: double\nbase_fee_per_gas: int64\ngas_limit: int64\ngas_used: int64\nextra_data: string\nlogs_bloom: string\nparent_hash: string\nstate_root: string\nreceipts_root: string\ntransactions_root: string\nsha3_uncles: string\ntransaction_count: int64\ndate: string\nlast_modified: timestamp[ns]"
+        },
+        "logs": {
+          "rows": 2477854,
+          "schema": "address: string\ntopics: list<element: string>\n  child 0, element: string\ndata: string\ntransaction_index: int64\nlog_index: int64\ntransaction_hash: string\nblock_number: int64\nblock_hash: string\nblock_timestamp: timestamp[ns]\ndate: string\nlast_modified: timestamp[ns]"
+        },
+        "token_transfers": {
+          "rows": 1242387,
+          "schema": "token_address: string\nfrom_address: string\nto_address: string\nvalue: double\ntransaction_hash: string\nlog_index: int64\nblock_number: int64\nblock_hash: string\nblock_timestamp: timestamp[ns]\ndate: string\nlast_modified: timestamp[ns]"
+        },
+        "transactions": {
+          "rows": 974883,
+          "schema": "gas: int64\nhash: string\ninput: string\nnonce: int64\nvalue: double\nblock_number: int64\nblock_hash: string\ntransaction_index: int64\nfrom_address: string\nto_address: string\ngas_price: int64\nreceipt_cumulative_gas_used: int64\nreceipt_gas_used: int64\nreceipt_contract_address: string\nreceipt_status: int64\nreceipt_effective_gas_price: int64\ntransaction_type: int64\nmax_fee_per_gas: int64\nmax_priority_fee_per_gas: int64\nblock_timestamp: timestamp[ns]\ndate: string\nlast_modified: timestamp[ns]"
+        }
+      },
+      "source_fingerprints": {
+        "blocks": "f9bf619eefb3871d97753ab40c6e7e96929f4a7ee3cae057e28c7dd08733ef8b",
+        "logs": "52072cbe580f0c2829c0aa62e3ad7fb1f223efe5ba795cc07df86362e262087f",
+        "token_transfers": "f11cbd047a4cf3088d0c917e49242186886cd9a85ccaa2642be9a7a7bb817e77",
+        "transactions": "c12fe955a3b9c0cd1d92765d5aa6937c940261cd5c692c6b3656b35dd0b4a278"
+      },
+      "status": "validated",
+      "transfer_rows": 146725
+    },
+    "2023-03-13": {
+      "counts": {
+        "DAI_burn": 279,
+        "DAI_mint": 404,
+        "DAI_transfer": 21543,
+        "USDC_burn": 282,
+        "USDC_mint": 23,
+        "USDC_transfer": 122486
+      },
+      "event_sha256": "9ff31c494a77fcb9155a017045a1269085c59a0ef37d5ea0062f014aa25dff0f",
+      "exact_events": 145017,
+      "first_block": 16815367,
+      "first_parent_hash": "0x6192d594f0ce5d6d3e77a7b3d315f25777a0ea5597720b3fd9994582492bd581",
+      "float_precision_loss_rows": 16111,
+      "last_block": 16822491,
+      "last_hash": "0x65022d837dac8a7ff3c8c4902f1c8bb16c0d4a0767692495d211b86264d58c85",
+      "matched_transactions": 91288,
+      "mismatches": {
+        "from_address": 0,
+        "missing_tx": 0,
+        "only_log": 0,
+        "to_address": 0
+      },
+      "objects": {
+        "blocks": {
+          "rows": 7125,
+          "schema": "difficulty: double\nhash: string\nminer: string\nnonce: string\nnumber: int64\nsize: int64\ntimestamp: timestamp[ns]\ntotal_difficulty: double\nbase_fee_per_gas: int64\ngas_limit: int64\ngas_used: int64\nextra_data: string\nlogs_bloom: string\nparent_hash: string\nstate_root: string\nreceipts_root: string\ntransactions_root: string\nsha3_uncles: string\ntransaction_count: int64\ndate: string\nlast_modified: timestamp[ns]"
+        },
+        "logs": {
+          "rows": 2411557,
+          "schema": "address: string\ntopics: list<element: string>\n  child 0, element: string\ndata: string\ntransaction_index: int64\nlog_index: int64\ntransaction_hash: string\nblock_number: int64\nblock_hash: string\nblock_timestamp: timestamp[ns]\ndate: string\nlast_modified: timestamp[ns]"
+        },
+        "token_transfers": {
+          "rows": 1246332,
+          "schema": "token_address: string\nfrom_address: string\nto_address: string\nvalue: double\ntransaction_hash: string\nlog_index: int64\nblock_number: int64\nblock_hash: string\nblock_timestamp: timestamp[ns]\ndate: string\nlast_modified: timestamp[ns]"
+        },
+        "transactions": {
+          "rows": 1173725,
+          "schema": "gas: int64\nhash: string\ninput: string\nnonce: int64\nvalue: double\nblock_number: int64\nblock_hash: string\ntransaction_index: int64\nfrom_address: string\nto_address: string\ngas_price: int64\nreceipt_cumulative_gas_used: int64\nreceipt_gas_used: int64\nreceipt_contract_address: string\nreceipt_status: int64\nreceipt_effective_gas_price: int64\ntransaction_type: int64\nmax_fee_per_gas: int64\nmax_priority_fee_per_gas: int64\nblock_timestamp: timestamp[ns]\ndate: string\nlast_modified: timestamp[ns]"
+        }
+      },
+      "source_fingerprints": {
+        "blocks": "87c9505a2ef3db388bb95ad9cdc21980bbbeb1bd9a09172365d63c9849be96b8",
+        "logs": "1afbc3785eb51d6946836d908294762b52e0791936e199fdd0484e2d1d022f3b",
+        "token_transfers": "2c420b8fb9d92c05f0a5a4346eeab54130256b4a0018f57a588782e15fa8e067",
+        "transactions": "203cdbf690f0e8bab6ae59c11ee1b33ecbaf1a59ac791c3e82101d8db83d13da"
+      },
+      "status": "validated",
+      "transfer_rows": 145017
+    },
+    "2023-03-14": {
+      "counts": {
+        "DAI_burn": 224,
+        "DAI_mint": 179,
+        "DAI_transfer": 14174,
+        "USDC_burn": 18,
+        "USDC_mint": 15,
+        "USDC_transfer": 95000
+      },
+      "event_sha256": "5a8d22dd9fa665458d7194ad36fdb8bef0b52c86d05a569b59b040017e16fa5c",
+      "exact_events": 109610,
+      "first_block": 16822492,
+      "first_parent_hash": "0x65022d837dac8a7ff3c8c4902f1c8bb16c0d4a0767692495d211b86264d58c85",
+      "float_precision_loss_rows": 10481,
+      "last_block": 16829609,
+      "last_hash": "0x93beaa04226dfe0043baf6220b805b95d7e85f8ffb2dbb8a521a0044bed35e47",
+      "matched_transactions": 75114,
+      "mismatches": {
+        "from_address": 0,
+        "missing_tx": 0,
+        "only_log": 0,
+        "to_address": 0
+      },
+      "objects": {
+        "blocks": {
+          "rows": 7118,
+          "schema": "difficulty: double\nhash: string\nminer: string\nnonce: string\nnumber: int64\nsize: int64\ntimestamp: timestamp[ns]\ntotal_difficulty: double\nbase_fee_per_gas: int64\ngas_limit: int64\ngas_used: int64\nextra_data: string\nlogs_bloom: string\nparent_hash: string\nstate_root: string\nreceipts_root: string\ntransactions_root: string\nsha3_uncles: string\ntransaction_count: int64\ndate: string\nlast_modified: timestamp[ns]"
+        },
+        "logs": {
+          "rows": 2392744,
+          "schema": "address: string\ntopics: list<element: string>\n  child 0, element: string\ndata: string\ntransaction_index: int64\nlog_index: int64\ntransaction_hash: string\nblock_number: int64\nblock_hash: string\nblock_timestamp: timestamp[ns]\ndate: string\nlast_modified: timestamp[ns]"
+        },
+        "token_transfers": {
+          "rows": 1222022,
+          "schema": "token_address: string\nfrom_address: string\nto_address: string\nvalue: double\ntransaction_hash: string\nlog_index: int64\nblock_number: int64\nblock_hash: string\nblock_timestamp: timestamp[ns]\ndate: string\nlast_modified: timestamp[ns]"
+        },
+        "transactions": {
+          "rows": 1105574,
+          "schema": "gas: int64\nhash: string\ninput: string\nnonce: int64\nvalue: double\nblock_number: int64\nblock_hash: string\ntransaction_index: int64\nfrom_address: string\nto_address: string\ngas_price: int64\nreceipt_cumulative_gas_used: int64\nreceipt_gas_used: int64\nreceipt_contract_address: string\nreceipt_status: int64\nreceipt_effective_gas_price: int64\ntransaction_type: int64\nmax_fee_per_gas: int64\nmax_priority_fee_per_gas: int64\nblock_timestamp: timestamp[ns]\ndate: string\nlast_modified: timestamp[ns]"
+        }
+      },
+      "source_fingerprints": {
+        "blocks": "f0309893c9272e760db64ba876dbca452e8b9303129f16be099055166bad7bab",
+        "logs": "f5a262b174839ac9c66796b34dcaeb07a99d555ad8cd728716a53896d0512c64",
+        "token_transfers": "d16f88e31f178fa7be8e8156fe2fcd1ab8430b7a81b7962f55c3a08d673240ea",
+        "transactions": "8d8fcf66adb8b9977ce234a16d65db200844508d0a358e41b4eb10f9204a2e73"
+      },
+      "status": "validated",
+      "transfer_rows": 109610
+    },
+    "2023-03-15": {
+      "counts": {
+        "DAI_burn": 125,
+        "DAI_mint": 70,
+        "DAI_transfer": 12042,
+        "USDC_burn": 73,
+        "USDC_mint": 17,
+        "USDC_transfer": 79444
+      },
+      "event_sha256": "8fe561e4a5a187d406a406688c79544c3b9ddd7ccd35cd9bdc3786e391af1ab3",
+      "exact_events": 91771,
+      "first_block": 16829610,
+      "first_parent_hash": "0x93beaa04226dfe0043baf6220b805b95d7e85f8ffb2dbb8a521a0044bed35e47",
+      "float_precision_loss_rows": 8585,
+      "last_block": 16836710,
+      "last_hash": "0x392b6b63a5187886590eb4c36d9271f2c31d3a558dafc6f0edd6cbf31f620d9d",
+      "matched_transactions": 63794,
+      "mismatches": {
+        "from_address": 0,
+        "missing_tx": 0,
+        "only_log": 0,
+        "to_address": 0
+      },
+      "objects": {
+        "blocks": {
+          "rows": 7101,
+          "schema": "difficulty: double\nhash: string\nminer: string\nnonce: string\nnumber: int64\nsize: int64\ntimestamp: timestamp[ns]\ntotal_difficulty: double\nbase_fee_per_gas: int64\ngas_limit: int64\ngas_used: int64\nextra_data: string\nlogs_bloom: string\nparent_hash: string\nstate_root: string\nreceipts_root: string\ntransactions_root: string\nsha3_uncles: string\ntransaction_count: int64\ndate: string\nlast_modified: timestamp[ns]"
+        },
+        "logs": {
+          "rows": 2418695,
+          "schema": "address: string\ntopics: list<element: string>\n  child 0, element: string\ndata: string\ntransaction_index: int64\nlog_index: int64\ntransaction_hash: string\nblock_number: int64\nblock_hash: string\nblock_timestamp: timestamp[ns]\ndate: string\nlast_modified: timestamp[ns]"
+        },
+        "token_transfers": {
+          "rows": 1220062,
+          "schema": "token_address: string\nfrom_address: string\nto_address: string\nvalue: double\ntransaction_hash: string\nlog_index: int64\nblock_number: int64\nblock_hash: string\nblock_timestamp: timestamp[ns]\ndate: string\nlast_modified: timestamp[ns]"
+        },
+        "transactions": {
+          "rows": 1076742,
+          "schema": "gas: int64\nhash: string\ninput: string\nnonce: int64\nvalue: double\nblock_number: int64\nblock_hash: string\ntransaction_index: int64\nfrom_address: string\nto_address: string\ngas_price: int64\nreceipt_cumulative_gas_used: int64\nreceipt_gas_used: int64\nreceipt_contract_address: string\nreceipt_status: int64\nreceipt_effective_gas_price: int64\ntransaction_type: int64\nmax_fee_per_gas: int64\nmax_priority_fee_per_gas: int64\nblock_timestamp: timestamp[ns]\ndate: string\nlast_modified: timestamp[ns]"
+        }
+      },
+      "source_fingerprints": {
+        "blocks": "34c537b6a1fc904ac37e6caac85e9aa44e90e6ee6ffb42df849c2511ccc6e586",
+        "logs": "f373dceffc0416461ea3c18797023f55d97f528382c210fa87231cd1ac096a41",
+        "token_transfers": "110a729fa2f747188f196072b57690c1b5211773d1f218bfbfb36ac53b3b0f27",
+        "transactions": "d72e344557fc52532ff640a38f3f7c827debfafc3754c76874663331502f3061"
+      },
+      "status": "validated",
+      "transfer_rows": 91771
+    },
+    "2023-03-16": {
+      "counts": {
+        "DAI_burn": 154,
+        "DAI_mint": 64,
+        "DAI_transfer": 9670,
+        "USDC_burn": 143,
+        "USDC_mint": 38,
+        "USDC_transfer": 74408
+      },
+      "event_sha256": "fe9d7505ccb25c11c959a56f4315d6660f32b474105c380412416a8274f04490",
+      "exact_events": 84477,
+      "first_block": 16836711,
+      "first_parent_hash": "0x392b6b63a5187886590eb4c36d9271f2c31d3a558dafc6f0edd6cbf31f620d9d",
+      "float_precision_loss_rows": 6127,
+      "last_block": 16843829,
+      "last_hash": "0x9c23563827ecc2e6ef0d251238e3917e4d94d7aae4c756614cfa32155a3da0b3",
+      "matched_transactions": 55489,
+      "mismatches": {
+        "from_address": 0,
+        "missing_tx": 0,
+        "only_log": 0,
+        "to_address": 0
+      },
+      "objects": {
+        "blocks": {
+          "rows": 7119,
+          "schema": "difficulty: double\nhash: string\nminer: string\nnonce: string\nnumber: int64\nsize: int64\ntimestamp: timestamp[ns]\ntotal_difficulty: double\nbase_fee_per_gas: int64\ngas_limit: int64\ngas_used: int64\nextra_data: string\nlogs_bloom: string\nparent_hash: string\nstate_root: string\nreceipts_root: string\ntransactions_root: string\nsha3_uncles: string\ntransaction_count: int64\ndate: string\nlast_modified: timestamp[ns]"
+        },
+        "logs": {
+          "rows": 2503852,
+          "schema": "address: string\ntopics: list<element: string>\n  child 0, element: string\ndata: string\ntransaction_index: int64\nlog_index: int64\ntransaction_hash: string\nblock_number: int64\nblock_hash: string\nblock_timestamp: timestamp[ns]\ndate: string\nlast_modified: timestamp[ns]"
+        },
+        "token_transfers": {
+          "rows": 1249683,
+          "schema": "token_address: string\nfrom_address: string\nto_address: string\nvalue: double\ntransaction_hash: string\nlog_index: int64\nblock_number: int64\nblock_hash: string\nblock_timestamp: timestamp[ns]\ndate: string\nlast_modified: timestamp[ns]"
+        },
+        "transactions": {
+          "rows": 1042763,
+          "schema": "gas: int64\nhash: string\ninput: string\nnonce: int64\nvalue: double\nblock_number: int64\nblock_hash: string\ntransaction_index: int64\nfrom_address: string\nto_address: string\ngas_price: int64\nreceipt_cumulative_gas_used: int64\nreceipt_gas_used: int64\nreceipt_contract_address: string\nreceipt_status: int64\nreceipt_effective_gas_price: int64\ntransaction_type: int64\nmax_fee_per_gas: int64\nmax_priority_fee_per_gas: int64\nblock_timestamp: timestamp[ns]\ndate: string\nlast_modified: timestamp[ns]"
+        }
+      },
+      "source_fingerprints": {
+        "blocks": "af3681b3e34bc1ca25d3bf4573ab58373f8793ac5c47e534dcd0040646756a88",
+        "logs": "027b23c79054f9eacd4cdba0698074cdfa5e00bff5e036b7e0d1e2954f58cd36",
+        "token_transfers": "5b28b07bede917114a955bea576598457e51bced9fa3954576b7cc266d738c38",
+        "transactions": "c6c3923a6a7e3dff3ed52314bebc5b943a51e5ec25fc3d20372de6eadefc0243"
+      },
+      "status": "validated",
+      "transfer_rows": 84477
+    },
+    "2023-03-17": {
+      "counts": {
+        "DAI_burn": 106,
+        "DAI_mint": 105,
+        "DAI_transfer": 10750,
+        "USDC_burn": 60,
+        "USDC_mint": 18,
+        "USDC_transfer": 77023
+      },
+      "event_sha256": "eaac2487aff316f1b5a48231993871e706a6d7e5f92c1c1422d409a93565d755",
+      "exact_events": 88062,
+      "first_block": 16843830,
+      "first_parent_hash": "0x9c23563827ecc2e6ef0d251238e3917e4d94d7aae4c756614cfa32155a3da0b3",
+      "float_precision_loss_rows": 7105,
+      "last_block": 16850945,
+      "last_hash": "0x96f32166dbacd7aabe331b7c454b83312395de4de6740de66cdb02c523a9d4f0",
+      "matched_transactions": 61454,
+      "mismatches": {
+        "from_address": 0,
+        "missing_tx": 0,
+        "only_log": 0,
+        "to_address": 0
+      },
+      "objects": {
+        "blocks": {
+          "rows": 7116,
+          "schema": "difficulty: double\nhash: string\nminer: string\nnonce: string\nnumber: int64\nsize: int64\ntimestamp: timestamp[ns]\ntotal_difficulty: double\nbase_fee_per_gas: int64\ngas_limit: int64\ngas_used: int64\nextra_data: string\nlogs_bloom: string\nparent_hash: string\nstate_root: string\nreceipts_root: string\ntransactions_root: string\nsha3_uncles: string\ntransaction_count: int64\ndate: string\nlast_modified: timestamp[ns]"
+        },
+        "logs": {
+          "rows": 2394618,
+          "schema": "address: string\ntopics: list<element: string>\n  child 0, element: string\ndata: string\ntransaction_index: int64\nlog_index: int64\ntransaction_hash: string\nblock_number: int64\nblock_hash: string\nblock_timestamp: timestamp[ns]\ndate: string\nlast_modified: timestamp[ns]"
+        },
+        "token_transfers": {
+          "rows": 1207286,
+          "schema": "token_address: string\nfrom_address: string\nto_address: string\nvalue: double\ntransaction_hash: string\nlog_index: int64\nblock_number: int64\nblock_hash: string\nblock_timestamp: timestamp[ns]\ndate: string\nlast_modified: timestamp[ns]"
+        },
+        "transactions": {
+          "rows": 1068367,
+          "schema": "gas: int64\nhash: string\ninput: string\nnonce: int64\nvalue: double\nblock_number: int64\nblock_hash: string\ntransaction_index: int64\nfrom_address: string\nto_address: string\ngas_price: int64\nreceipt_cumulative_gas_used: int64\nreceipt_gas_used: int64\nreceipt_contract_address: string\nreceipt_status: int64\nreceipt_effective_gas_price: int64\ntransaction_type: int64\nmax_fee_per_gas: int64\nmax_priority_fee_per_gas: int64\nblock_timestamp: timestamp[ns]\ndate: string\nlast_modified: timestamp[ns]"
+        }
+      },
+      "source_fingerprints": {
+        "blocks": "b3ceba15a29d77ba6835eac3c4b03456d9abe1ba2a019815bf59ac668b564daf",
+        "logs": "71687e0945ef45a2ec998b57f928f1082ff23a7ce3710161573b55e051bd73c0",
+        "token_transfers": "d075d8669b41a5e57a7182c2e012d89c74020ac312e97335a07fd0a3da735abe",
+        "transactions": "72aa356586c0334f4eb7796e3e0ed7f8dd15cba4b63c928564ff038dccbc4496"
+      },
+      "status": "validated",
+      "transfer_rows": 88062
+    }
+  },
+  "ethereum_cross_day": [
+    {
+      "consecutive": true,
+      "days": [
+        "2023-03-06",
+        "2023-03-07"
+      ]
+    },
+    {
+      "consecutive": true,
+      "days": [
+        "2023-03-07",
+        "2023-03-08"
+      ]
+    },
+    {
+      "consecutive": true,
+      "days": [
+        "2023-03-08",
+        "2023-03-09"
+      ]
+    },
+    {
+      "consecutive": true,
+      "days": [
+        "2023-03-09",
+        "2023-03-10"
+      ]
+    },
+    {
+      "consecutive": true,
+      "days": [
+        "2023-03-10",
+        "2023-03-11"
+      ]
+    },
+    {
+      "consecutive": true,
+      "days": [
+        "2023-03-11",
+        "2023-03-12"
+      ]
+    },
+    {
+      "consecutive": true,
+      "days": [
+        "2023-03-12",
+        "2023-03-13"
+      ]
+    },
+    {
+      "consecutive": true,
+      "days": [
+        "2023-03-13",
+        "2023-03-14"
+      ]
+    },
+    {
+      "consecutive": true,
+      "days": [
+        "2023-03-14",
+        "2023-03-15"
+      ]
+    },
+    {
+      "consecutive": true,
+      "days": [
+        "2023-03-15",
+        "2023-03-16"
+      ]
+    },
+    {
+      "consecutive": true,
+      "days": [
+        "2023-03-16",
+        "2023-03-17"
+      ]
+    }
+  ],
+  "ethereum_summary": {
+    "all_dates_validated": true,
+    "cross_day_links_passed": 11,
+    "event_counts": {
+      "DAI_burn": 3335,
+      "DAI_mint": 2828,
+      "DAI_transfer": 198649,
+      "USDC_burn": 2455,
+      "USDC_mint": 457,
+      "USDC_transfer": 1340749
+    },
+    "raw_rows_by_table": {
+      "blocks": 85330,
+      "logs": 29545815,
+      "token_transfers": 15085797,
+      "transactions": 12661139
+    },
+    "scoped_counts": {
+      "exact_events": 1548473,
+      "float_precision_loss_rows": 153050,
+      "matched_transactions": 1009623,
+      "transfer_rows": 1548473
+    },
+    "validation_method": "staged exact log decode, independent transfer-address normalization recheck, transaction linkage and block checks; March 6 fresh rerun; final two days resumed with normalized address checks"
+  },
+  "markets": {
+    "coinmetrics_dai": {
+      "event_rows": 12,
+      "missing_price": 0,
+      "missing_supply": 0,
+      "source_rows": 2713
+    },
+    "coinmetrics_usdc": {
+      "event_rows": 12,
+      "missing_price": 0,
+      "missing_supply": 0,
+      "source_rows": 2852
+    }
+  },
+  "processed_files": [
+    {
+      "bytes": 2719800,
+      "path": "processed/bank/fdic.parquet",
+      "sha256": "5c640aecf893be7efcf366dc0702c44efc13de0027313a0f7e134dbc8a3061d1"
+    },
+    {
+      "bytes": 4528918,
+      "path": "processed/bank/ffiec.parquet",
+      "sha256": "41db466db9e0673d747372aeb0370d5afdb59ce5c505b40b6fae0b105ea2d08f"
+    },
+    {
+      "bytes": 2886,
+      "path": "processed/disclosures/svbfg.parquet",
+      "sha256": "8d152adeaf350386d85536537021387167edb41aab527207e791d0dace0a91a2"
+    },
+    {
+      "bytes": 4885199,
+      "path": "processed/ethereum/date=2023-03-06/erc20_exact.parquet",
+      "sha256": "4b93a9017d0b542a3bba823df3a172fc4811228807e6211ce58280433d959f6f"
+    },
+    {
+      "bytes": 5492435,
+      "path": "processed/ethereum/date=2023-03-07/erc20_exact.parquet",
+      "sha256": "e2fc93171b75ef35c7367e11aee3b97e6162bab8e275f18fc6b74c6fe624d5c9"
+    },
+    {
+      "bytes": 5218198,
+      "path": "processed/ethereum/date=2023-03-08/erc20_exact.parquet",
+      "sha256": "5172720d91809579f48ca7e5af366e7f402ac8eac07c46c7b3a7f2519ce7313f"
+    },
+    {
+      "bytes": 6634560,
+      "path": "processed/ethereum/date=2023-03-09/erc20_exact.parquet",
+      "sha256": "84878d4832416e564d1010fb413fbbe9372e6764eefea765617a451d2fc606f1"
+    },
+    {
+      "bytes": 11306892,
+      "path": "processed/ethereum/date=2023-03-10/erc20_exact.parquet",
+      "sha256": "176feb33cb0551ce63c4335a2954cc333ed838c97b4a3aae4a3b47100411e49e"
+    },
+    {
+      "bytes": 25173029,
+      "path": "processed/ethereum/date=2023-03-11/erc20_exact.parquet",
+      "sha256": "8c1d60cd8ac0077e7fdf4360af6c5c455b865e0d2b2f68cdcf6faedd41c26a07"
+    },
+    {
+      "bytes": 9429423,
+      "path": "processed/ethereum/date=2023-03-12/erc20_exact.parquet",
+      "sha256": "58b2ea9284a0d284805d161769999dbaecf8ea54ab3ef4f4cc89371c2e931cdc"
+    },
+    {
+      "bytes": 9495377,
+      "path": "processed/ethereum/date=2023-03-13/erc20_exact.parquet",
+      "sha256": "9ff31c494a77fcb9155a017045a1269085c59a0ef37d5ea0062f014aa25dff0f"
+    },
+    {
+      "bytes": 7137547,
+      "path": "processed/ethereum/date=2023-03-14/erc20_exact.parquet",
+      "sha256": "5a8d22dd9fa665458d7194ad36fdb8bef0b52c86d05a569b59b040017e16fa5c"
+    },
+    {
+      "bytes": 5855930,
+      "path": "processed/ethereum/date=2023-03-15/erc20_exact.parquet",
+      "sha256": "8fe561e4a5a187d406a406688c79544c3b9ddd7ccd35cd9bdc3786e391af1ab3"
+    },
+    {
+      "bytes": 5452418,
+      "path": "processed/ethereum/date=2023-03-16/erc20_exact.parquet",
+      "sha256": "fe9d7505ccb25c11c959a56f4315d6660f32b474105c380412416a8274f04490"
+    },
+    {
+      "bytes": 5603096,
+      "path": "processed/ethereum/date=2023-03-17/erc20_exact.parquet",
+      "sha256": "eaac2487aff316f1b5a48231993871e706a6d7e5f92c1c1422d409a93565d755"
+    },
+    {
+      "bytes": 2480,
+      "path": "processed/stablecoins/daily.parquet",
+      "sha256": "c35bb7816d5b38a67ac15a23980a36c7506000b170e5d3dd28b00e263b4c6d8f"
+    },
+    {
+      "bytes": 10043,
+      "path": "processed/treasury/daily.parquet",
+      "sha256": "8c42c3fb716d27fef10335e350b2ba965f2b3b78a0a881593689e77db48e23f1"
+    }
+  ],
+  "treasury": {
+    "missing_10y": 0,
+    "missing_3m": 0,
+    "rows": 1501
+  }
+}

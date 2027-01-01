@@ -51,3 +51,16 @@ Of 44 title-retained records, individual Crossref requests retrieved 22 abstract
 - Sun & Kang (2026), [Bridge Failures and Stablecoin Market Fragility](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7344802): preprint on observed USDC representations across bridges, reinforcing limits of Ethereum-only evidence.
 
 These additions do not establish a universal research gap. Full text remains to be adjudicated for all retained close competitors before M6. Evidence extraction must preserve assumptions, scope and measurement distinctions.
+
+### Targeted technical full-text checks (retrieval and section inspection)
+
+Six primary PDFs successfully retrieved/extracted for private reading: Provisions (12 pages), Generalized Proof of Liabilities (22), Hastings et al. author version (63), Project Pyxtrial (56), Eisenberg–Noe (15), Riposo (36). Section checks (not an independent exhaustive review):
+
+- Provisions §§2–3 and 6 discuss customer verification, limits of asset control and malicious omissions. Ji & Chalkias introduction and formal security definitions explicitly analyze probability of omitted accounts not being detected by users. These are already addressed as cryptographic threat-model issues. ATLAS must test added independent scope evidence against matched proof controls, including source compromise and incomplete coverage; it must not imply omission was newly discovered.
+- Pyxtrial §§5–6 describe assets-side data reported by issuers, simulated timing for the asset feed, and comparison of issuer liability reports with independently fetched ledger data. This is concrete integration evidence, and prohibits any claim that ATLAS introduces cross-source backing reconciliation. The narrower measurable decision-coverage comparison remains a candidate gap.
+- Hastings et al. §5.1 uses aggregated country network data with a selected reporting population for the debt model; security depends on the chosen MPC implementation/adversary model. This motivates explicit observed-vs-assumed network scope and avoids claiming first use of private clearing.
+- Eisenberg–Noe establishes the clearing framework and conditions; no claim of inventing its solver.
+- Riposo §1/§2 discusses asset and liability separation, independent verification and under/over-claiming. Further narrows novelty to experimental benchmark and treatment of explicitly unresolved evidence, not a general real-time solvency architecture.
+- Concordia's Xiezhi thesis PDF was available through its institutional repository, and the title, permissions and cryptographic background/assumption sections were checked. The primary ePrint PDF requests for Xiezhi, Pethoa and Zbudila returned HTTP 403; do not infer the contents beyond accessible sources. The 2026 mirror records remain provisional.
+
+No copied text or source PDFs are distributed. Exact definitions, comparable evidence models and detailed risk-of-bias assessment remain to be completed before confirmatory registration.

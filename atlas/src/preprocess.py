@@ -78,7 +78,15 @@ def bank(root,out):
                     "ffiec_missing":{k:sum(r[k] is None for r in ff) for k in ("assets_kusd","liabilities_kusd","equity_total_kusd","deposits_total_kusd")}}
         fd_all+=fd_rows;ff_all+=ff
     write_rows(out/"bank/fdic.parquet",fd_all);write_rows(out/"bank/ffiec.parquet",ff_all)
-    return {"quarters":summary,"fdic_total":len(fd_all),"ffiec_total":len(ff_all)}
+    a={(r["cert"],r["period"]):r for r in fd_all}; b={(r["cert"],r["period"]):r for r in ff_all if r["cert"] not in (None,0)}
+    check(len(a)==len(fd_all),"FDIC duplicate across panel")
+    check(len(b)==sum(r["cert"] not in (None,0) for r in ff_all),"FFIEC duplicate CERT by period")
+    keys=a.keys()&b.keys()
+    cs={}
+    for x,y in (("assets_kusd","assets_kusd"),("liabilities_kusd","liabilities_kusd"),("equity_kusd","equity_bank_kusd"),("equity_kusd","equity_total_kusd")):
+        diffs=[a[k][x]-b[k][y] for k in keys if a[k][x] is not None and b[k][y] is not None]
+        cs[x+"__"+y]={"compared":len(diffs),"exact":sum(v==0 for v in diffs),"within_1_kusd":sum(abs(v)<=1 for v in diffs),"max_abs_kusd":max(map(abs,diffs),default=None)}
+    return {"quarters":summary,"fdic_total":len(fd_all),"ffiec_total":len(ff_all),"cross_source":{"matched":len(keys),"fdic_only":len(a.keys()-b.keys()),"ffiec_only":len(b.keys()-a.keys()),"comparisons":cs}}
 def price_supply(root,out):
     report={};prices=[]
     for symbol in ("usdc","dai"):
@@ -118,13 +126,21 @@ def disclosures(root,out):
         reports[f.name]={"pages":len(reader.pages),"extracted_chars":len(text),"scope":"point-in-time reserve exam, not audit of all company liabilities"}
     return {"sec_concepts":len(rows),"sec_balance_with_nci":rows[0]["val"]-rows[1]["val"]-rows[3]["val"],"circle":reports}
 
+def canonical_address(value):
+    """Normalize 20-byte address or zero-padded ABI word; reject other encodings."""
+    if not isinstance(value,str):raise ValueError("invalid address")
+    v=value.lower()
+    if re.fullmatch(r"0x[0-9a-f]{40}",v):return v
+    if re.fullmatch(r"0x0{24}[0-9a-f]{40}",v):return "0x"+v[-40:]
+    raise ValueError("invalid address or nonzero ABI padding")
+
 def decode_transfer(r):
     topics=r.get("topics") or []
     if not topics or topics[0].lower()!=TRANSFER:return None
     check(len(topics)==3,"unexpected ERC20 transfer topics")
     def address(t):
         check(re.fullmatch(r"0x[0-9a-fA-F]{64}",t) is not None and t[2:26]=="0"*24,"bad ABI address")
-        return "0x"+t[-40:].lower()
+        return canonical_address(t)
     check(re.fullmatch(r"0x[0-9a-fA-F]{64}",r["data"]) is not None,"bad uint256")
     token=r["address"].lower()
     sym,dec=TOKENS[token]
@@ -138,15 +154,49 @@ def target_rows(pf,field,values,cols=None):
         m=pc.is_in(pc.utf8_lower(b.column(b.schema.get_field_index(field))),value_set=pa.array(list(values)))
         yield from pa.Table.from_batches([b]).filter(m).to_pylist()
 def event_key(r):return (r["transaction_hash"],r["log_index"])
-def eth_day(root,out,day):
-    tables={}
+def address_recheck(pf,event_path):
+    rows=pq.read_table(event_path,columns=["transaction_hash","log_index","from_address","to_address"],partitioning=None).to_pylist()
+    expected={event_key(r):(r["from_address"],r["to_address"]) for r in rows}
+    mismatches={"from_address":0,"to_address":0}
+    for r in target_rows(pf,"token_address",TOKENS,["token_address","transaction_hash","log_index","from_address","to_address"]):
+        k=event_key(r)
+        if k not in expected:continue
+        for i,f in enumerate(("from_address","to_address")):
+            mismatches[f]+=canonical_address(r[f])!=expected[k][i]
+    return mismatches
+def eth_day(root,out,day,prior=None):
+    tables={}; fingerprints={}
     for t in ("blocks","logs","token_transfers","transactions"):
         files=list((root/"ethereum"/t/("date="+day)).glob("*.parquet"))
         if not files:continue
         check(len(files)==1,"unexpected multipart partition; extend loader")
         tables[t]=pq.ParquetFile(files[0])
-    report={"objects":{k:{"rows":v.metadata.num_rows,"schema":str(v.schema_arrow.remove_metadata())} for k,v in tables.items()},"status":"partial"}
+        m=files[0].with_suffix(files[0].suffix+".manifest.json")
+        fingerprints[t]=load(m)["sha256"] if m.exists() else sha_file(files[0])
+    report={"source_fingerprints":fingerprints,"objects":{k:{"rows":v.metadata.num_rows,"schema":str(v.schema_arrow.remove_metadata())} for k,v in tables.items()},"status":"partial"}
     if not all(k in tables for k in ("blocks","logs","token_transfers")):return report
+    # Resume transaction corroboration of previously decoded exact event cache.
+    event_path=out/"ethereum"/("date="+day)/"erc20_exact.parquet"
+    reusable=bool(prior and event_path.exists() and prior.get("event_sha256")==sha_file(event_path)
+                  and all(prior.get("source_fingerprints",{}).get(t)==fingerprints.get(t) for t in ("blocks","logs","token_transfers")))
+    if reusable and prior.get("status") in ("validated","exceptions") and prior.get("source_fingerprints")==fingerprints:
+        return prior
+    if reusable and prior.get("status")=="awaiting_transactions" and "transactions" in tables:
+        rows=pq.read_table(event_path,columns=["transaction_hash","block_number","block_hash","block_timestamp"],partitioning=None).to_pylist()
+        check(len(rows)==prior["exact_events"],"cached exact event row count mismatch")
+        tx_expected={}
+        for r in rows:
+            data=(r["block_number"],r["block_hash"],r["block_timestamp"])
+            check(r["transaction_hash"] not in tx_expected or tx_expected[r["transaction_hash"]]==data,"same tx inconsistent block")
+            tx_expected[r["transaction_hash"]]=data
+        matched=set();tx=tables["transactions"];hashcol="hash" if "hash" in tx.schema_arrow.names else "transaction_hash"
+        for r in target_rows(tx,hashcol,tx_expected,[hashcol,"block_number","block_hash","block_timestamp"]):
+            h=r[hashcol];check(h not in matched,"duplicate tx");matched.add(h)
+            check(tx_expected[h]==(r["block_number"],r["block_hash"],r["block_timestamp"]),"tx/event block or timestamp mismatch")
+        mismatch=dict(prior["mismatches"]);mismatch["missing_tx"]=len(set(tx_expected)-matched)
+        mismatch.update(address_recheck(tables["token_transfers"],event_path))
+        return {**prior,"source_fingerprints":fingerprints,"objects":report["objects"],"mismatches":mismatch,"matched_transactions":len(matched),
+                "status":"validated" if not any(mismatch.values()) else "exceptions"}
     b=tables["blocks"].read(columns=["number","hash","parent_hash","timestamp"]).to_pylist(); b.sort(key=lambda x:x["number"])
     check(len({r["number"] for r in b})==len(b),"duplicate blocks")
     check(all(n["number"]==p["number"]+1 and n["parent_hash"]==p["hash"] for p,n in zip(b,b[1:])),"block chain gap")
@@ -165,33 +215,37 @@ def eth_day(root,out,day):
         if k not in ev:mismatch["only_transfer_row"]+=1;continue
         d=ev[k]
         for field in ("token_address","from_address","to_address","block_number","block_hash","block_timestamp"):
-            if r[field]!=d[field]: mismatch[field]+=1
+            if (canonical_address(r[field]) if field in ("from_address","to_address","token_address") else r[field])!=d[field]: mismatch[field]+=1
         if r["value"] is None or not isinstance(r["value"],(float,int)):mismatch["non_numeric_transfer_value"]+=1
         elif float(int(d["raw_amount"]))!=float(r["value"]):mismatch["double_rounding_mismatch"]+=1
         elif int(r["value"])!=int(d["raw_amount"]):float_loss+=1
-    txids={r["transaction_hash"] for r in ev.values()}; matched=set()
+    tx_expected={}
+    for d in ev.values():
+        h=d["transaction_hash"]; data=(d["block_number"],d["block_hash"],d["block_timestamp"])
+        check(h not in tx_expected or tx_expected[h]==data,"same tx inconsistent block")
+        tx_expected[h]=data
+    txids=set(tx_expected);matched=set()
     tx=tables.get("transactions")
     hashcol="hash" if tx is None or "hash" in tx.schema_arrow.names else "transaction_hash"
     if tx is not None:
-        cols=[hashcol,"block_number","block_hash"]
+        cols=[hashcol,"block_number","block_hash","block_timestamp"]
         for r in target_rows(tx,hashcol,txids,cols):
             h=r[hashcol];check(h not in matched,"duplicate transaction");matched.add(h)
-            check(r["block_number"] in byblock and byblock[r["block_number"]]["hash"]==r["block_hash"],"tx block mismatch")
+            check(tx_expected[h]==(r["block_number"],r["block_hash"],r["block_timestamp"]),"tx/event block or timestamp mismatch")
         mismatch["missing_tx"]=len(txids-matched)
     mismatch["only_log"]=len(set(ev)-seen)
     write_rows(out/"ethereum"/("date="+day)/"erc20_exact.parquet",list(ev.values()))
     counts=Counter((r["symbol"],r["event_type"]) for r in ev.values())
-    report.update(status="awaiting_transactions" if tx is None else ("validated" if not any(mismatch.values()) else "exceptions"),first_block=b[0]["number"],last_block=b[-1]["number"],first_parent_hash=b[0]["parent_hash"],last_hash=b[-1]["hash"],exact_events=len(ev),transfer_rows=len(seen),matched_transactions=len(matched),float_precision_loss_rows=float_loss,
+    report.update(event_sha256=sha_file(event_path),status="awaiting_transactions" if tx is None else ("validated" if not any(mismatch.values()) else "exceptions"),first_block=b[0]["number"],last_block=b[-1]["number"],first_parent_hash=b[0]["parent_hash"],last_hash=b[-1]["hash"],exact_events=len(ev),transfer_rows=len(seen),matched_transactions=len(matched),float_precision_loss_rows=float_loss,
         counts={f"{a}_{k}":v for (a,k),v in counts.items()},mismatches=dict(mismatch))
     return report
-def ethereum(root,out,report_path):
+def ethereum(root,out,report_path,resume=False):
     results={}
     for d in DAYS:
-        cached=None
-        if report_path.exists():
+        old=None
+        if resume and report_path.exists():
             old=load(report_path).get("ethereum",{}).get(d,{})
-            if old.get("status") in ("validated","exceptions") and (out/"ethereum"/("date="+d)/"erc20_exact.parquet").exists():cached=old
-        try: results[d]=cached if cached else eth_day(root,out,d)
+        try: results[d]=eth_day(root,out,d,old)
         except Exception as e:results[d]={"status":"error","error":f"{type(e).__name__}: {e}"}
         print(d,results[d].get("status"),results[d].get("exact_events"),flush=True)
     return results
@@ -210,13 +264,20 @@ def inventory(base):
         verified.append(j)
     return {"expected":len(expected),"verified":len(verified),"bytes":sum(x["bytes"] for x in verified),"missing":missing,"bad":bad,"manifests":verified}
 def main():
-    ap=argparse.ArgumentParser();ap.add_argument("group",choices=["small","bank","ethereum","inventory","all"]);ap.add_argument("--data",type=pathlib.Path,default=BASE);args=ap.parse_args()
+    ap=argparse.ArgumentParser();ap.add_argument("group",choices=["small","bank","ethereum","inventory","all"]);ap.add_argument("--data",type=pathlib.Path,default=BASE);ap.add_argument("--resume",action="store_true");args=ap.parse_args()
     base=args.data.resolve();root=base/"raw";out=base/"processed";qa=base/"reports/qa.json"
     report=load(qa) if qa.exists() else {}
     if args.group in ("small","all"):
         report.update(treasury=treasury(root,out),markets=price_supply(root,out),disclosures=disclosures(root,out))
     if args.group in ("bank","all"):report["bank"]=bank(root,out)
-    if args.group in ("ethereum","all"):report["ethereum"]=ethereum(root,out,qa)
+    if args.group in ("ethereum","all"):
+        report["ethereum"]=ethereum(root,out,qa,args.resume)
+        checks=[]
+        for d1,d2 in zip(DAYS,DAYS[1:]):
+            a,b=report["ethereum"][d1],report["ethereum"][d2]
+            if "last_block" in a and "first_block" in b:
+                checks.append({"days":[d1,d2],"consecutive":a["last_block"]+1==b["first_block"] and a["last_hash"]==b["first_parent_hash"]})
+        report["ethereum_cross_day"]=checks
     if args.group in ("inventory","all"):report["inventory"]=inventory(base)
     atomic_json(qa,report)
 if __name__=="__main__":main()
