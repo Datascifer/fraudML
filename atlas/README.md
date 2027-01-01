@@ -13,8 +13,27 @@ Adaptive Trust, Liquidity and Systemic Risk Analytics is a research case study o
 - [M3 measured development QA](constraints/M3_VALIDATION.md)
 - [M4 reconciliation and governance specification](evidence/RECONCILIATION.md)
 - [M4 measured development QA](evidence/M4_VALIDATION.md)
-- [Working manuscript](manuscript/ATLAS_MANUSCRIPT.md)
+- [M5 proof profile](experiments/M5_PROOF.md)
+- [M6 pilot and M7 design review](experiments/M6_M7_DESIGN_REVIEW.md)
+- [M8 exact stress model](experiments/M8_NETWORK.md)
+- [M9 historical case](experiments/M9_HISTORY.md)
+- [M10 clean package reproduction](experiments/M10_RELEASE_AND_REPRODUCTION.md)
+- [Working manuscript v0.6](manuscript/ATLAS_MANUSCRIPT.md)
+- [Thesis draft](thesis/THESIS_DRAFT.md)
+- [Milestone completion review](thesis/COMPLETION_REVIEW.md)
 - [Milestone status](STATUS.md)
+
+## M5–M11 research package
+
+Linux, Python 3.12, system libsodium with Ristretto255 (tested 1.0.18), plus Python requirements. Research only. Run from `atlas/`:
+
+```sh
+PYTHONPATH=src python -m atlas_proofs.experiment --seeds 32
+PYTHONPATH=src python -m atlas_systemic --qa reports/qa.json
+python -m unittest discover -s tests -v
+```
+
+The M5 proof validates aggregate sign over signed commitments, **not** full ledger-to-aggregate calculation or source truth. M6 pilot was run with a disjoint committed root; the M7 confirmatory gate remains closed because pilot coverage is poor and review/support/proof scope is incomplete. Do not start confirmatory generation or call current draft final. Reproduction of the tested analysis snapshot uses the [M10 guide](experiments/M10_RELEASE_AND_REPRODUCTION.md). No restricted or private source records in repository.
 
 ## M4 quick start (synthetic signed evidence)
 
