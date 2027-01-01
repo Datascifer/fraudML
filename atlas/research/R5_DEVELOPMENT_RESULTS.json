@@ -1,0 +1,1846 @@
+{
+  "by_corruption": {
+    "alter_observed_amount": {
+      "independent_signed": {
+        "available": 252,
+        "contains_truth": 86,
+        "does_not_contain_truth": 166,
+        "finite": 252,
+        "finite_width": {
+          "max_cents": "19181964.238627",
+          "mean_cents": "2247426.819986",
+          "median_cents": "0.000000",
+          "n": 252
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 252,
+        "point_abs_error": {
+          "max_cents": "11488901.456094",
+          "mean_cents": "1407004.736734",
+          "median_cents": "135991.611717",
+          "n": 172
+        },
+        "point_estimates": 172,
+        "positive_lower": 252,
+        "unavailable": 0,
+        "unbounded_positive_lower": 0,
+        "unbounded_upper": 0,
+        "upper_below_truth": 166,
+        "upper_miss": {
+          "max_cents": "13616559.000000",
+          "mean_cents": "2617970.089008",
+          "median_cents": "1523264.794572",
+          "n": 166
+        },
+        "views": 252
+      },
+      "issuer_point": {
+        "available": 136,
+        "contains_truth": 74,
+        "does_not_contain_truth": 62,
+        "finite": 136,
+        "finite_width": {
+          "max_cents": "0.000000",
+          "mean_cents": "0.000000",
+          "median_cents": "0.000000",
+          "n": 136
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 136,
+        "point_abs_error": {
+          "max_cents": "15200327.000000",
+          "mean_cents": "2680179.611527",
+          "median_cents": "0.000000",
+          "n": 136
+        },
+        "point_estimates": 136,
+        "positive_lower": 136,
+        "unavailable": 116,
+        "unbounded_positive_lower": 0,
+        "unbounded_upper": 0,
+        "upper_below_truth": 62,
+        "upper_miss": {
+          "max_cents": "15200327.000000",
+          "mean_cents": "5879103.663995",
+          "median_cents": "7048942.780828",
+          "n": 62
+        },
+        "views": 252
+      },
+      "oracle_reference": {
+        "available": 252,
+        "contains_truth": 252,
+        "does_not_contain_truth": 0,
+        "finite": 0,
+        "finite_width": null,
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 0,
+        "point_abs_error": null,
+        "point_estimates": 0,
+        "positive_lower": 252,
+        "unavailable": 0,
+        "unbounded_positive_lower": 252,
+        "unbounded_upper": 252,
+        "upper_below_truth": 0,
+        "upper_miss": null,
+        "views": 252
+      },
+      "role_local": {
+        "available": 252,
+        "contains_truth": 252,
+        "does_not_contain_truth": 0,
+        "finite": 0,
+        "finite_width": null,
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 0,
+        "point_abs_error": null,
+        "point_estimates": 0,
+        "positive_lower": 252,
+        "unavailable": 0,
+        "unbounded_positive_lower": 252,
+        "unbounded_upper": 252,
+        "upper_below_truth": 0,
+        "upper_miss": null,
+        "views": 252
+      },
+      "strict_node": {
+        "available": 252,
+        "contains_truth": 252,
+        "does_not_contain_truth": 0,
+        "finite": 0,
+        "finite_width": null,
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 0,
+        "point_abs_error": null,
+        "point_estimates": 0,
+        "positive_lower": 252,
+        "unavailable": 0,
+        "unbounded_positive_lower": 252,
+        "unbounded_upper": 252,
+        "upper_below_truth": 0,
+        "upper_miss": null,
+        "views": 252
+      }
+    },
+    "concealed_encumbrance": {
+      "independent_signed": {
+        "available": 308,
+        "contains_truth": 38,
+        "does_not_contain_truth": 270,
+        "finite": 308,
+        "finite_width": {
+          "max_cents": "26492676.326581",
+          "mean_cents": "2307760.602416",
+          "median_cents": "0.000000",
+          "n": 308
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 308,
+        "point_abs_error": {
+          "max_cents": "11295531.776785",
+          "mean_cents": "2768678.518620",
+          "median_cents": "335277.395017",
+          "n": 219
+        },
+        "point_estimates": 219,
+        "positive_lower": 308,
+        "unavailable": 0,
+        "unbounded_positive_lower": 0,
+        "unbounded_upper": 0,
+        "upper_below_truth": 270,
+        "upper_miss": {
+          "max_cents": "11295531.776785",
+          "mean_cents": "3801928.743155",
+          "median_cents": "3386578.930660",
+          "n": 270
+        },
+        "views": 308
+      },
+      "issuer_point": {
+        "available": 176,
+        "contains_truth": 88,
+        "does_not_contain_truth": 88,
+        "finite": 176,
+        "finite_width": {
+          "max_cents": "0.000000",
+          "mean_cents": "0.000000",
+          "median_cents": "0.000000",
+          "n": 176
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 176,
+        "point_abs_error": {
+          "max_cents": "15816085.682017",
+          "mean_cents": "2802810.294948",
+          "median_cents": "65521.246070",
+          "n": 176
+        },
+        "point_estimates": 176,
+        "positive_lower": 176,
+        "unavailable": 132,
+        "unbounded_positive_lower": 0,
+        "unbounded_upper": 0,
+        "upper_below_truth": 88,
+        "upper_miss": {
+          "max_cents": "15816085.682017",
+          "mean_cents": "5605620.589895",
+          "median_cents": "5956347.143167",
+          "n": 88
+        },
+        "views": 308
+      },
+      "oracle_reference": {
+        "available": 308,
+        "contains_truth": 308,
+        "does_not_contain_truth": 0,
+        "finite": 308,
+        "finite_width": {
+          "max_cents": "123617871.000000",
+          "mean_cents": "75669092.299505",
+          "median_cents": "72833318.293814",
+          "n": 308
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 0,
+        "point_abs_error": null,
+        "point_estimates": 0,
+        "positive_lower": 308,
+        "unavailable": 0,
+        "unbounded_positive_lower": 0,
+        "unbounded_upper": 0,
+        "upper_below_truth": 0,
+        "upper_miss": null,
+        "views": 308
+      },
+      "role_local": {
+        "available": 308,
+        "contains_truth": 300,
+        "does_not_contain_truth": 8,
+        "finite": 124,
+        "finite_width": {
+          "max_cents": "121761570.000000",
+          "mean_cents": "68549423.270062",
+          "median_cents": "70511841.896907",
+          "n": 124
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 12,
+        "point_abs_error": {
+          "max_cents": "329400.375158",
+          "mean_cents": "77306.101140",
+          "median_cents": "0.000000",
+          "n": 6
+        },
+        "point_estimates": 6,
+        "positive_lower": 308,
+        "unavailable": 0,
+        "unbounded_positive_lower": 184,
+        "unbounded_upper": 184,
+        "upper_below_truth": 8,
+        "upper_miss": {
+          "max_cents": "4524792.092818",
+          "mean_cents": "3035575.201325",
+          "median_cents": "3820167.213031",
+          "n": 8
+        },
+        "views": 308
+      },
+      "strict_node": {
+        "available": 308,
+        "contains_truth": 300,
+        "does_not_contain_truth": 8,
+        "finite": 12,
+        "finite_width": {
+          "max_cents": "16915557.289671",
+          "mean_cents": "4761549.752844",
+          "median_cents": "2642153.748196",
+          "n": 12
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 12,
+        "point_abs_error": {
+          "max_cents": "329400.375158",
+          "mean_cents": "77306.101140",
+          "median_cents": "0.000000",
+          "n": 6
+        },
+        "point_estimates": 6,
+        "positive_lower": 308,
+        "unavailable": 0,
+        "unbounded_positive_lower": 296,
+        "unbounded_upper": 296,
+        "upper_below_truth": 8,
+        "upper_miss": {
+          "max_cents": "4524792.092818",
+          "mean_cents": "3035575.201325",
+          "median_cents": "3820167.213031",
+          "n": 8
+        },
+        "views": 308
+      }
+    },
+    "issuer_aligned_population": {
+      "independent_signed": {
+        "available": 20,
+        "contains_truth": 2,
+        "does_not_contain_truth": 18,
+        "finite": 20,
+        "finite_width": {
+          "max_cents": "0.000000",
+          "mean_cents": "0.000000",
+          "median_cents": "0.000000",
+          "n": 20
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 20,
+        "point_abs_error": {
+          "max_cents": "11543390.770820",
+          "mean_cents": "4150056.696903",
+          "median_cents": "1467260.369901",
+          "n": 20
+        },
+        "point_estimates": 20,
+        "positive_lower": 20,
+        "unavailable": 0,
+        "unbounded_positive_lower": 0,
+        "unbounded_upper": 0,
+        "upper_below_truth": 18,
+        "upper_miss": {
+          "max_cents": "11543390.770820",
+          "mean_cents": "4611174.107670",
+          "median_cents": "2391466.394995",
+          "n": 18
+        },
+        "views": 20
+      },
+      "issuer_point": {
+        "available": 20,
+        "contains_truth": 2,
+        "does_not_contain_truth": 18,
+        "finite": 20,
+        "finite_width": {
+          "max_cents": "0.000000",
+          "mean_cents": "0.000000",
+          "median_cents": "0.000000",
+          "n": 20
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 20,
+        "point_abs_error": {
+          "max_cents": "11543390.770820",
+          "mean_cents": "4150056.696903",
+          "median_cents": "1467260.369901",
+          "n": 20
+        },
+        "point_estimates": 20,
+        "positive_lower": 20,
+        "unavailable": 0,
+        "unbounded_positive_lower": 0,
+        "unbounded_upper": 0,
+        "upper_below_truth": 18,
+        "upper_miss": {
+          "max_cents": "11543390.770820",
+          "mean_cents": "4611174.107670",
+          "median_cents": "2391466.394995",
+          "n": 18
+        },
+        "views": 20
+      },
+      "oracle_reference": {
+        "available": 20,
+        "contains_truth": 20,
+        "does_not_contain_truth": 0,
+        "finite": 0,
+        "finite_width": null,
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 0,
+        "point_abs_error": null,
+        "point_estimates": 0,
+        "positive_lower": 20,
+        "unavailable": 0,
+        "unbounded_positive_lower": 20,
+        "unbounded_upper": 20,
+        "upper_below_truth": 0,
+        "upper_miss": null,
+        "views": 20
+      },
+      "role_local": {
+        "available": 20,
+        "contains_truth": 2,
+        "does_not_contain_truth": 18,
+        "finite": 20,
+        "finite_width": {
+          "max_cents": "0.000000",
+          "mean_cents": "0.000000",
+          "median_cents": "0.000000",
+          "n": 20
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 20,
+        "point_abs_error": {
+          "max_cents": "11543390.770820",
+          "mean_cents": "4150056.696903",
+          "median_cents": "1467260.369901",
+          "n": 20
+        },
+        "point_estimates": 20,
+        "positive_lower": 20,
+        "unavailable": 0,
+        "unbounded_positive_lower": 0,
+        "unbounded_upper": 0,
+        "upper_below_truth": 18,
+        "upper_miss": {
+          "max_cents": "11543390.770820",
+          "mean_cents": "4611174.107670",
+          "median_cents": "2391466.394995",
+          "n": 18
+        },
+        "views": 20
+      },
+      "strict_node": {
+        "available": 20,
+        "contains_truth": 2,
+        "does_not_contain_truth": 18,
+        "finite": 20,
+        "finite_width": {
+          "max_cents": "0.000000",
+          "mean_cents": "0.000000",
+          "median_cents": "0.000000",
+          "n": 20
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 20,
+        "point_abs_error": {
+          "max_cents": "11543390.770820",
+          "mean_cents": "4150056.696903",
+          "median_cents": "1467260.369901",
+          "n": 20
+        },
+        "point_estimates": 20,
+        "positive_lower": 20,
+        "unavailable": 0,
+        "unbounded_positive_lower": 0,
+        "unbounded_upper": 0,
+        "upper_below_truth": 18,
+        "upper_miss": {
+          "max_cents": "11543390.770820",
+          "mean_cents": "4611174.107670",
+          "median_cents": "2391466.394995",
+          "n": 18
+        },
+        "views": 20
+      }
+    },
+    "omitted_registry_id": {
+      "independent_signed": {
+        "available": 444,
+        "contains_truth": 74,
+        "does_not_contain_truth": 370,
+        "finite": 444,
+        "finite_width": {
+          "max_cents": "16193442.174125",
+          "mean_cents": "902037.180457",
+          "median_cents": "0.000000",
+          "n": 444
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 444,
+        "point_abs_error": {
+          "max_cents": "20995319.055172",
+          "mean_cents": "3705639.045873",
+          "median_cents": "360423.258113",
+          "n": 374
+        },
+        "point_estimates": 374,
+        "positive_lower": 444,
+        "unavailable": 0,
+        "unbounded_positive_lower": 0,
+        "unbounded_upper": 0,
+        "upper_below_truth": 370,
+        "upper_miss": {
+          "max_cents": "26501995.136090",
+          "mean_cents": "4625923.645976",
+          "median_cents": "2892582.886988",
+          "n": 370
+        },
+        "views": 444
+      },
+      "issuer_point": {
+        "available": 268,
+        "contains_truth": 132,
+        "does_not_contain_truth": 136,
+        "finite": 268,
+        "finite_width": {
+          "max_cents": "0.000000",
+          "mean_cents": "0.000000",
+          "median_cents": "0.000000",
+          "n": 268
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 268,
+        "point_abs_error": {
+          "max_cents": "14089540.000000",
+          "mean_cents": "2335698.276747",
+          "median_cents": "131845.791541",
+          "n": 268
+        },
+        "point_estimates": 268,
+        "positive_lower": 268,
+        "unavailable": 176,
+        "unbounded_positive_lower": 0,
+        "unbounded_upper": 0,
+        "upper_below_truth": 136,
+        "upper_miss": {
+          "max_cents": "14089540.000000",
+          "mean_cents": "4602699.545355",
+          "median_cents": "3520945.785876",
+          "n": 136
+        },
+        "views": 444
+      },
+      "oracle_reference": {
+        "available": 444,
+        "contains_truth": 444,
+        "does_not_contain_truth": 0,
+        "finite": 0,
+        "finite_width": null,
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 0,
+        "point_abs_error": null,
+        "point_estimates": 0,
+        "positive_lower": 444,
+        "unavailable": 0,
+        "unbounded_positive_lower": 444,
+        "unbounded_upper": 444,
+        "upper_below_truth": 0,
+        "upper_miss": null,
+        "views": 444
+      },
+      "role_local": {
+        "available": 444,
+        "contains_truth": 440,
+        "does_not_contain_truth": 4,
+        "finite": 8,
+        "finite_width": {
+          "max_cents": "0.000000",
+          "mean_cents": "0.000000",
+          "median_cents": "0.000000",
+          "n": 8
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 8,
+        "point_abs_error": {
+          "max_cents": "6072486.852636",
+          "mean_cents": "1513023.981170",
+          "median_cents": "67376.660471",
+          "n": 8
+        },
+        "point_estimates": 8,
+        "positive_lower": 444,
+        "unavailable": 0,
+        "unbounded_positive_lower": 436,
+        "unbounded_upper": 436,
+        "upper_below_truth": 4,
+        "upper_miss": {
+          "max_cents": "6072486.852636",
+          "mean_cents": "3026047.962340",
+          "median_cents": "2948475.837890",
+          "n": 4
+        },
+        "views": 444
+      },
+      "strict_node": {
+        "available": 444,
+        "contains_truth": 440,
+        "does_not_contain_truth": 4,
+        "finite": 8,
+        "finite_width": {
+          "max_cents": "0.000000",
+          "mean_cents": "0.000000",
+          "median_cents": "0.000000",
+          "n": 8
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 8,
+        "point_abs_error": {
+          "max_cents": "6072486.852636",
+          "mean_cents": "1513023.981170",
+          "median_cents": "67376.660471",
+          "n": 8
+        },
+        "point_estimates": 8,
+        "positive_lower": 444,
+        "unavailable": 0,
+        "unbounded_positive_lower": 436,
+        "unbounded_upper": 436,
+        "upper_below_truth": 4,
+        "upper_miss": {
+          "max_cents": "6072486.852636",
+          "mean_cents": "3026047.962340",
+          "median_cents": "2948475.837890",
+          "n": 4
+        },
+        "views": 444
+      }
+    }
+  },
+  "by_shock": {
+    "0": {
+      "independent_signed": {
+        "available": 1536,
+        "contains_truth": 1144,
+        "does_not_contain_truth": 392,
+        "finite": 1024,
+        "finite_width": {
+          "max_cents": "22994192.080066",
+          "mean_cents": "1376986.937045",
+          "median_cents": "0.000000",
+          "n": 1024
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 512,
+        "point_abs_error": {
+          "max_cents": "16286790.682282",
+          "mean_cents": "632505.105512",
+          "median_cents": "0.000000",
+          "n": 727
+        },
+        "point_estimates": 727,
+        "positive_lower": 1536,
+        "unavailable": 0,
+        "unbounded_positive_lower": 512,
+        "unbounded_upper": 512,
+        "upper_below_truth": 392,
+        "upper_miss": {
+          "max_cents": "25605181.750173",
+          "mean_cents": "1736993.611741",
+          "median_cents": "328571.999045",
+          "n": 392
+        },
+        "views": 1536
+      },
+      "issuer_point": {
+        "available": 900,
+        "contains_truth": 462,
+        "does_not_contain_truth": 438,
+        "finite": 900,
+        "finite_width": {
+          "max_cents": "0.000000",
+          "mean_cents": "0.000000",
+          "median_cents": "0.000000",
+          "n": 900
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 804,
+        "point_abs_error": {
+          "max_cents": "15458377.069477",
+          "mean_cents": "1205049.897547",
+          "median_cents": "0.000000",
+          "n": 900
+        },
+        "point_estimates": 900,
+        "positive_lower": 900,
+        "unavailable": 636,
+        "unbounded_positive_lower": 0,
+        "unbounded_upper": 0,
+        "upper_below_truth": 438,
+        "upper_miss": {
+          "max_cents": "15458377.069477",
+          "mean_cents": "2476129.926467",
+          "median_cents": "329542.487186",
+          "n": 438
+        },
+        "views": 1536
+      },
+      "oracle_reference": {
+        "available": 1536,
+        "contains_truth": 1536,
+        "does_not_contain_truth": 0,
+        "finite": 666,
+        "finite_width": {
+          "max_cents": "123617871.000000",
+          "mean_cents": "19103198.871388",
+          "median_cents": "1366696.513850",
+          "n": 666
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 0,
+        "point_abs_error": {
+          "max_cents": "0.000000",
+          "mean_cents": "0.000000",
+          "median_cents": "0.000000",
+          "n": 278
+        },
+        "point_estimates": 278,
+        "positive_lower": 1536,
+        "unavailable": 0,
+        "unbounded_positive_lower": 870,
+        "unbounded_upper": 870,
+        "upper_below_truth": 0,
+        "upper_miss": null,
+        "views": 1536
+      },
+      "role_local": {
+        "available": 1536,
+        "contains_truth": 1522,
+        "does_not_contain_truth": 14,
+        "finite": 296,
+        "finite_width": {
+          "max_cents": "121761570.000000",
+          "mean_cents": "36144873.190327",
+          "median_cents": "4895670.954843",
+          "n": 296
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 20,
+        "point_abs_error": {
+          "max_cents": "7516435.416754",
+          "mean_cents": "202124.457041",
+          "median_cents": "0.000000",
+          "n": 90
+        },
+        "point_estimates": 90,
+        "positive_lower": 1536,
+        "unavailable": 0,
+        "unbounded_positive_lower": 1240,
+        "unbounded_upper": 1240,
+        "upper_below_truth": 14,
+        "upper_miss": {
+          "max_cents": "7516435.416754",
+          "mean_cents": "1816591.241964",
+          "median_cents": "340280.503282",
+          "n": 14
+        },
+        "views": 1536
+      },
+      "strict_node": {
+        "available": 1536,
+        "contains_truth": 1522,
+        "does_not_contain_truth": 14,
+        "finite": 154,
+        "finite_width": {
+          "max_cents": "9260455.215895",
+          "mean_cents": "1162443.902441",
+          "median_cents": "0.000000",
+          "n": 154
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 20,
+        "point_abs_error": {
+          "max_cents": "7516435.416754",
+          "mean_cents": "202124.457041",
+          "median_cents": "0.000000",
+          "n": 90
+        },
+        "point_estimates": 90,
+        "positive_lower": 1536,
+        "unavailable": 0,
+        "unbounded_positive_lower": 1382,
+        "unbounded_upper": 1382,
+        "upper_below_truth": 14,
+        "upper_miss": {
+          "max_cents": "7516435.416754",
+          "mean_cents": "1816591.241964",
+          "median_cents": "340280.503282",
+          "n": 14
+        },
+        "views": 1536
+      }
+    },
+    "12000000": {
+      "independent_signed": {
+        "available": 1536,
+        "contains_truth": 1104,
+        "does_not_contain_truth": 432,
+        "finite": 1024,
+        "finite_width": {
+          "max_cents": "29992637.969108",
+          "mean_cents": "3855231.492573",
+          "median_cents": "0.000000",
+          "n": 1024
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 512,
+        "point_abs_error": {
+          "max_cents": "20995319.055172",
+          "mean_cents": "3230303.192493",
+          "median_cents": "0.000000",
+          "n": 575
+        },
+        "point_estimates": 575,
+        "positive_lower": 1536,
+        "unavailable": 0,
+        "unbounded_positive_lower": 512,
+        "unbounded_upper": 512,
+        "upper_below_truth": 432,
+        "upper_miss": {
+          "max_cents": "26501995.136090",
+          "mean_cents": "5960174.033736",
+          "median_cents": "5401820.480579",
+          "n": 432
+        },
+        "views": 1536
+      },
+      "issuer_point": {
+        "available": 900,
+        "contains_truth": 426,
+        "does_not_contain_truth": 474,
+        "finite": 900,
+        "finite_width": {
+          "max_cents": "0.000000",
+          "mean_cents": "0.000000",
+          "median_cents": "0.000000",
+          "n": 900
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 830,
+        "point_abs_error": {
+          "max_cents": "15816085.682017",
+          "mean_cents": "4017507.806402",
+          "median_cents": "1500086.607627",
+          "n": 900
+        },
+        "point_estimates": 900,
+        "positive_lower": 900,
+        "unavailable": 636,
+        "unbounded_positive_lower": 0,
+        "unbounded_upper": 0,
+        "upper_below_truth": 474,
+        "upper_miss": {
+          "max_cents": "15816085.682017",
+          "mean_cents": "7628179.379245",
+          "median_cents": "7705138.365458",
+          "n": 474
+        },
+        "views": 1536
+      },
+      "oracle_reference": {
+        "available": 1536,
+        "contains_truth": 1536,
+        "does_not_contain_truth": 0,
+        "finite": 666,
+        "finite_width": {
+          "max_cents": "123617871.000000",
+          "mean_cents": "21416659.638932",
+          "median_cents": "6757494.068788",
+          "n": 666
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 0,
+        "point_abs_error": {
+          "max_cents": "0.000000",
+          "mean_cents": "0.000000",
+          "median_cents": "0.000000",
+          "n": 239
+        },
+        "point_estimates": 239,
+        "positive_lower": 1536,
+        "unavailable": 0,
+        "unbounded_positive_lower": 870,
+        "unbounded_upper": 870,
+        "upper_below_truth": 0,
+        "upper_miss": null,
+        "views": 1536
+      },
+      "role_local": {
+        "available": 1536,
+        "contains_truth": 1520,
+        "does_not_contain_truth": 16,
+        "finite": 296,
+        "finite_width": {
+          "max_cents": "121761570.000000",
+          "mean_cents": "37897292.826539",
+          "median_cents": "14507291.934509",
+          "n": 296
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 20,
+        "point_abs_error": {
+          "max_cents": "11543390.770820",
+          "mean_cents": "967224.515757",
+          "median_cents": "0.000000",
+          "n": 80
+        },
+        "point_estimates": 80,
+        "positive_lower": 1536,
+        "unavailable": 0,
+        "unbounded_positive_lower": 1240,
+        "unbounded_upper": 1240,
+        "upper_below_truth": 16,
+        "upper_miss": {
+          "max_cents": "11543390.770820",
+          "mean_cents": "5872353.125657",
+          "median_cents": "5045047.522954",
+          "n": 16
+        },
+        "views": 1536
+      },
+      "strict_node": {
+        "available": 1536,
+        "contains_truth": 1520,
+        "does_not_contain_truth": 16,
+        "finite": 154,
+        "finite_width": {
+          "max_cents": "16915557.289671",
+          "mean_cents": "4530730.995420",
+          "median_cents": "0.000000",
+          "n": 154
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 20,
+        "point_abs_error": {
+          "max_cents": "11543390.770820",
+          "mean_cents": "967224.515757",
+          "median_cents": "0.000000",
+          "n": 80
+        },
+        "point_estimates": 80,
+        "positive_lower": 1536,
+        "unavailable": 0,
+        "unbounded_positive_lower": 1382,
+        "unbounded_upper": 1382,
+        "upper_below_truth": 16,
+        "upper_miss": {
+          "max_cents": "11543390.770820",
+          "mean_cents": "5872353.125657",
+          "median_cents": "5045047.522954",
+          "n": 16
+        },
+        "views": 1536
+      }
+    }
+  },
+  "confirmatory": false,
+  "distinct_focal_ledgers": 256,
+  "finite_topology_width_increment": {
+    "independent_signed": {
+      "max_cents": "1094064.505693",
+      "median_cents": "111340.206186",
+      "n": 2048
+    },
+    "issuer_point": {
+      "max_cents": "1093018.265001",
+      "median_cents": "111340.206186",
+      "n": 1800
+    },
+    "oracle_reference": {
+      "max_cents": "1094064.505693",
+      "median_cents": "111340.206186",
+      "n": 1332
+    },
+    "role_local": {
+      "max_cents": "1093018.265001",
+      "median_cents": "111340.206186",
+      "n": 592
+    },
+    "strict_node": {
+      "max_cents": "1093018.265001",
+      "median_cents": "140921.266700",
+      "n": 308
+    }
+  },
+  "focal_case_views": 768,
+  "fresh_pilot": false,
+  "known_topology": {
+    "corrupt": {
+      "independent_signed": {
+        "available": 1024,
+        "contains_truth": 200,
+        "does_not_contain_truth": 824,
+        "finite": 1024,
+        "finite_width": {
+          "max_cents": "26492676.326581",
+          "mean_cents": "1638326.496390",
+          "median_cents": "0.000000",
+          "n": 1024
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 1024,
+        "point_abs_error": {
+          "max_cents": "20995319.055172",
+          "mean_cents": "2951917.894765",
+          "median_cents": "336431.674793",
+          "n": 785
+        },
+        "point_estimates": 785,
+        "positive_lower": 1024,
+        "unavailable": 0,
+        "unbounded_positive_lower": 0,
+        "unbounded_upper": 0,
+        "upper_below_truth": 824,
+        "upper_miss": {
+          "max_cents": "26501995.136090",
+          "mean_cents": "3951088.201913",
+          "median_cents": "2783189.926088",
+          "n": 824
+        },
+        "views": 1024
+      },
+      "issuer_point": {
+        "available": 600,
+        "contains_truth": 296,
+        "does_not_contain_truth": 304,
+        "finite": 600,
+        "finite_width": {
+          "max_cents": "0.000000",
+          "mean_cents": "0.000000",
+          "median_cents": "0.000000",
+          "n": 600
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 600,
+        "point_abs_error": {
+          "max_cents": "15816085.682017",
+          "mean_cents": "2611278.851975",
+          "median_cents": "131801.953163",
+          "n": 600
+        },
+        "point_estimates": 600,
+        "positive_lower": 600,
+        "unavailable": 424,
+        "unbounded_positive_lower": 0,
+        "unbounded_upper": 0,
+        "upper_below_truth": 304,
+        "upper_miss": {
+          "max_cents": "15816085.682017",
+          "mean_cents": "5153839.839424",
+          "median_cents": "4946758.241072",
+          "n": 304
+        },
+        "views": 1024
+      },
+      "oracle_reference": {
+        "available": 1024,
+        "contains_truth": 1024,
+        "does_not_contain_truth": 0,
+        "finite": 308,
+        "finite_width": {
+          "max_cents": "123617871.000000",
+          "mean_cents": "75669092.299505",
+          "median_cents": "72833318.293814",
+          "n": 308
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 0,
+        "point_abs_error": null,
+        "point_estimates": 0,
+        "positive_lower": 1024,
+        "unavailable": 0,
+        "unbounded_positive_lower": 716,
+        "unbounded_upper": 716,
+        "upper_below_truth": 0,
+        "upper_miss": null,
+        "views": 1024
+      },
+      "role_local": {
+        "available": 1024,
+        "contains_truth": 994,
+        "does_not_contain_truth": 30,
+        "finite": 152,
+        "finite_width": {
+          "max_cents": "121761570.000000",
+          "mean_cents": "55921897.930840",
+          "median_cents": "66822443.896907",
+          "n": 152
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 40,
+        "point_abs_error": {
+          "max_cents": "11543390.770820",
+          "mean_cents": "2810857.717478",
+          "median_cents": "340280.503282",
+          "n": 34
+        },
+        "point_estimates": 34,
+        "positive_lower": 1024,
+        "unavailable": 0,
+        "unbounded_positive_lower": 872,
+        "unbounded_upper": 872,
+        "upper_below_truth": 30,
+        "upper_miss": {
+          "max_cents": "11543390.770820",
+          "mean_cents": "3979664.246600",
+          "median_cents": "3608559.646963",
+          "n": 30
+        },
+        "views": 1024
+      },
+      "strict_node": {
+        "available": 1024,
+        "contains_truth": 994,
+        "does_not_contain_truth": 30,
+        "finite": 40,
+        "finite_width": {
+          "max_cents": "16915557.289671",
+          "mean_cents": "1428464.925853",
+          "median_cents": "0.000000",
+          "n": 40
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 40,
+        "point_abs_error": {
+          "max_cents": "11543390.770820",
+          "mean_cents": "2810857.717478",
+          "median_cents": "340280.503282",
+          "n": 34
+        },
+        "point_estimates": 34,
+        "positive_lower": 1024,
+        "unavailable": 0,
+        "unbounded_positive_lower": 984,
+        "unbounded_upper": 984,
+        "upper_below_truth": 30,
+        "upper_miss": {
+          "max_cents": "11543390.770820",
+          "mean_cents": "3979664.246600",
+          "median_cents": "3608559.646963",
+          "n": 30
+        },
+        "views": 1024
+      }
+    },
+    "missing": {
+      "independent_signed": {
+        "available": 1024,
+        "contains_truth": 1024,
+        "does_not_contain_truth": 0,
+        "finite": 0,
+        "finite_width": null,
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 0,
+        "point_abs_error": null,
+        "point_estimates": 0,
+        "positive_lower": 1024,
+        "unavailable": 0,
+        "unbounded_positive_lower": 1024,
+        "unbounded_upper": 1024,
+        "upper_below_truth": 0,
+        "upper_miss": null,
+        "views": 1024
+      },
+      "issuer_point": {
+        "available": 600,
+        "contains_truth": 296,
+        "does_not_contain_truth": 304,
+        "finite": 600,
+        "finite_width": {
+          "max_cents": "0.000000",
+          "mean_cents": "0.000000",
+          "median_cents": "0.000000",
+          "n": 600
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 600,
+        "point_abs_error": {
+          "max_cents": "15816085.682017",
+          "mean_cents": "2611278.851975",
+          "median_cents": "131801.953163",
+          "n": 600
+        },
+        "point_estimates": 600,
+        "positive_lower": 600,
+        "unavailable": 424,
+        "unbounded_positive_lower": 0,
+        "unbounded_upper": 0,
+        "upper_below_truth": 304,
+        "upper_miss": {
+          "max_cents": "15816085.682017",
+          "mean_cents": "5153839.839424",
+          "median_cents": "4946758.241072",
+          "n": 304
+        },
+        "views": 1024
+      },
+      "oracle_reference": {
+        "available": 1024,
+        "contains_truth": 1024,
+        "does_not_contain_truth": 0,
+        "finite": 0,
+        "finite_width": null,
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 0,
+        "point_abs_error": null,
+        "point_estimates": 0,
+        "positive_lower": 1024,
+        "unavailable": 0,
+        "unbounded_positive_lower": 1024,
+        "unbounded_upper": 1024,
+        "upper_below_truth": 0,
+        "upper_miss": null,
+        "views": 1024
+      },
+      "role_local": {
+        "available": 1024,
+        "contains_truth": 1024,
+        "does_not_contain_truth": 0,
+        "finite": 0,
+        "finite_width": null,
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 0,
+        "point_abs_error": null,
+        "point_estimates": 0,
+        "positive_lower": 1024,
+        "unavailable": 0,
+        "unbounded_positive_lower": 1024,
+        "unbounded_upper": 1024,
+        "upper_below_truth": 0,
+        "upper_miss": null,
+        "views": 1024
+      },
+      "strict_node": {
+        "available": 1024,
+        "contains_truth": 1024,
+        "does_not_contain_truth": 0,
+        "finite": 0,
+        "finite_width": null,
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 0,
+        "point_abs_error": null,
+        "point_estimates": 0,
+        "positive_lower": 1024,
+        "unavailable": 0,
+        "unbounded_positive_lower": 1024,
+        "unbounded_upper": 1024,
+        "upper_below_truth": 0,
+        "upper_miss": null,
+        "views": 1024
+      }
+    },
+    "trusted": {
+      "independent_signed": {
+        "available": 1024,
+        "contains_truth": 1024,
+        "does_not_contain_truth": 0,
+        "finite": 1024,
+        "finite_width": {
+          "max_cents": "29992637.969108",
+          "mean_cents": "3593891.933228",
+          "median_cents": "0.000000",
+          "n": 1024
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 0,
+        "point_abs_error": {
+          "max_cents": "0.000000",
+          "mean_cents": "0.000000",
+          "median_cents": "0.000000",
+          "n": 517
+        },
+        "point_estimates": 517,
+        "positive_lower": 1024,
+        "unavailable": 0,
+        "unbounded_positive_lower": 0,
+        "unbounded_upper": 0,
+        "upper_below_truth": 0,
+        "upper_miss": null,
+        "views": 1024
+      },
+      "issuer_point": {
+        "available": 600,
+        "contains_truth": 296,
+        "does_not_contain_truth": 304,
+        "finite": 600,
+        "finite_width": {
+          "max_cents": "0.000000",
+          "mean_cents": "0.000000",
+          "median_cents": "0.000000",
+          "n": 600
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 434,
+        "point_abs_error": {
+          "max_cents": "15816085.682017",
+          "mean_cents": "2611278.851975",
+          "median_cents": "131801.953163",
+          "n": 600
+        },
+        "point_estimates": 600,
+        "positive_lower": 600,
+        "unavailable": 424,
+        "unbounded_positive_lower": 0,
+        "unbounded_upper": 0,
+        "upper_below_truth": 304,
+        "upper_miss": {
+          "max_cents": "15816085.682017",
+          "mean_cents": "5153839.839424",
+          "median_cents": "4946758.241072",
+          "n": 304
+        },
+        "views": 1024
+      },
+      "oracle_reference": {
+        "available": 1024,
+        "contains_truth": 1024,
+        "does_not_contain_truth": 0,
+        "finite": 1024,
+        "finite_width": {
+          "max_cents": "29992637.969108",
+          "mean_cents": "3593891.933228",
+          "median_cents": "0.000000",
+          "n": 1024
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 0,
+        "point_abs_error": {
+          "max_cents": "0.000000",
+          "mean_cents": "0.000000",
+          "median_cents": "0.000000",
+          "n": 517
+        },
+        "point_estimates": 517,
+        "positive_lower": 1024,
+        "unavailable": 0,
+        "unbounded_positive_lower": 0,
+        "unbounded_upper": 0,
+        "upper_below_truth": 0,
+        "upper_miss": null,
+        "views": 1024
+      },
+      "role_local": {
+        "available": 1024,
+        "contains_truth": 1024,
+        "does_not_contain_truth": 0,
+        "finite": 440,
+        "finite_width": {
+          "max_cents": "121761570.000000",
+          "mean_cents": "30491710.580692",
+          "median_cents": "7811583.832343",
+          "n": 440
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 0,
+        "point_abs_error": {
+          "max_cents": "0.000000",
+          "mean_cents": "0.000000",
+          "median_cents": "0.000000",
+          "n": 136
+        },
+        "point_estimates": 136,
+        "positive_lower": 1024,
+        "unavailable": 0,
+        "unbounded_positive_lower": 584,
+        "unbounded_upper": 584,
+        "upper_below_truth": 0,
+        "upper_miss": null,
+        "views": 1024
+      },
+      "strict_node": {
+        "available": 1024,
+        "contains_truth": 1024,
+        "does_not_contain_truth": 0,
+        "finite": 268,
+        "finite_width": {
+          "max_cents": "15406186.339424",
+          "mean_cents": "3058247.527002",
+          "median_cents": "0.000000",
+          "n": 268
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 0,
+        "point_abs_error": {
+          "max_cents": "0.000000",
+          "mean_cents": "0.000000",
+          "median_cents": "0.000000",
+          "n": 136
+        },
+        "point_estimates": 136,
+        "positive_lower": 1024,
+        "unavailable": 0,
+        "unbounded_positive_lower": 756,
+        "unbounded_upper": 756,
+        "upper_below_truth": 0,
+        "upper_miss": null,
+        "views": 1024
+      }
+    }
+  },
+  "known_topology_views": 3072,
+  "limitations": [
+    "only focal ledger uncertain; anchors and nominal internal claims stipulated exactly",
+    "all ledger obligations treated as outside claims and eligible reserve as available external resource; hypothetical one-period stress mapping, not balance-sheet/liquidity reconstruction",
+    "issuer point invalid -> unavailable; missing/invalid bounds remain unbounded",
+    "signed and network-admission bounds conditional on source truth, not cryptographic or regulatory assurance",
+    "oracle reference uses privileged truth only for ex-post source exclusions",
+    "topology set exactly ring/dense, no general network reconstruction",
+    "no fresh data, no probability of default estimates, no proof of clearing"
+  ],
+  "network_model": {
+    "anchor_outside_liabilities_cents": [
+      40000000,
+      50000000,
+      60000000
+    ],
+    "anchor_resources_cents": [
+      42000000,
+      50000000,
+      58000000
+    ],
+    "focal_index": 0,
+    "internal_per_node_cents": 15000000,
+    "outside_floor_cents": 1,
+    "shock_cents": [
+      0,
+      12000000
+    ],
+    "topologies": [
+      "ring",
+      "dense"
+    ]
+  },
+  "role_local_vs_strict": {
+    "corrupt": {
+      "additional_truth_miss": 0,
+      "higher_lower": 0,
+      "new_finite_upper": 112,
+      "strict_subset": 112,
+      "views": 1024
+    },
+    "missing": {
+      "additional_truth_miss": 0,
+      "higher_lower": 0,
+      "new_finite_upper": 0,
+      "strict_subset": 0,
+      "views": 1024
+    },
+    "trusted": {
+      "additional_truth_miss": 0,
+      "higher_lower": 0,
+      "new_finite_upper": 172,
+      "strict_subset": 172,
+      "views": 1024
+    }
+  },
+  "seed_clusters": 64,
+  "status": "reused_development_only",
+  "summary_precision": "decimal cents, six fractional digits, half-even; bound checks exact",
+  "topology_truth_gap": {
+    "max_cents": "1094064.505693",
+    "median_cents": "266629.668561",
+    "nonzero": 510,
+    "unique_ledger_shock_pairs": 512
+  },
+  "two_topology_envelope": {
+    "corrupt": {
+      "independent_signed": {
+        "available": 512,
+        "contains_truth": 99,
+        "does_not_contain_truth": 413,
+        "finite": 512,
+        "finite_width": {
+          "max_cents": "26604016.532766",
+          "mean_cents": "1946756.961681",
+          "median_cents": "111340.206186",
+          "n": 512
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 512,
+        "point_abs_error": null,
+        "point_estimates": 0,
+        "positive_lower": 512,
+        "unavailable": 0,
+        "unbounded_positive_lower": 0,
+        "unbounded_upper": 0,
+        "upper_below_truth": 413,
+        "upper_miss": {
+          "max_cents": "25732886.287861",
+          "mean_cents": "4025034.122797",
+          "median_cents": "2904632.173854",
+          "n": 413
+        },
+        "views": 512
+      },
+      "issuer_point": {
+        "available": 300,
+        "contains_truth": 147,
+        "does_not_contain_truth": 153,
+        "finite": 300,
+        "finite_width": {
+          "max_cents": "1093018.265001",
+          "mean_cents": "383428.570891",
+          "median_cents": "111340.206186",
+          "n": 300
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 300,
+        "point_abs_error": null,
+        "point_estimates": 0,
+        "positive_lower": 300,
+        "unavailable": 212,
+        "unbounded_positive_lower": 0,
+        "unbounded_upper": 0,
+        "upper_below_truth": 153,
+        "upper_miss": {
+          "max_cents": "15458377.069477",
+          "mean_cents": "5225549.213858",
+          "median_cents": "4987652.395190",
+          "n": 153
+        },
+        "views": 512
+      },
+      "oracle_reference": {
+        "available": 512,
+        "contains_truth": 512,
+        "does_not_contain_truth": 0,
+        "finite": 154,
+        "finite_width": {
+          "max_cents": "123617871.000000",
+          "mean_cents": "75724762.402597",
+          "median_cents": "72908291.000000",
+          "n": 154
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 0,
+        "point_abs_error": null,
+        "point_estimates": 0,
+        "positive_lower": 512,
+        "unavailable": 0,
+        "unbounded_positive_lower": 358,
+        "unbounded_upper": 358,
+        "upper_below_truth": 0,
+        "upper_miss": null,
+        "views": 512
+      },
+      "role_local": {
+        "available": 512,
+        "contains_truth": 497,
+        "does_not_contain_truth": 15,
+        "finite": 76,
+        "finite_width": {
+          "max_cents": "121761570.000000",
+          "mean_cents": "56039285.152741",
+          "median_cents": "66878114.000000",
+          "n": 76
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 20,
+        "point_abs_error": null,
+        "point_estimates": 0,
+        "positive_lower": 512,
+        "unavailable": 0,
+        "unbounded_positive_lower": 436,
+        "unbounded_upper": 436,
+        "upper_below_truth": 15,
+        "upper_miss": {
+          "max_cents": "11543390.770820",
+          "mean_cents": "4059661.478725",
+          "median_cents": "3808188.733102",
+          "n": 15
+        },
+        "views": 512
+      },
+      "strict_node": {
+        "available": 512,
+        "contains_truth": 497,
+        "does_not_contain_truth": 15,
+        "finite": 20,
+        "finite_width": {
+          "max_cents": "17026897.495856",
+          "mean_cents": "1718660.080416",
+          "median_cents": "111340.206186",
+          "n": 20
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 20,
+        "point_abs_error": null,
+        "point_estimates": 0,
+        "positive_lower": 512,
+        "unavailable": 0,
+        "unbounded_positive_lower": 492,
+        "unbounded_upper": 492,
+        "upper_below_truth": 15,
+        "upper_miss": {
+          "max_cents": "11543390.770820",
+          "mean_cents": "4059661.478725",
+          "median_cents": "3808188.733102",
+          "n": 15
+        },
+        "views": 512
+      }
+    },
+    "missing": {
+      "independent_signed": {
+        "available": 512,
+        "contains_truth": 512,
+        "does_not_contain_truth": 0,
+        "finite": 0,
+        "finite_width": null,
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 0,
+        "point_abs_error": null,
+        "point_estimates": 0,
+        "positive_lower": 512,
+        "unavailable": 0,
+        "unbounded_positive_lower": 512,
+        "unbounded_upper": 512,
+        "upper_below_truth": 0,
+        "upper_miss": null,
+        "views": 512
+      },
+      "issuer_point": {
+        "available": 300,
+        "contains_truth": 147,
+        "does_not_contain_truth": 153,
+        "finite": 300,
+        "finite_width": {
+          "max_cents": "1093018.265001",
+          "mean_cents": "383428.570891",
+          "median_cents": "111340.206186",
+          "n": 300
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 300,
+        "point_abs_error": null,
+        "point_estimates": 0,
+        "positive_lower": 300,
+        "unavailable": 212,
+        "unbounded_positive_lower": 0,
+        "unbounded_upper": 0,
+        "upper_below_truth": 153,
+        "upper_miss": {
+          "max_cents": "15458377.069477",
+          "mean_cents": "5225549.213858",
+          "median_cents": "4987652.395190",
+          "n": 153
+        },
+        "views": 512
+      },
+      "oracle_reference": {
+        "available": 512,
+        "contains_truth": 512,
+        "does_not_contain_truth": 0,
+        "finite": 0,
+        "finite_width": null,
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 0,
+        "point_abs_error": null,
+        "point_estimates": 0,
+        "positive_lower": 512,
+        "unavailable": 0,
+        "unbounded_positive_lower": 512,
+        "unbounded_upper": 512,
+        "upper_below_truth": 0,
+        "upper_miss": null,
+        "views": 512
+      },
+      "role_local": {
+        "available": 512,
+        "contains_truth": 512,
+        "does_not_contain_truth": 0,
+        "finite": 0,
+        "finite_width": null,
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 0,
+        "point_abs_error": null,
+        "point_estimates": 0,
+        "positive_lower": 512,
+        "unavailable": 0,
+        "unbounded_positive_lower": 512,
+        "unbounded_upper": 512,
+        "upper_below_truth": 0,
+        "upper_miss": null,
+        "views": 512
+      },
+      "strict_node": {
+        "available": 512,
+        "contains_truth": 512,
+        "does_not_contain_truth": 0,
+        "finite": 0,
+        "finite_width": null,
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 0,
+        "point_abs_error": null,
+        "point_estimates": 0,
+        "positive_lower": 512,
+        "unavailable": 0,
+        "unbounded_positive_lower": 512,
+        "unbounded_upper": 512,
+        "upper_below_truth": 0,
+        "upper_miss": null,
+        "views": 512
+      }
+    },
+    "trusted": {
+      "independent_signed": {
+        "available": 512,
+        "contains_truth": 512,
+        "does_not_contain_truth": 0,
+        "finite": 512,
+        "finite_width": {
+          "max_cents": "30096054.138706",
+          "mean_cents": "4030122.056494",
+          "median_cents": "1041143.718486",
+          "n": 512
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 0,
+        "point_abs_error": null,
+        "point_estimates": 0,
+        "positive_lower": 512,
+        "unavailable": 0,
+        "unbounded_positive_lower": 0,
+        "unbounded_upper": 0,
+        "upper_below_truth": 0,
+        "upper_miss": null,
+        "views": 512
+      },
+      "issuer_point": {
+        "available": 300,
+        "contains_truth": 147,
+        "does_not_contain_truth": 153,
+        "finite": 300,
+        "finite_width": {
+          "max_cents": "1093018.265001",
+          "mean_cents": "383428.570891",
+          "median_cents": "111340.206186",
+          "n": 300
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 218,
+        "point_abs_error": null,
+        "point_estimates": 0,
+        "positive_lower": 300,
+        "unavailable": 212,
+        "unbounded_positive_lower": 0,
+        "unbounded_upper": 0,
+        "upper_below_truth": 153,
+        "upper_miss": {
+          "max_cents": "15458377.069477",
+          "mean_cents": "5225549.213858",
+          "median_cents": "4987652.395190",
+          "n": 153
+        },
+        "views": 512
+      },
+      "oracle_reference": {
+        "available": 512,
+        "contains_truth": 512,
+        "does_not_contain_truth": 0,
+        "finite": 512,
+        "finite_width": {
+          "max_cents": "30096054.138706",
+          "mean_cents": "4030122.056494",
+          "median_cents": "1041143.718486",
+          "n": 512
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 0,
+        "point_abs_error": null,
+        "point_estimates": 0,
+        "positive_lower": 512,
+        "unavailable": 0,
+        "unbounded_positive_lower": 0,
+        "unbounded_upper": 0,
+        "upper_below_truth": 0,
+        "upper_miss": null,
+        "views": 512
+      },
+      "role_local": {
+        "available": 512,
+        "contains_truth": 512,
+        "does_not_contain_truth": 0,
+        "finite": 220,
+        "finite_width": {
+          "max_cents": "121761570.000000",
+          "mean_cents": "30774990.585544",
+          "median_cents": "8511846.695233",
+          "n": 220
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 0,
+        "point_abs_error": null,
+        "point_estimates": 0,
+        "positive_lower": 512,
+        "unavailable": 0,
+        "unbounded_positive_lower": 292,
+        "unbounded_upper": 292,
+        "upper_below_truth": 0,
+        "upper_miss": null,
+        "views": 512
+      },
+      "strict_node": {
+        "available": 512,
+        "contains_truth": 512,
+        "does_not_contain_truth": 0,
+        "finite": 134,
+        "finite_width": {
+          "max_cents": "15517526.545610",
+          "mean_cents": "3487605.528504",
+          "median_cents": "1042552.192192",
+          "n": 134
+        },
+        "lower_above_truth": 0,
+        "lower_miss": null,
+        "not_enclosing_reference": 0,
+        "point_abs_error": null,
+        "point_estimates": 0,
+        "positive_lower": 512,
+        "unavailable": 0,
+        "unbounded_positive_lower": 378,
+        "unbounded_upper": 378,
+        "upper_below_truth": 0,
+        "upper_miss": null,
+        "views": 512
+      }
+    }
+  },
+  "two_topology_set_views": 1536
+}
