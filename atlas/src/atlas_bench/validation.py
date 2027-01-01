@@ -232,7 +232,7 @@ def check_sources(pub,oracle):
     return "untrusted" # even if declared complete, never a soundness guarantee
 
 
-def validate_case(pub,oracle):
+def validate_case(pub,oracle,*,allow_pilot=False):
     check(set(pub)=={"schema","case_id","expected_context","issuer","independent"},"public schema/label leak")
     check(set(pub["independent"])=={"registry","custody"},"independent schema/label leak")
     check(pub["schema"]==oracle["schema"]==SCHEMA and pub["case_id"]==oracle["case_id"],"case/schema mismatch")
@@ -253,10 +253,11 @@ def validate_case(pub,oracle):
     check(t["context"]["currency"]=="USD" and t["context"]["unit"]=="cent" and
           t["context"]["liability_classes"]==list(CLASSES) and t["context"]["horizon_days"]==30,
           "scope definition")
-    check(oracle["partition"]=="development" and oracle["stratum"] in STRATA and
+    check((oracle["partition"]=="development" or (allow_pilot is True and oracle["partition"]=="pilot")) and oracle["stratum"] in STRATA and
           oracle["family"] in FAMILIES[oracle["stratum"]] and oracle["regime"] in REGIMES,
           "invalid partition/label")
-    seed=oracle["cluster_seed"];check(integer(seed,0,9999),"seed")
+    seed=oracle["cluster_seed"]
+    check(integer(seed,2**256,2**257-1) if oracle["partition"]=="pilot" else integer(seed,0,9999),"seed domain")
     pair=identifier("development",seed,oracle["stratum"],"pair")
     check(oracle["pair_id"]==pair and pub["case_id"]==identifier(pair,oracle["regime"]),"case/pair identity")
     counts=replay(t);m=metrics(t)

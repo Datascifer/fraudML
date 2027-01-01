@@ -1,0 +1,9 @@
+{
+  "endpoints": "false favorable (economic truth only), clean directional coverage, proof latency and size; sample planning only",
+  "gate": "no confirmatory generation; M0 second review and support label pending; pilot root disclosed after execution",
+  "root_sha256": "4c69056074dc475cb4a3779b178266777ffa83a6dedc1cd177bf4adf57d85f97",
+  "seed_clusters": 32,
+  "seed_derivation": "2^256 + SHA256(ATLAS-PILOT-V1 || root || uint64be(index))",
+  "selection": "one case per stratum per seed; regime index (index+stratum_index)%3",
+  "stage": "pilot_not_confirmatory"
+}
