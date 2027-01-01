@@ -90,3 +90,5 @@ R5.9 integrated controlled development: same latent economics across provenance/
 R5.10–R5.11: partial identification and shared-source hitting sets are precedented concepts; financial evidence-conditioned illustration strengthens N7/N8's testability, not originality.
 
 R5.12–R5.13: authorized clearing witness/aggregate-proof linkage on synthetic signed rows with retained counterexample; existing clearing/signatures/proof machinery, no new primitive or established priority.
+
+R5.14 reviewer package consolidates N6–N8 candidate evidence and limitations. None adjudicated definitively original; independent literature and empirical review remains open.

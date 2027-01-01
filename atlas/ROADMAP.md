@@ -50,3 +50,5 @@ R5.9 preparatory: nine matched procedures on six source scenarios and finite top
 R5.10–R5.11 preparatory: compatible-world identification, counterworld certificates, declared multi-parent common-failure graph. R5.12 restricted record-to-risk linkage next; all scientific gates remain open.
 
 R5.12–R5.13 preparatory: signed record-to-clearing receipt, exact authorized replay, existing aggregate threshold proof linkage, adversarial controls. Fully private end-to-end proof and independent review open.
+
+R5.14: frozen reviewer package and offline reproduction. R5.10–R5.14 development extension delivered; R3 prospective pilot remains HOLD until independently reviewed protocol and approval. Then R4 registration/confirmation; R6 independent reproduction and thesis closure.
