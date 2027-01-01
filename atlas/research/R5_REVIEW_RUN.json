@@ -1,0 +1,43 @@
+{
+  "confirmatory": false,
+  "development_only": true,
+  "fresh_pilot": false,
+  "independent_external": false,
+  "manifest": {
+    "manifest_sha256": "17a99d544b689381ce7d5d8124dd9fc9fdfc8b3f0d73e2455825276954f2174c",
+    "matched_files": 166
+  },
+  "replays": {
+    "R5_CAPS_CLEAN_ONLY.json": "f7264699c97526352d63022872d8259e315afa0b427893e5ed553dc7e1091240",
+    "R5_CAPS_CLEAN_ONLY_HONEST.json": "a29d4f814c4b264f98ea0bccd77a032423e3445d7a8c50b043758e4e509db901",
+    "R5_CAPS_CLEAN_ONLY_SIGNED_UNDERSTATED.json": "1d746f5f58de74ffd6c836a6d28281b1fc213ae2c83cd3e6d3ab9fd6c952f956",
+    "R5_CAPS_METADATA.json": "d23c2bedc0f65c4bfff364da2e833541c42c10592a756e354ed94e511f4f7e3c",
+    "R5_CAPS_MIXED_STRATA.json": "3211910cd500001de9f0c0a200a12c3c783b58ca5805c0daa90b93a42e65c1ad",
+    "R5_CAPS_MIXED_STRATA_HONEST.json": "f1dcb2db2b2429ae61a696772c930942620d1d6fe270ce717e3678c9afb9265c",
+    "R5_CAPS_MIXED_STRATA_SIGNED_UNDERSTATED.json": "e3faacea360606c623f1e7853e28040afabd376f1d3a3bd5730974ef6f6f9d17",
+    "R5_DEVELOPMENT_RESULTS.json": "995ae07915d4addf2edfca3788c58c1e618decc7381b9d70c11cddc5b44a5fa6",
+    "R5_DOMAINS_RESULTS.json": "a3eade52ff478d0d239679f451ae2a3a42f380a7b0602c686bd1c534c0b644f6",
+    "R5_IDENTIFICATION_RESULTS.json": "5c0bdc1e8a71854ca9b6ae5612a7031c4f45c003d9a8b51e7288c47db0fc62f9",
+    "R5_INTEGRATED_RESULTS.json": "4b8674494b400d07f264ad8578564fddb3561b8e89f0048058bfd895bae598d1",
+    "R5_MULTINODE_CLEAN_ONLY.json": "42a3f417ad61d4ee2705e90f86e260947a22d6ab0bbbca21cc1e6d3bbae94407",
+    "R5_MULTINODE_METADATA.json": "c9989df38c741a53014e9b0ffb62dce47204a2372ba5269ea5548a6c2f084743",
+    "R5_MULTINODE_MIXED_STRATA.json": "8966192de93363439d8a66acb3f19970d254dd03be43ea2b022370262b651c85",
+    "R5_RECORD_LINKAGE_RESULTS.json": "c33ad3e0ad90aba6f189b9a1a9d785a72601c209ce4fa4364d35df091f909897",
+    "R5_TOPOLOGY_RESULTS.json": "9b83ba3e6059d8d341c9d102d4adbe432fab6ead3356c06044aa405c4cbc74f6"
+  },
+  "runtime": {
+    "libsodium": "1.0.18",
+    "packages": {
+      "cryptography": "50.0.0",
+      "lxml": "6.1.1",
+      "pyarrow": "25.0.1",
+      "pypdf": "6.21.4"
+    },
+    "python": "3.12.16"
+  },
+  "tests": {
+    "count": 148,
+    "passed_process": true,
+    "summary": "OK"
+  }
+}
