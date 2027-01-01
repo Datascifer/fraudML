@@ -101,3 +101,7 @@ R3_PROTOCOL_REVIEW.md documents a pipeline rehearsal on already exposed clusters
 
 ## R5 preparatory development (formal gate unchanged)
 Development-only model overlay on previously exposed 768 cases: fixed nominal topology with single uncertain focal ledger and stipulated anchor nodes, exact rectangular outside-loss bounds and unknown upper endpoint. Role-local retention is an experimental input policy, not the strict reserve gate. R5_DEVELOPMENT_METHODS.md and results artifact compare matched input evidence regimes and two explicit equal-margin topology options. No R3 pilot, R4 confirmation, formal R5 authorization or claim of real contagion validated; prior primary endpoint and review gates unchanged.
+
+## R5 multi-institution development extension (unregistered)
+
+R5_MULTINODE_METHODS.md extends conditional outside-loss evaluation to four uncertain nodes with nested/rotated joint evidence defects, matched economic states, two overlapping panels and three shocks. Secondary illustrative threshold decisions at zero and $120,000 distinguish unavailable, above, at most and indeterminate. Threshold and design not inferential or preregistered; no new data or modification of primary R3/R4 endpoints. The all-trusted mixed panel reveals a structural issuer-context bottleneck; retained as negative result. No change to M4 authorization or independent-review gates.

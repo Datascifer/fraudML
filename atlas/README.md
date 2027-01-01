@@ -18,10 +18,11 @@ Adaptive Trust, Liquidity and Systemic Risk Analytics is a research case study o
 - [M8 exact stress model](experiments/M8_NETWORK.md)
 - [M9 historical case](experiments/M9_HISTORY.md)
 - [M10 clean package reproduction](experiments/M10_RELEASE_AND_REPRODUCTION.md)
-- [Working manuscript v0.6](manuscript/ATLAS_MANUSCRIPT.md)
+- [Working manuscript v0.12](manuscript/ATLAS_MANUSCRIPT.md)
 - [Thesis draft](thesis/THESIS_DRAFT.md)
 - [Milestone completion review](thesis/COMPLETION_REVIEW.md)
 - [Milestone status](STATUS.md)
+- [R5 multi-institution development and recommendations](research/R5_MULTINODE_METHODS.md)
 
 ## M5–M11 research package
 
@@ -93,3 +94,15 @@ python -m unittest discover -s tests -v
 The source acquisition pulls 24 FFIEC and 24 FDIC quarters, small source archives, 48 date-partitioned Ethereum Parquet objects in the historical window, and per-source manifests with SHA-256. Resume partial S3 downloads by re-running the same command. Network and provider terms may change. The pipeline now excludes DefiLlama pending explicit permission. No third-party payloads in this repository. Refer to the inventory for actual retrieved/verified files and exceptions; no assumption of immutable source archives. Use only non-commercial research for Coin Metrics unless licensed otherwise. No new external data if unavailable.
 
 Use `python src/literature_search.py` to repeat the bounded metadata searches (Crossref results can change). `python src/literature_metadata.py /private/path/literature-private.json` fetches retained abstracts for private review; do not redistribute the result. Manual eligibility decisions and methodology are in research files. No confirmatory results yet.
+
+
+## R5 multi-institution development (not formal R5 closure)
+
+Using only existing synthetic development fixtures:
+
+```sh
+PYTHONPATH=src python -m atlas_systemic.r5_multinode --output-dir /tmp/atlas-r5-repeat
+python -m unittest discover -s tests -q
+```
+
+Four uncertain nodes, two overlapping panels, eight evidence patterns, six topology/shock combinations per network. Compare output to research/R5_MULTINODE_*.json. No fresh pilot, proof of clearing, actual exposure or confirmation. Independent review and R3/R4 gates remain on hold.
