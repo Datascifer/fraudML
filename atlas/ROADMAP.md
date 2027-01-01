@@ -22,4 +22,4 @@ The core studies are financial verification and historical evidence, not autonom
 
 Initial scope: US commercial bank quarter data 2019–2024, Treasury yields 2019–2024, SVB banking/holding-company disclosures, Circle reports Feb–Mar 2023, historical Ethereum March 6–17 2023 UTC (blocks/logs/token transfers/transactions), USDC/DAI daily market/supply data, PSM public documentation and retrospective reports. Use verified canonical chain/token identity and separate observed versus assumed inputs. Unknown liabilities remain explicitly unobserved.
 
-Status at kickoff: preliminary proposal and access probes completed in the preceding research conversation. M0/M1 work authorized. M2 onward are planned, not completed.
+Status: M0 first-pass protocol and review completed (exhaustive review still open), M1 scoped acquisition/validation, M2 development ledger benchmark and optional noncommercial market-context blend complete. M3 onward planned. No confirmatory data generated or inspected. See STATUS.md and benchmark/M2_VALIDATION.md.

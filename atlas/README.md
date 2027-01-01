@@ -6,10 +6,30 @@ Adaptive Trust, Liquidity and Systemic Risk Analytics is a research case study o
 - [Literature review and related work](research/REVIEW.md)
 - [Research protocol](research/PROTOCOL.md)
 - [Dataset terms and schema decisions](DATASETS.md)
+- [ATLAS-Bench development dataset card](benchmark/DATA_CARD.md)
+- [M2 measured validation](benchmark/M2_VALIDATION.md)
+- [Optional research-only market blend](benchmark/MARKET_BLEND.md)
 - [Working manuscript](manuscript/ATLAS_MANUSCRIPT.md)
 - [Milestone status](STATUS.md)
 
-Run from this directory with Python 3.12 and a venv. Install requirements. Set `ATLAS_DATA` to a separate data directory with at least 25 GB available. No accounts, credentials or paid cloud services are required for the current core scope.
+## M2 quick start (no third-party financial data needed)
+
+From this directory, the standard-library synthetic generator and verifier can run independently:
+
+```sh
+PYTHONPATH=src python -m atlas_bench generate --output /outside/repo/atlas-dev --seeds 64
+PYTHONPATH=src python -m atlas_bench validate --input /outside/repo/atlas-dev
+PYTHONPATH=src python -m atlas_bench validate --input benchmark/example
+python -m unittest discover -s tests -p 'test_bench.py' -v
+```
+
+The development benchmark has 768 paired cases, 256 unique ledger truths and 64 seed clusters. The full data files regenerate byte-for-byte from the code; the example and QA manifests are committed. Pilot and confirmatory generation are deliberately disabled/not implemented. No M1 input required.
+
+For authorized **noncommercial research only**, the separately licensed Coin Metrics market sidecar includes two synthetic market scenarios per observed asset-day (see [market blend](benchmark/MARKET_BLEND.md)). Never use that data/derivatives as actual liabilities or include it in the public Git repository. The user confirmed research-only intent; commercial use requires separate review.
+
+## M1 source acquisition
+
+Run from this directory with Python 3.12 and a venv. The following commands include noncommercial-only Coin Metrics data; use only under appropriate permissions and separate from commercial workflows. Install requirements. Set `ATLAS_DATA` to a separate data directory with at least 25 GB available. No accounts, credentials or paid cloud services are required for the current core scope.
 
 ```sh
 python -m venv .venv
