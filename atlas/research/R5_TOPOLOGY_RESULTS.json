@@ -1,0 +1,124 @@
+{
+  "budget_splits": 8,
+  "candidate_topologies": 43,
+  "confirmatory": false,
+  "fresh_pilot": false,
+  "grid": 2,
+  "lattice_matrices": 42,
+  "limitations": [
+    "exact finite equal-margin lattice plus dense, not full continuous topology set or real reconstruction",
+    "conditional honest cap and role-local input, no private proof",
+    "bounded continuous liability refinement; gap may remain",
+    "overlapping panels, fixed prefix, no inference or new data"
+  ],
+  "panels": {
+    "clean_only": {
+      "counts": {
+        "box_evaluations": 216,
+        "candidate_losses_excluded": 88,
+        "evidence_envelopes": 24,
+        "evidence_envelopes_contain_all": 24,
+        "final_gap_zero": 12,
+        "refined_contains_truth": 24,
+        "refinement_views": 24,
+        "root_gap_zero": 12,
+        "topology_shock_groups": 12,
+        "true_topology_evaluations": 516,
+        "two_topology_excludes_candidate": 6,
+        "upper_tightened": 12,
+        "witness_improved": 0
+      },
+      "honest_cap_evidence_envelope_width": {
+        "max_cents": "150368702.000000",
+        "median_cents": "47561631.500000",
+        "n": 24
+      },
+      "lattice_plus_dense_width": {
+        "max_cents": "1824380.150271",
+        "median_cents": "0.089956",
+        "n": 12
+      },
+      "networks": 4,
+      "refined_gap": {
+        "max_cents": "2793565.834942",
+        "median_cents": "914642.502080",
+        "n": 24
+      },
+      "root_gap": {
+        "max_cents": "79212632.110609",
+        "median_cents": "26817612.058378",
+        "n": 24
+      },
+      "two_topology_width": {
+        "max_cents": "1149091.420579",
+        "median_cents": "0.000000",
+        "n": 12
+      },
+      "upper_tightening": {
+        "max_cents": "76419066.275667",
+        "median_cents": "25902969.556298",
+        "n": 24
+      },
+      "width_increase": {
+        "max_cents": "675288.729692",
+        "median_cents": "0.060936",
+        "n": 12
+      }
+    },
+    "mixed_strata": {
+      "counts": {
+        "box_evaluations": 1444,
+        "candidate_losses_excluded": 581,
+        "evidence_envelopes": 96,
+        "evidence_envelopes_contain_all": 96,
+        "final_gap_zero": 18,
+        "refined_contains_truth": 96,
+        "refinement_views": 96,
+        "root_gap_zero": 6,
+        "topology_shock_groups": 48,
+        "true_topology_evaluations": 2064,
+        "two_topology_excludes_candidate": 31,
+        "upper_tightened": 90,
+        "witness_improved": 0
+      },
+      "honest_cap_evidence_envelope_width": {
+        "max_cents": "346505124.000000",
+        "median_cents": "235945749.085198",
+        "n": 96
+      },
+      "lattice_plus_dense_width": {
+        "max_cents": "5475693.704583",
+        "median_cents": "1.000000",
+        "n": 48
+      },
+      "networks": 16,
+      "refined_gap": {
+        "max_cents": "1721516.353570",
+        "median_cents": "565468.116383",
+        "n": 96
+      },
+      "root_gap": {
+        "max_cents": "14478162.689412",
+        "median_cents": "9764825.287894",
+        "n": 96
+      },
+      "two_topology_width": {
+        "max_cents": "1769810.733547",
+        "median_cents": "0.000000",
+        "n": 48
+      },
+      "upper_tightening": {
+        "max_cents": "13109918.797486",
+        "median_cents": "9121302.090068",
+        "n": 96
+      },
+      "width_increase": {
+        "max_cents": "4957702.155182",
+        "median_cents": "1.000000",
+        "n": 48
+      }
+    }
+  },
+  "seed_prefix": 16,
+  "status": "reused_development_only"
+}

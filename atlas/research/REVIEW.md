@@ -92,3 +92,5 @@ R5 multi-institution preparation: rechecked Eisenberg–Noe primary fixed-point 
 R5 coupled cap preparation: rechecked Eisenberg–Noe primary definition/residual equity and BIS/Bank of England Pyxtrial official project/report for integrated backing-data monitoring precedent. Derived and tested conditional loss bound from nonincreasing residual equity and exact partition/global max total; not an exact universal optimum. Signed auxiliary cap on synthetic full origination inventory has no independent empirical provenance. Honest caps improve boundedness but negligible threshold utility; wrong caps pass signatures and cause misses/conflicts. No exhaustive review or independent security/math check. See R5_CAPS_METHODS.md.
 
 R5.5–R5.6: checked FSB third-party risk toolkit, W3C PROV-DM and PCAOB staff PoR advisory; prior art in dependence/provenance, not priority claim. See R5_DOMAINS_METHODS.md.
+
+R5.7–R5.8 internal review: network reconstruction and robust stress testing predate ATLAS; candidate enumeration finite only. Exact cap refinement conditional on source validity, no independent review. See R5_TOPOLOGY_METHODS.md.
