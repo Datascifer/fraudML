@@ -11,8 +11,22 @@ Adaptive Trust, Liquidity and Systemic Risk Analytics is a research case study o
 - [Optional research-only market blend](benchmark/MARKET_BLEND.md)
 - [M3 financial constraint mathematics and interface](constraints/FRAMEWORK.md)
 - [M3 measured development QA](constraints/M3_VALIDATION.md)
+- [M4 reconciliation and governance specification](evidence/RECONCILIATION.md)
+- [M4 measured development QA](evidence/M4_VALIDATION.md)
 - [Working manuscript](manuscript/ATLAS_MANUSCRIPT.md)
 - [Milestone status](STATUS.md)
+
+## M4 quick start (synthetic signed evidence)
+
+From this directory, install `requirements.txt` (M4 pins cryptography for Ed25519). No real source keys or paid services. The QA signer uses public test keys and signs corrupt and trusted cases identically.
+
+```sh
+PYTHONPATH=src python -m atlas_evidence --bundle benchmark/example
+PYTHONPATH=src python -m atlas_evidence --seeds 512
+python -m unittest discover -s tests -v
+```
+
+M4 separates signature admission, deterministic record matching, arithmetic and final **conditional research gates**. See `evidence/RECONCILIATION.md` for receipt replay, witness challenge and checkpoint limitations. This is not authorization to execute or proof that sources are complete or truthful.
 
 ## M3 quick start (conditional financial arithmetic)
 
