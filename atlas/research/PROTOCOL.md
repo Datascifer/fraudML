@@ -109,3 +109,5 @@ R5_MULTINODE_METHODS.md extends conditional outside-loss evaluation to four unce
 ## R5 conditional coupled cap development (unregistered)
 
 R5_CAPS_METHODS.md adds global/disjoint-group liability ceilings, exact coordinate/max-total projection, a safe aggregate loss upper and a feasible witness gap. Complete synthetic origination inventory supplies conditional issuer-free cap statements with pinned role/scope/epoch; signed understatement stress 75%, absence and invalid caps distinct. Reuses prior 3,840 fixed-topology views, same illustrative thresholds; no fresh pilot, confirmatory change, modified M4 or legal cap assumption. Independent validation of source scope, feasibility and utility remains required.
+
+R5.5–R5.6 exploratory only: pinned upstream domain map, exact signed inventory agreement and separately signed population IDs; known and hidden common-source errors, no new pilot or changed primary endpoint. See R5_DOMAINS_METHODS.md.
