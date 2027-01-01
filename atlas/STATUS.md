@@ -54,3 +54,5 @@ Research-only novelty resolution plan documented in research/NOVELTY_RESOLUTION.
 | 2027-01-01 | R5.9 | Integrated development only | 720 condition cells / 6,480 method cells, 96 matched node proof diagnostic views; manuscript v0.16. Signed/declared/anchored shared amount failure persists; conditional risk bound not financial truth. |
 
 | 2027-01-01 | R5.10–R5.11 | Development only | 11,664 threshold checks; five declared dependency graphs; manuscript v0.17. No independent identification/privacy assertion. |
+
+| 2027-01-01 | R5.12–R5.13 | Restricted development only | 27 rejection cases, 1,296 reference clearing cases, two fractional thresholds; positive and retained hidden-shared-fault negative control. Manuscript v0.18. |

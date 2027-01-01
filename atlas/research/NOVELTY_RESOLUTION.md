@@ -88,3 +88,5 @@ R5.7–R5.8: topology-set sensitivity and conditional numerical gap quantified, 
 R5.9 integrated controlled development: same latent economics across provenance/scope failures, conditional stress bounds, refusal and finite topology candidates; separate real aggregate proof diagnostic. This is candidate evidence supporting N6–N8 research relevance, NOT adjudication of originality or proof of general methods superiority. Hidden common-source value failure and coverage trade-offs preserved; no prospective inference.
 
 R5.10–R5.11: partial identification and shared-source hitting sets are precedented concepts; financial evidence-conditioned illustration strengthens N7/N8's testability, not originality.
+
+R5.12–R5.13: authorized clearing witness/aggregate-proof linkage on synthetic signed rows with retained counterexample; existing clearing/signatures/proof machinery, no new primitive or established priority.
