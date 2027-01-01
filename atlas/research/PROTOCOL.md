@@ -87,3 +87,7 @@ Under the existing balanced clean-case regime selection, 11/32 pilot clean cases
 ## Post-M11 novelty resolution amendment proposal — 2027-01-01 ET (not preregistration)
 
 The prospective [novelty resolution and closure plan](NOVELTY_RESOLUTION.md) supersedes broad first-ever framing, not the historical experimental record. Five priority claims are retired; N6–N8 remain independently adjudicated candidates. The revised RQ and R0–R6 gates narrow the study to effects of evidence defects on proof-checked financial constraints and systemic stress estimates. All confirmatory endpoints, margins, label rules and sample size remain on HOLD until literature and independent reference review, proof scope decision, new disjoint pilot, prospectively frozen plan and independent registration. No confirmatory data generated.
+
+## R0/R1 development amendment (unregistered)
+
+See R0_ADJUDICATION.md and R0_SEARCH_AUDIT.json; R0 remains partial, and the three candidate novelty claims are narrowed, not established. R1_REFERENCE.md specifies the draft oracle-assisted, method-independent common support reference for the reserve sign. It excludes unfaithful whole sources, does not impute hidden rows, and separates economic error, unsupported direction and abstention. This is a provisional development-only label; scope, one-cent boundary, source exclusion and all margins require independent review. No pilot/confirmation change.

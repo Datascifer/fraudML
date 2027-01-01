@@ -73,3 +73,10 @@ Checked primary [RFC 9496](https://www.rfc-editor.org/rfc/rfc9496.html) for prim
 ### Post-M11 novelty resolution (2027-01-01)
 
 See [NOVELTY_RESOLUTION.md](NOVELTY_RESOLUTION.md) for the targeted competitive update, three candidate claims, five retired priority claims, source-level limitations and systematic review completion gates. The closest published predecessor, Hastings et al., explicitly identifies financial input truthfulness as an unresolved limitation and suggests consistency checks; this supports investigating the problem, not claiming priority. The general risk–coverage tradeoff is established in selective prediction. BIS Project Atlas is distinct from this internal research codename. No new exhaustive database screen or independent adjudication claimed.
+
+
+### R0 expanded comparative search (2027-01-01 ET)
+
+See [R0_ADJUDICATION.md](R0_ADJUDICATION.md) and [R0_SEARCH_AUDIT.json](R0_SEARCH_AUDIT.json). Twenty additional web-indexed queries, 95 occurrences title-screened, all 44 original retained DOI/title searches repeated, selected substantive-section checks. New direct literature includes LPOR (abstract only), Xiezhi, Vidal-Tomás, robust network-risk estimation, network reconstruction benchmarks, strategic bank-risk underreporting and FinAbstain (simulated results). N6–N8 narrowed, not validated as original. No exhaustive native database coverage, full-text closure or independent second review.
+
+R1 draft: reserve-only common support reference implemented; exact interval derivation independently coded with rational arithmetic. Whole-role exclusion and exact-cent boundary intentionally conservative and provisional; source fidelity requires hidden synthetic truth, not accessible to a live verifier. Development QA repeated on existing 768 views; no pilot or confirmation. See R1_REFERENCE.md.

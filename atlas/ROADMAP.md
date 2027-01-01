@@ -28,3 +28,5 @@ Status: M0 first-pass protocol and review completed (exhaustive review still ope
 ## Post-M11 research closure
 
 [Novelty resolution and closure roadmap R0–R6](research/NOVELTY_RESOLUTION.md) governs the revised investigation: literature adjudication, common evidence reference, proof/benchmark linkage, fresh prospective pilot, preregistered confirmation, evidence-to-network uncertainty propagation, external replication and manuscript closure. The five retired first-ever claims are not tasks to prove; three candidate contributions must each be adjudicated independently. No confirmatory run until independent review and registration. No new public name selected.
+
+R0/R1 update (2027-01-01 ET): expanded retrieval and selected adjudication completed, not exhaustive or independently reviewed. R1 reserve-only common reference prototype implemented on existing development cases; further reference design/review needed. R2–R6 remain dependent on the open gates above. No new confirmation or pilot.

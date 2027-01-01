@@ -1,0 +1,2181 @@
+{
+  "scope": "2027-01-01 ET; web-indexed search, not native database queries; ≤5 results requested; actual 95 parsed occurrence records; query-order screening; no source abstracts or full text retained",
+  "cutoff": "2026-12-31",
+  "queries": [
+    {
+      "id": "R0S01",
+      "q": "\"proof of solvency\" benchmark omitted liabilities zero knowledge independent evidence academic"
+    },
+    {
+      "id": "R0S02",
+      "q": "\"proof of liabilities\" omission detection solvency adversarial benchmark cryptography exchange"
+    },
+    {
+      "id": "R0S03",
+      "q": "site:eprint.iacr.org proof solvency liabilities omission completeness exchange reserve"
+    },
+    {
+      "id": "R0S04",
+      "q": "site:dl.acm.org proof of solvency financial risk cryptographic verification omitted liabilities"
+    },
+    {
+      "id": "R0S05",
+      "q": "site:ieeexplore.ieee.org proof of solvency proof of reserves financial verification liabilities"
+    },
+    {
+      "id": "R0S06",
+      "q": "site:arxiv.org proof of reserves benchmark asset liabilities solvency cryptographic financial accounting"
+    },
+    {
+      "id": "R0S07",
+      "q": "site:ideas.repec.org systemic risk financial networks incomplete inaccurate data uncertainty stress testing network reconstruction"
+    },
+    {
+      "id": "R0S08",
+      "q": "site:papers.ssrn.com financial networks stress test misreporting unreliable inputs systemic risk privacy preserving"
+    },
+    {
+      "id": "R0S09",
+      "q": "financial contagion systemic risk network clearing incomplete information uncertainty bounds liability network reconstruction worst case"
+    },
+    {
+      "id": "R0S10",
+      "q": "\"privacy-preserving\" \"systemic risk\" verification financial network inputs stress testing malicious data"
+    },
+    {
+      "id": "R0S11",
+      "q": "financial risk assessment selective prediction abstention uncertainty evidence reconciliation risk coverage benchmark"
+    },
+    {
+      "id": "R0S12",
+      "q": "stablecoin proof of reserves financial risk disclosure transparency contagion evidence empirical test"
+    },
+    {
+      "id": "R0S13",
+      "q": "\"LPOR\" \"omission\" Kim Upadhayaya Bator Le arxiv 2606.08211"
+    },
+    {
+      "id": "R0S14",
+      "q": "\"Centralized exchanges\" \"guardians of trust\" proof of solvency paper empirical results"
+    },
+    {
+      "id": "R0S15",
+      "q": "\"systemic risk\" \"misreporting\" financial network stress testing exposures banks"
+    },
+    {
+      "id": "R0S16",
+      "q": "\"financial networks\" \"uncertainty\" worst case systemic risk partial information clearing"
+    },
+    {
+      "id": "R0S17",
+      "q": "\"systemic risk\" \"data quality\" stress testing financial networks missing exposures incorrect data"
+    },
+    {
+      "id": "R0S18",
+      "q": "\"systemic risk\" \"robust\" financial networks unknown liabilities reconstruction bounds stress testing"
+    },
+    {
+      "id": "R0S19",
+      "q": "\"proof of solvency\" \"benchmark\" proof of reserves adversarial synthetic liability detection dataset"
+    },
+    {
+      "id": "R0S20",
+      "q": "financial statement verification data provenance cryptography proof financial liabilities reconciliation benchmark proof of reserves independent data"
+    }
+  ],
+  "occurrences": [
+    {
+      "record": 1,
+      "query": "R0S01",
+      "rank": 1,
+      "title": "Xiezhi: Toward Succinct Proofs of Solvency",
+      "url": "https://eprint.iacr.org/2024/2001.pdf#page=1",
+      "ref": "turn116372080search21",
+      "representative": 1,
+      "disposition": "retain_comparator",
+      "reason": "direct component comparison: proofs, reporting reliability, evidence quality or network identification"
+    },
+    {
+      "record": 2,
+      "query": "R0S01",
+      "rank": 2,
+      "title": "Proof of funds for cryptocurrency custody: public verifiability (part IV) – Random Oracle",
+      "url": "https://blog.randomoracle.io/2019/02/14/proof-of-funds-for-cryptocurrency-custody-public-verifiability-part-iv/",
+      "ref": "turn116372080search0",
+      "representative": 2,
+      "disposition": "exclude_off_scope_or_nonprimary",
+      "reason": "unrelated, informal duplicative commentary, or no identifiable paper"
+    },
+    {
+      "record": 3,
+      "query": "R0S01",
+      "rank": 3,
+      "title": "Zero-Knowledge Proofs in Blockchain Finance: Opportunity vs. Reality_Report_Nethermind_Deutsche Bank",
+      "url": "https://corporates.db.com/files/documents/publications/Zero-Knowledge-Proofs-in-Blockchain-Finance-Opportunity-vs-Reality.pdf#page=18",
+      "ref": "turn116372080search22",
+      "representative": 3,
+      "disposition": "retain_context",
+      "reason": "context/technical or industry precedent; not evidence of full integrated match"
+    },
+    {
+      "record": 4,
+      "query": "R0S01",
+      "rank": 4,
+      "title": "Centralized exchanges & proof-of-solvency: The guardians of trust - ScienceDirect",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1042443125000733",
+      "ref": "turn116372080search1",
+      "representative": 4,
+      "disposition": "retain_comparator",
+      "reason": "direct component comparison: proofs, reporting reliability, evidence quality or network identification"
+    },
+    {
+      "record": 5,
+      "query": "R0S01",
+      "rank": 5,
+      "title": "# Xiezhi: Toward Succinct Proofs of Solvency",
+      "url": "https://opencryptology.org/2024/2001/versions/20260428T172000Z.pdf#page=1",
+      "ref": "turn116372080search24",
+      "representative": 1,
+      "disposition": "duplicate_link_or_version",
+      "reason": "same work or matching title/version; confirm version before synthesis"
+    },
+    {
+      "record": 6,
+      "query": "R0S02",
+      "rank": 1,
+      "title": "LPOR: A Layered Proof of Reserves Framework for Usable and Publicly Auditable Solvency Verification",
+      "url": "https://arxiv.org/abs/2606.08211",
+      "ref": "turn620343116academia22",
+      "representative": 6,
+      "disposition": "retain_comparator",
+      "reason": "direct component comparison: proofs, reporting reliability, evidence quality or network identification"
+    },
+    {
+      "record": 7,
+      "query": "R0S02",
+      "rank": 2,
+      "title": "Short Privacy-Preserving Proofs of Liabilities",
+      "url": "https://research.ibm.com/publications/short-privacy-preserving-proofs-of-liabilities",
+      "ref": "turn620343116search0",
+      "representative": 7,
+      "disposition": "retain_comparator",
+      "reason": "direct component comparison: proofs, reporting reliability, evidence quality or network identification"
+    },
+    {
+      "record": 8,
+      "query": "R0S02",
+      "rank": 3,
+      "title": "Breaking the binding: Attacks on the Merkle approach to prove liabilities and its applications",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0167404818314093",
+      "ref": "turn620343116search1",
+      "representative": 8,
+      "disposition": "retain_comparator",
+      "reason": "direct component comparison: proofs, reporting reliability, evidence quality or network identification"
+    },
+    {
+      "record": 9,
+      "query": "R0S02",
+      "rank": 4,
+      "title": "GitHub - ndavd/zk-proof-of-liabilities: Zero-Knowledge Proof of Liabilities implementation in Noir · GitHub",
+      "url": "https://github.com/ndavd/zk-proof-of-liabilities",
+      "ref": "turn620343116search2",
+      "representative": 9,
+      "disposition": "retain_context",
+      "reason": "context/technical or industry precedent; not evidence of full integrated match"
+    },
+    {
+      "record": 10,
+      "query": "R0S02",
+      "rank": 5,
+      "title": "Breaking the binding: Attacks on the Merkle approach to prove liabilities and its applications - ScienceDirect",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0167404818314093",
+      "ref": "turn620343116search3",
+      "representative": 8,
+      "disposition": "duplicate_link_or_version",
+      "reason": "same work or matching title/version; confirm version before synthesis"
+    },
+    {
+      "record": 11,
+      "query": "R0S03",
+      "rank": 1,
+      "title": "Distributed Auditing Proofs of Liabilities",
+      "url": "https://eprint.iacr.org/2020/468.pdf#page=2",
+      "ref": "turn837429901search0",
+      "representative": 11,
+      "disposition": "retain_comparator",
+      "reason": "direct component comparison: proofs, reporting reliability, evidence quality or network identification"
+    },
+    {
+      "record": 12,
+      "query": "R0S03",
+      "rank": 2,
+      "title": "Provisions: Privacy-preserving proofs of solvency",
+      "url": "https://eprint.iacr.org/2015/1008.pdf#page=5",
+      "ref": "turn837429901search1",
+      "representative": 12,
+      "disposition": "retain_comparator",
+      "reason": "direct component comparison: proofs, reporting reliability, evidence quality or network identification"
+    },
+    {
+      "record": 13,
+      "query": "R0S03",
+      "rank": 3,
+      "title": "Distributed Auditing Proofs of Liabilities",
+      "url": "https://eprint.iacr.org/2020/468.pdf#page=27",
+      "ref": "turn837429901search2",
+      "representative": 11,
+      "disposition": "duplicate_link_or_version",
+      "reason": "same work or matching title/version; confirm version before synthesis"
+    },
+    {
+      "record": 14,
+      "query": "R0S03",
+      "rank": 4,
+      "title": "MProve: A Proof of Reserves Protocol for Monero",
+      "url": "https://eprint.iacr.org/2018/1210.pdf#page=2",
+      "ref": "turn837429901search3",
+      "representative": 14,
+      "disposition": "retain_comparator",
+      "reason": "direct component comparison: proofs, reporting reliability, evidence quality or network identification"
+    },
+    {
+      "record": 15,
+      "query": "R0S03",
+      "rank": 5,
+      "title": "Non-Interactive Zero-Knowledge Proofs for",
+      "url": "https://eprint.iacr.org/2018/557.pdf#page=23",
+      "ref": "turn837429901search4",
+      "representative": 15,
+      "disposition": "retain_context",
+      "reason": "context/technical or industry precedent; not evidence of full integrated match"
+    },
+    {
+      "record": 16,
+      "query": "R0S04",
+      "rank": 1,
+      "title": "ZSafe: Proving the Safety of Proprietary Hardware Designs in Zero Knowledge",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3839517?download=true#page=2",
+      "ref": "turn617317348search7",
+      "representative": 16,
+      "disposition": "exclude_off_scope_or_nonprimary",
+      "reason": "unrelated, informal duplicative commentary, or no identifiable paper"
+    },
+    {
+      "record": 17,
+      "query": "R0S04",
+      "rank": 2,
+      "title": "Security and Privacy on Blockchain",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3316481#page=30",
+      "ref": "turn617317348search8",
+      "representative": 17,
+      "disposition": "retain_context",
+      "reason": "context/technical or industry precedent; not evidence of full integrated match"
+    },
+    {
+      "record": 18,
+      "query": "R0S04",
+      "rank": 3,
+      "title": "Survey on Verifiable Machine Learning",
+      "url": "https://dl.acm.org/doi/pdf/10.1145/3847111?download=true#page=8",
+      "ref": "turn617317348search9",
+      "representative": 18,
+      "disposition": "retain_context",
+      "reason": "context/technical or industry precedent; not evidence of full integrated match"
+    },
+    {
+      "record": 19,
+      "query": "R0S05",
+      "rank": 1,
+      "title": "Privacy-Preserving and Aggregated Proofs of Assets in Multiple Banks | IEEE Journals & Magazine | IEEE Xplore",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11271541",
+      "ref": "turn378272452search0",
+      "representative": 19,
+      "disposition": "retain_comparator",
+      "reason": "direct component comparison: proofs, reporting reliability, evidence quality or network identification"
+    },
+    {
+      "record": 20,
+      "query": "R0S05",
+      "rank": 2,
+      "title": "OCR-Enhanced Digital Signatures for Tamper-Proof Document Integrity Verification | IEEE Conference Publication | IEEE Xplore",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11171838",
+      "ref": "turn378272452search1",
+      "representative": 20,
+      "disposition": "exclude_off_scope_or_nonprimary",
+      "reason": "unrelated, informal duplicative commentary, or no identifiable paper"
+    },
+    {
+      "record": 21,
+      "query": "R0S05",
+      "rank": 3,
+      "title": "untitled",
+      "url": "https://ieeexplore.ieee.org/ielx7/8782705/8819998/09105054.pdf#page=3",
+      "ref": "turn378272452search2",
+      "representative": 21,
+      "disposition": "exclude_off_scope_or_nonprimary",
+      "reason": "unrelated, informal duplicative commentary, or no identifiable paper"
+    },
+    {
+      "record": 22,
+      "query": "R0S05",
+      "rank": 4,
+      "title": "Bulletproofs: Short Proofs for Confidential Transactions and More | IEEE Conference Publication | IEEE Xplore",
+      "url": "https://ieeexplore.ieee.org/abstract/document/8418611/",
+      "ref": "turn378272452search3",
+      "representative": 22,
+      "disposition": "retain_context",
+      "reason": "context/technical or industry precedent; not evidence of full integrated match"
+    },
+    {
+      "record": 23,
+      "query": "R0S06",
+      "rank": 1,
+      "title": "LPOR: A Layered Proof of Reserves Framework for Usable and Publicly Auditable Solvency Verification",
+      "url": "https://arxiv.org/abs/2606.08211",
+      "ref": "turn735671198academia6",
+      "representative": 6,
+      "disposition": "duplicate_link_or_version",
+      "reason": "same work or matching title/version; confirm version before synthesis"
+    },
+    {
+      "record": 24,
+      "query": "R0S06",
+      "rank": 2,
+      "title": "CrypFormBench: Benchmarking Formal Analysis Capability of Large Language Models for Cryptographic Schemes",
+      "url": "https://arxiv.org/pdf/2606.25561#page=2",
+      "ref": "turn735671198search7",
+      "representative": 24,
+      "disposition": "exclude_off_scope_or_nonprimary",
+      "reason": "unrelated, informal duplicative commentary, or no identifiable paper"
+    },
+    {
+      "record": 25,
+      "query": "R0S06",
+      "rank": 3,
+      "title": "CrypFormBench: Benchmarking Formal Analysis Capability of Large Language Models for Cryptographic Schemes",
+      "url": "https://arxiv.org/pdf/2606.25561#page=17",
+      "ref": "turn735671198search8",
+      "representative": 24,
+      "disposition": "duplicate_link_or_version",
+      "reason": "same work or matching title/version; confirm version before synthesis"
+    },
+    {
+      "record": 26,
+      "query": "R0S06",
+      "rank": 4,
+      "title": "CrypFormBench: Benchmarking Formal Analysis Capability of Large Language Models for Cryptographic Schemes",
+      "url": "https://arxiv.org/pdf/2606.25561#page=3",
+      "ref": "turn735671198search9",
+      "representative": 24,
+      "disposition": "duplicate_link_or_version",
+      "reason": "same work or matching title/version; confirm version before synthesis"
+    },
+    {
+      "record": 27,
+      "query": "R0S06",
+      "rank": 5,
+      "title": "Failing Banks",
+      "url": "https://arxiv.org/pdf/2506.06082#page=9",
+      "ref": "turn735671198search10",
+      "representative": 27,
+      "disposition": "retain_context",
+      "reason": "context/technical or industry precedent; not evidence of full integrated match"
+    },
+    {
+      "record": 28,
+      "query": "R0S07",
+      "rank": 1,
+      "title": "The missing links: A global study on uncovering financial network structures from partial data",
+      "url": "https://ideas.repec.org/a/eee/finsta/v35y2018icp107-119.html",
+      "ref": "turn153056011search0",
+      "representative": 28,
+      "disposition": "retain_comparator",
+      "reason": "direct component comparison: proofs, reporting reliability, evidence quality or network identification"
+    },
+    {
+      "record": 29,
+      "query": "R0S07",
+      "rank": 2,
+      "title": "Reconstructing and stress testing credit networks",
+      "url": "https://ideas.repec.org/a/eee/dyncon/v111y2020ics016518891930212x.html",
+      "ref": "turn153056011search1",
+      "representative": 29,
+      "disposition": "retain_comparator",
+      "reason": "direct component comparison: proofs, reporting reliability, evidence quality or network identification"
+    },
+    {
+      "record": 30,
+      "query": "R0S07",
+      "rank": 3,
+      "title": "Incomplete Information and Financial Networks",
+      "url": "https://ideas.repec.org/p/red/sed014/992.html",
+      "ref": "turn153056011search2",
+      "representative": 30,
+      "disposition": "retain_comparator",
+      "reason": "direct component comparison: proofs, reporting reliability, evidence quality or network identification"
+    },
+    {
+      "record": 31,
+      "query": "R0S07",
+      "rank": 4,
+      "title": "Network formation and systemic risk",
+      "url": "https://ideas.repec.org/a/eee/eecrev/v148y2022ics0014292122001222.html",
+      "ref": "turn153056011search3",
+      "representative": 31,
+      "disposition": "retain_context",
+      "reason": "context/technical or industry precedent; not evidence of full integrated match"
+    },
+    {
+      "record": 32,
+      "query": "R0S07",
+      "rank": 5,
+      "title": "Reconstructing and stress testing credit networks",
+      "url": "https://ideas.repec.org/p/ehl/lserod/118938.html",
+      "ref": "turn153056011search4",
+      "representative": 29,
+      "disposition": "duplicate_link_or_version",
+      "reason": "same work or matching title/version; confirm version before synthesis"
+    },
+    {
+      "record": 33,
+      "query": "R0S08",
+      "rank": 1,
+      "title": "Privacy-Preserving Network Analytics",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3680000",
+      "ref": "turn217475088search0",
+      "representative": 33,
+      "disposition": "retain_comparator",
+      "reason": "direct component comparison: proofs, reporting reliability, evidence quality or network identification"
+    },
+    {
+      "record": 34,
+      "query": "R0S08",
+      "rank": 2,
+      "title": "Stress Tests and Model Monoculture",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3208233",
+      "ref": "turn217475088search1",
+      "representative": 34,
+      "disposition": "retain_context",
+      "reason": "context/technical or industry precedent; not evidence of full integrated match"
+    },
+    {
+      "record": 35,
+      "query": "R0S08",
+      "rank": 3,
+      "title": "Rollover Risk and Stress Test Credibility",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3091777",
+      "ref": "turn217475088search2",
+      "representative": 35,
+      "disposition": "retain_context",
+      "reason": "context/technical or industry precedent; not evidence of full integrated match"
+    },
+    {
+      "record": 36,
+      "query": "R0S08",
+      "rank": 4,
+      "title": "Optimal Stress Tests in Financial Networks",
+      "url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=3465799&mirid=1",
+      "ref": "turn217475088search3",
+      "representative": 36,
+      "disposition": "retain_context",
+      "reason": "context/technical or industry precedent; not evidence of full integrated match"
+    },
+    {
+      "record": 37,
+      "query": "R0S09",
+      "rank": 1,
+      "title": "Contagion in Financial Networks",
+      "url": "https://www.dmi-ida.org/download-pdf/pdf/glasserman-young-2016-contagion-in-financial-networks.pdf#page=28",
+      "ref": "turn711772556search22",
+      "representative": 37,
+      "disposition": "retain_context",
+      "reason": "context/technical or industry precedent; not evidence of full integrated match"
+    },
+    {
+      "record": 38,
+      "query": "R0S09",
+      "rank": 2,
+      "title": "Contagion in Financial Networks",
+      "url": "https://www.dmi-ida.org/download-pdf/pdf/glasserman-young-2016-contagion-in-financial-networks.pdf#page=47",
+      "ref": "turn711772556search23",
+      "representative": 37,
+      "disposition": "duplicate_link_or_version",
+      "reason": "same work or matching title/version; confirm version before synthesis"
+    },
+    {
+      "record": 39,
+      "query": "R0S09",
+      "rank": 3,
+      "title": "Contagion in a network of heterogeneous banks",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0378426619302985",
+      "ref": "turn711772556search0",
+      "representative": 39,
+      "disposition": "retain_context",
+      "reason": "context/technical or industry precedent; not evidence of full integrated match"
+    },
+    {
+      "record": 40,
+      "query": "R0S09",
+      "rank": 4,
+      "title": "Contagion in Financial Networks",
+      "url": "https://www.dmi-ida.org/download-pdf/pdf/glasserman-young-2016-contagion-in-financial-networks.pdf#page=31",
+      "ref": "turn711772556search24",
+      "representative": 37,
+      "disposition": "duplicate_link_or_version",
+      "reason": "same work or matching title/version; confirm version before synthesis"
+    },
+    {
+      "record": 41,
+      "query": "R0S09",
+      "rank": 5,
+      "title": "How likely is contagion in financial networks?",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0378426614000600",
+      "ref": "turn711772556search1",
+      "representative": 41,
+      "disposition": "retain_context",
+      "reason": "context/technical or industry precedent; not evidence of full integrated match"
+    },
+    {
+      "record": 42,
+      "query": "R0S10",
+      "rank": 1,
+      "title": "Privacy-Preserving Network Analytics",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3680000",
+      "ref": "turn509947917search0",
+      "representative": 33,
+      "disposition": "duplicate_link_or_version",
+      "reason": "same work or matching title/version; confirm version before synthesis"
+    },
+    {
+      "record": 43,
+      "query": "R0S10",
+      "rank": 2,
+      "title": "Privacy-Preserving Network Analytics",
+      "url": "https://ideas.repec.org/a/inm/ormnsc/v69y2023i9p5482-5500.html",
+      "ref": "turn509947917search1",
+      "representative": 33,
+      "disposition": "duplicate_link_or_version",
+      "reason": "same work or matching title/version; confirm version before synthesis"
+    },
+    {
+      "record": 44,
+      "query": "R0S10",
+      "rank": 3,
+      "title": "Privacy-Preserving Systemic Portfolio Analysis and Repair",
+      "url": "https://eprint.iacr.asia/2026/2879",
+      "ref": "turn509947917search2",
+      "representative": 44,
+      "disposition": "retain_comparator",
+      "reason": "direct component comparison: proofs, reporting reliability, evidence quality or network identification"
+    },
+    {
+      "record": 45,
+      "query": "R0S10",
+      "rank": 4,
+      "title": "全球经管学术 - GLOBE",
+      "url": "https://academicnewsletter.sufe.edu.cn/info/398254",
+      "ref": "turn509947917search3",
+      "representative": 33,
+      "disposition": "duplicate_link_or_version",
+      "reason": "same work or matching title/version; confirm version before synthesis"
+    },
+    {
+      "record": 46,
+      "query": "R0S10",
+      "rank": 5,
+      "title": "Privacy-Preserving Network Analytics",
+      "url": "https://www.researchgate.net/publication/343833919_Privacy-Preserving_Network_Analytics",
+      "ref": "turn509947917search4",
+      "representative": 33,
+      "disposition": "duplicate_link_or_version",
+      "reason": "same work or matching title/version; confirm version before synthesis"
+    },
+    {
+      "record": 47,
+      "query": "R0S11",
+      "rank": 1,
+      "title": "Second opinion needed: communicating uncertainty in medical machine learning",
+      "url": "https://www.nature.com/articles/s41746-020-00367-3",
+      "ref": "turn134837499search0",
+      "representative": 47,
+      "disposition": "retain_context",
+      "reason": "context/technical or industry precedent; not evidence of full integrated match"
+    },
+    {
+      "record": 48,
+      "query": "R0S11",
+      "rank": 2,
+      "title": "Data-Based Intuition: Financial Decision-Making Under Risk and Uncertainty",
+      "url": "https://www.mdpi.com/2227-9091/14/11/244",
+      "ref": "turn134837499search1",
+      "representative": 48,
+      "disposition": "retain_context",
+      "reason": "context/technical or industry precedent; not evidence of full integrated match"
+    },
+    {
+      "record": 49,
+      "query": "R0S11",
+      "rank": 3,
+      "title": "Reliability engineering, risk management, and trustworthiness assurance for AI systems",
+      "url": "https://iopscience.iop.org/article/10.1088/3050-2454/adcef2",
+      "ref": "turn134837499search2",
+      "representative": 49,
+      "disposition": "retain_context",
+      "reason": "context/technical or industry precedent; not evidence of full integrated match"
+    },
+    {
+      "record": 50,
+      "query": "R0S11",
+      "rank": 4,
+      "title": "Model Risk Management, Comptroller's Handbook",
+      "url": "https://www.skadden.com/-/media/files/publications/2023/12/regulation-of-ai-in-financial-services-an-international-update/occs-handbook-model-risk-management.pdf#page=48",
+      "ref": "turn134837499search23",
+      "representative": 50,
+      "disposition": "retain_context",
+      "reason": "context/technical or industry precedent; not evidence of full integrated match"
+    },
+    {
+      "record": 51,
+      "query": "R0S11",
+      "rank": 5,
+      "title": "FinAbstain: Uncertainty-Calibrated Multimodal RAG for Selective Financial Forecasting",
+      "url": "https://arxiv.org/abs/2607.24875",
+      "ref": "turn134837499academia24",
+      "representative": 51,
+      "disposition": "retain_comparator",
+      "reason": "direct component comparison: proofs, reporting reliability, evidence quality or network identification"
+    },
+    {
+      "record": 52,
+      "query": "R0S12",
+      "rank": 1,
+      "title": "Initial evidence on the content and market implications of stablecoin reserve reporting",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0278425425000286",
+      "ref": "turn463805440search0",
+      "representative": 52,
+      "disposition": "retain_comparator",
+      "reason": "direct component comparison: proofs, reporting reliability, evidence quality or network identification"
+    },
+    {
+      "record": 53,
+      "query": "R0S12",
+      "rank": 2,
+      "title": "Impact of Adverse Disclosures on Liquidity of Stablecoin Markets",
+      "url": "https://www.eba.europa.eu/sites/default/files/2026-12/8d1790d4-7bcb-4520-8ade-b0cecbbb0e57/S5.3.%20Walter%20Hernandez%20Cruz.pdf#page=1",
+      "ref": "turn463805440search24",
+      "representative": 53,
+      "disposition": "retain_comparator",
+      "reason": "direct component comparison: proofs, reporting reliability, evidence quality or network identification"
+    },
+    {
+      "record": 54,
+      "query": "R0S12",
+      "rank": 3,
+      "title": "Stablecoin Runs, Transparency, and Proof of Reserves",
+      "url": "https://warwick.ac.uk/fac/soc/wbs/subjects/finance/gillmore/publications/research-papers/stablecoin_runs_transparency_and_por/",
+      "ref": "turn463805440search1",
+      "representative": 54,
+      "disposition": "retain_comparator",
+      "reason": "direct component comparison: proofs, reporting reliability, evidence quality or network identification"
+    },
+    {
+      "record": 55,
+      "query": "R0S12",
+      "rank": 4,
+      "title": "Public information and stablecoin runs",
+      "url": "https://safe-frankfurt.de/fileadmin/user_upload/editor_common/Events/2025/AAD_Stablecoins.pdf#page=1",
+      "ref": "turn463805440search25",
+      "representative": 55,
+      "disposition": "retain_comparator",
+      "reason": "direct component comparison: proofs, reporting reliability, evidence quality or network identification"
+    },
+    {
+      "record": 56,
+      "query": "R0S12",
+      "rank": 5,
+      "title": "Microsoft Word - Stablecoin Comment - Maex_Slavov",
+      "url": "https://assets.ctfassets.net/rb9cdnjh59cm/7mCOAqMpiOiZMicpIOj4V3/ca74c7300c719b0fb255bcad76569393/Stablecoin_Comment_-_Maex_Slavov_Final.pdf#page=3",
+      "ref": "turn463805440search26",
+      "representative": 52,
+      "disposition": "duplicate_link_or_version",
+      "reason": "same work or matching title/version; confirm version before synthesis"
+    },
+    {
+      "record": 57,
+      "query": "R0S13",
+      "rank": 1,
+      "title": "LPOR: A Layered Proof of Reserves Framework for Usable and Publicly Auditable Solvency Verification",
+      "url": "https://www.researchgate.net/publication/406464399_LPOR_A_Layered_Proof_of_Reserves_Framework_for_Usable_and_Publicly_Auditable_Solvency_Verification",
+      "ref": "turn776648819search0",
+      "representative": 6,
+      "disposition": "duplicate_link_or_version",
+      "reason": "same work or matching title/version; confirm version before synthesis"
+    },
+    {
+      "record": 58,
+      "query": "R0S13",
+      "rank": 2,
+      "title": "LPOR: A Layered Proof of Reserves Framework for Usable and Publicly Auditable Solvency Verification | Scholar Feed",
+      "url": "https://www.scholarfeed.org/paper/2606.08211",
+      "ref": "turn776648819search1",
+      "representative": 6,
+      "disposition": "duplicate_link_or_version",
+      "reason": "same work or matching title/version; confirm version before synthesis"
+    },
+    {
+      "record": 59,
+      "query": "R0S13",
+      "rank": 3,
+      "title": "A ZK-SNARK based Proof of Assets Protocol for Bitcoin Exchanges",
+      "url": "https://www.researchgate.net/publication/353142045_A_ZK-SNARK_based_Proof_of_Assets_Protocol_for_Bitcoin_Exchanges",
+      "ref": "turn776648819search2",
+      "representative": 59,
+      "disposition": "retain_comparator",
+      "reason": "direct component comparison: proofs, reporting reliability, evidence quality or network identification"
+    },
+    {
+      "record": 60,
+      "query": "R0S13",
+      "rank": 4,
+      "title": "Top arXiv papers",
+      "url": "https://scirate.com/?date=2026-06-11&page=119&range=56",
+      "ref": "turn776648819search3",
+      "representative": 60,
+      "disposition": "exclude_off_scope_or_nonprimary",
+      "reason": "unrelated, informal duplicative commentary, or no identifiable paper"
+    },
+    {
+      "record": 61,
+      "query": "R0S14",
+      "rank": 1,
+      "title": "Centralized exchanges & proof-of-solvency: The guardians of trust - ScienceDirect",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1042443125000733",
+      "ref": "turn381181485search0",
+      "representative": 4,
+      "disposition": "duplicate_link_or_version",
+      "reason": "same work or matching title/version; confirm version before synthesis"
+    },
+    {
+      "record": 62,
+      "query": "R0S14",
+      "rank": 2,
+      "title": "Centralized exchanges & proof-of-solvency: The guardians of trust - ScienceDirect",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S1042443125000733",
+      "ref": "turn381181485search1",
+      "representative": 4,
+      "disposition": "duplicate_link_or_version",
+      "reason": "same work or matching title/version; confirm version before synthesis"
+    },
+    {
+      "record": 63,
+      "query": "R0S14",
+      "rank": 3,
+      "title": "Centralized exchanges & proof-of-solvency: The guardians of trust",
+      "url": "https://ideas.repec.org/a/eee/intfin/v103y2025ics1042443125000733.html",
+      "ref": "turn381181485search2",
+      "representative": 4,
+      "disposition": "duplicate_link_or_version",
+      "reason": "same work or matching title/version; confirm version before synthesis"
+    },
+    {
+      "record": 64,
+      "query": "R0S14",
+      "rank": 4,
+      "title": "Centralized exchanges & proof-of-solvency: The guardians of trust",
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10211058/",
+      "ref": "turn381181485search3",
+      "representative": 4,
+      "disposition": "duplicate_link_or_version",
+      "reason": "same work or matching title/version; confirm version before synthesis"
+    },
+    {
+      "record": 65,
+      "query": "R0S14",
+      "rank": 5,
+      "title": "Centralized exchanges & proof-of-solvency: The guardians of trust",
+      "url": "https://econpapers.repec.org/article/eeeintfin/v_3a103_3ay_3a2025_3ai_3ac_3as1042443125000733.htm",
+      "ref": "turn381181485search4",
+      "representative": 4,
+      "disposition": "duplicate_link_or_version",
+      "reason": "same work or matching title/version; confirm version before synthesis"
+    },
+    {
+      "record": 66,
+      "query": "R0S15",
+      "rank": 1,
+      "title": "Rollover risk and stress test credibility",
+      "url": "https://ideas.repec.org/a/eee/gamebe/v129y2021icp370-399.html",
+      "ref": "turn233754776search0",
+      "representative": 66,
+      "disposition": "retain_comparator",
+      "reason": "direct component comparison: proofs, reporting reliability, evidence quality or network identification"
+    },
+    {
+      "record": 67,
+      "query": "R0S15",
+      "rank": 2,
+      "title": "Policy options to address window dressing in the G-SIB framework",
+      "url": "https://www.ecb.europa.eu/press/financial-stability-publications/macroprudential-bulletin/html/ecb.mpbu202312_01~4f26aa86a4.it.html",
+      "ref": "turn233754776search1",
+      "representative": 67,
+      "disposition": "retain_comparator",
+      "reason": "direct component comparison: proofs, reporting reliability, evidence quality or network identification"
+    },
+    {
+      "record": 68,
+      "query": "R0S15",
+      "rank": 3,
+      "title": "Policy options to address window dressing in the G-SIB framework",
+      "url": "https://www.ecb.europa.eu/press/financial-stability-publications/macroprudential-bulletin/html/ecb.mpbu202312_01~4f26aa86a4.sl.html",
+      "ref": "turn233754776search2",
+      "representative": 67,
+      "disposition": "duplicate_link_or_version",
+      "reason": "same work or matching title/version; confirm version before synthesis"
+    },
+    {
+      "record": 69,
+      "query": "R0S15",
+      "rank": 4,
+      "title": "Financial Soundness Indicators Compilatiopn Guide: Prepublication Draft, 2019",
+      "url": "https://www.cemla.org/actividades/2019-final/2019-07-indicadores/2019-07-indicadores-1.pdf#page=191",
+      "ref": "turn233754776search22",
+      "representative": 69,
+      "disposition": "retain_context",
+      "reason": "context/technical or industry precedent; not evidence of full integrated match"
+    },
+    {
+      "record": 70,
+      "query": "R0S15",
+      "rank": 5,
+      "title": "The Strategic Underreporting of Bank Risk (Digest Summary)",
+      "url": "https://rpc.cfainstitute.org/research/cfa-digest/2018/05/dig-v48-n5-4",
+      "ref": "turn233754776search3",
+      "representative": 70,
+      "disposition": "retain_comparator",
+      "reason": "direct component comparison: proofs, reporting reliability, evidence quality or network identification"
+    },
+    {
+      "record": 71,
+      "query": "R0S16",
+      "rank": 1,
+      "title": "Contagion in Financial Networks*",
+      "url": "https://www.financialresearch.gov/working-papers/files/OFRwp-2015-21_Contagion-in-Financial-Networks.pdf#page=66",
+      "ref": "turn556470061search21",
+      "representative": 37,
+      "disposition": "duplicate_link_or_version",
+      "reason": "same work or matching title/version; confirm version before synthesis"
+    },
+    {
+      "record": 72,
+      "query": "R0S16",
+      "rank": 2,
+      "title": "Robust Risk Quantification via Shock Propagation in Financial Networks",
+      "url": "https://ideas.repec.org/a/inm/oropre/v72y2024i1p1-18.html",
+      "ref": "turn556470061search0",
+      "representative": 72,
+      "disposition": "retain_comparator",
+      "reason": "direct component comparison: proofs, reporting reliability, evidence quality or network identification"
+    },
+    {
+      "record": 73,
+      "query": "R0S16",
+      "rank": 3,
+      "title": "Optimization Modeling and Techniques for Systemic Risk Assessment and Control in Financial Networks",
+      "url": "https://pubsonline.informs.org/doi/pdf/10.1287/educ.2018.0190#page=15",
+      "ref": "turn556470061search22",
+      "representative": 73,
+      "disposition": "retain_context",
+      "reason": "context/technical or industry precedent; not evidence of full integrated match"
+    },
+    {
+      "record": 74,
+      "query": "R0S16",
+      "rank": 4,
+      "title": "Robust Risk Quantification via Shock Propagation in Financial Networks",
+      "url": "https://www1.se.cuhk.edu.hk/~nchenweb/Publications/ahn-et-al-2023-robust-risk-quantification-via-shock-propagation-in-financial-networks.pdf#page=2",
+      "ref": "turn556470061search23",
+      "representative": 72,
+      "disposition": "duplicate_link_or_version",
+      "reason": "same work or matching title/version; confirm version before synthesis"
+    },
+    {
+      "record": 75,
+      "query": "R0S16",
+      "rank": 5,
+      "title": "Interconnectedness as a source of uncertainty in systemic risk - ScienceDirect",
+      "url": "https://www.sciencedirect.com/science/article/pii/S1572308916302200",
+      "ref": "turn556470061search1",
+      "representative": 75,
+      "disposition": "retain_comparator",
+      "reason": "direct component comparison: proofs, reporting reliability, evidence quality or network identification"
+    },
+    {
+      "record": 76,
+      "query": "R0S17",
+      "rank": 1,
+      "title": "# MACROPRUDENTIAL STRESS TESTS AND POLICIES",
+      "url": "https://www.systemicrisk.ac.uk/sites/default/files/images/Macroprudential%20Stress%20Tests%20and%20Policies%20Stretching%20for%20Robust%20and%20Implementable%20Frameworks%20%282018%29.pdf#page=19",
+      "ref": "turn855797732search24",
+      "representative": 76,
+      "disposition": "retain_context",
+      "reason": "context/technical or industry precedent; not evidence of full integrated match"
+    },
+    {
+      "record": 77,
+      "query": "R0S17",
+      "rank": 2,
+      "title": "Systemic Risk Information Study",
+      "url": "https://www.sifma.org/wp-content/uploads/2017/05/sifma-white-paper-on-systemic-risk-information.pdf#page=81",
+      "ref": "turn855797732search25",
+      "representative": 77,
+      "disposition": "retain_comparator",
+      "reason": "direct component comparison: proofs, reporting reliability, evidence quality or network identification"
+    },
+    {
+      "record": 78,
+      "query": "R0S17",
+      "rank": 3,
+      "title": "Management and Identification of model risk sources: Examples using systemic risk measures",
+      "url": "https://eiol.sggw.edu.pl/article/download/10681/9158/19152#page=11",
+      "ref": "turn855797732search26",
+      "representative": 78,
+      "disposition": "retain_comparator",
+      "reason": "direct component comparison: proofs, reporting reliability, evidence quality or network identification"
+    },
+    {
+      "record": 79,
+      "query": "R0S17",
+      "rank": 4,
+      "title": "A macro stress testing framework for assessing systemic risks in the",
+      "url": "https://doczz.net/doc/8290234/a-macro-stress-testing-framework-for-assessing-systemic-r...",
+      "ref": "turn855797732search0",
+      "representative": 79,
+      "disposition": "retain_context",
+      "reason": "context/technical or industry precedent; not evidence of full integrated match"
+    },
+    {
+      "record": 80,
+      "query": "R0S17",
+      "rank": 5,
+      "title": "Handbook on Systemic Risk",
+      "url": "https://api.pageplace.de/preview/DT0400.9781107273207_A23760427/preview-9781107273207_A23760427.pdf#page=55",
+      "ref": "turn855797732search27",
+      "representative": 80,
+      "disposition": "retain_context",
+      "reason": "context/technical or industry precedent; not evidence of full integrated match"
+    },
+    {
+      "record": 81,
+      "query": "R0S18",
+      "rank": 1,
+      "title": "Reconstruction of financial networks for robust estimation of systemic risk",
+      "url": "https://iopscience.iop.org/article/10.1088/1742-5468/2012/03/P03011",
+      "ref": "turn570257791search0",
+      "representative": 81,
+      "disposition": "retain_comparator",
+      "reason": "direct component comparison: proofs, reporting reliability, evidence quality or network identification"
+    },
+    {
+      "record": 82,
+      "query": "R0S18",
+      "rank": 2,
+      "title": "Reconstruction of Financial Networks for Robust Estimation of Systemic Risk",
+      "url": "https://papers.ssrn.com/sol3/Delivery.cfm/SSRN_ID1934766_code1160106.pdf?abstractid=1934766&mirid=1&type=2",
+      "ref": "turn570257791search1",
+      "representative": 81,
+      "disposition": "duplicate_link_or_version",
+      "reason": "same work or matching title/version; confirm version before synthesis"
+    },
+    {
+      "record": 83,
+      "query": "R0S18",
+      "rank": 3,
+      "title": "Reconstruction of financial network for robust estimation of systemic risk",
+      "url": "https://arxiv.org/abs/1109.6210",
+      "ref": "turn570257791academia22",
+      "representative": 81,
+      "disposition": "duplicate_link_or_version",
+      "reason": "same work or matching title/version; confirm version before synthesis"
+    },
+    {
+      "record": 84,
+      "query": "R0S18",
+      "rank": 4,
+      "title": "WP 458",
+      "url": "https://www.bankofengland.co.uk/-/media/boe/files/working-paper/2012/a-network-model-of-financial-system-resilience#page=6",
+      "ref": "turn570257791search23",
+      "representative": 84,
+      "disposition": "retain_comparator",
+      "reason": "direct component comparison: proofs, reporting reliability, evidence quality or network identification"
+    },
+    {
+      "record": 85,
+      "query": "R0S18",
+      "rank": 5,
+      "title": "SYSTEMIC RISK IN FINANCIAL NETWORKS",
+      "url": "https://www.jrdonaldson.com/Papers/Donaldson-Piacentino-Yu-Networks.pdf#page=1",
+      "ref": "turn570257791search24",
+      "representative": 85,
+      "disposition": "retain_context",
+      "reason": "context/technical or industry precedent; not evidence of full integrated match"
+    },
+    {
+      "record": 86,
+      "query": "R0S19",
+      "rank": 1,
+      "title": "Xiezhi: Toward Succinct Proofs of Solvency",
+      "url": "https://eprint.iacr.org/2024/2001.pdf#page=9",
+      "ref": "turn468382507search18",
+      "representative": 1,
+      "disposition": "duplicate_link_or_version",
+      "reason": "same work or matching title/version; confirm version before synthesis"
+    },
+    {
+      "record": 87,
+      "query": "R0S19",
+      "rank": 2,
+      "title": "Generalized Proof of Liabilities",
+      "url": "https://www.academia.edu/64552856/Generalized_Proof_of_Liabilities",
+      "ref": "turn468382507search0",
+      "representative": 87,
+      "disposition": "retain_comparator",
+      "reason": "direct component comparison: proofs, reporting reliability, evidence quality or network identification"
+    },
+    {
+      "record": 88,
+      "query": "R0S19",
+      "rank": 3,
+      "title": "Can Zero-Knowledge Proofs Fix CBOM Disclosure?",
+      "url": "https://postquantum.com/post-quantum/cbom-disclosure-profile/",
+      "ref": "turn468382507search1",
+      "representative": 88,
+      "disposition": "retain_context",
+      "reason": "context/technical or industry precedent; not evidence of full integrated match"
+    },
+    {
+      "record": 89,
+      "query": "R0S19",
+      "rank": 4,
+      "title": "Exchange Proof of Reserve Dashboard – Dec. 2022",
+      "url": "https://fileserver-az.core.ac.uk/download/579858584.pdf#page=10",
+      "ref": "turn468382507search19",
+      "representative": 89,
+      "disposition": "retain_context",
+      "reason": "context/technical or industry precedent; not evidence of full integrated match"
+    },
+    {
+      "record": 90,
+      "query": "R0S19",
+      "rank": 5,
+      "title": "Generalized Proof of Liabilities",
+      "url": "https://www.yji.me/publication/gpol/gpol.pdf#page=2",
+      "ref": "turn468382507search20",
+      "representative": 87,
+      "disposition": "duplicate_link_or_version",
+      "reason": "same work or matching title/version; confirm version before synthesis"
+    },
+    {
+      "record": 91,
+      "query": "R0S20",
+      "rank": 1,
+      "title": "ZK Proofs | TripleBooks Docs",
+      "url": "https://docs.triplebooks.com/zk-proofs",
+      "ref": "turn529353962search0",
+      "representative": 91,
+      "disposition": "retain_context",
+      "reason": "context/technical or industry precedent; not evidence of full integrated match"
+    },
+    {
+      "record": 92,
+      "query": "R0S20",
+      "rank": 2,
+      "title": "Investor Advisory: Exercise Caution With Third-Party Verification/Proof of Reserve Reports | PCAOB",
+      "url": "https://pcaobus.org/resources/information-for-investors/investor-advisories/investor-advisory-exercise-caution-with-third-party-verification-proof-of-reserve-reports",
+      "ref": "turn529353962search1",
+      "representative": 92,
+      "disposition": "retain_context",
+      "reason": "context/technical or industry precedent; not evidence of full integrated match"
+    },
+    {
+      "record": 93,
+      "query": "R0S20",
+      "rank": 3,
+      "title": "Breaking the binding: Attacks on the Merkle approach to prove liabilities and its applications - ScienceDirect",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0167404818314093",
+      "ref": "turn529353962search2",
+      "representative": 8,
+      "disposition": "duplicate_link_or_version",
+      "reason": "same work or matching title/version; confirm version before synthesis"
+    },
+    {
+      "record": 94,
+      "query": "R0S20",
+      "rank": 4,
+      "title": "Proof-of-Reserve Vendor Due Diligence: Methods, Limits and RFP",
+      "url": "https://www.fluidrwa.com/blog/proof-of-reserve-vendor-due-diligence",
+      "ref": "turn529353962search3",
+      "representative": 94,
+      "disposition": "retain_context",
+      "reason": "context/technical or industry precedent; not evidence of full integrated match"
+    },
+    {
+      "record": 95,
+      "query": "R0S20",
+      "rank": 5,
+      "title": "Why Banks Can’t Certify Their Own Onchain Records | Fireblocks",
+      "url": "https://www.fireblocks.com/blog/bank-onchain-records-verification",
+      "ref": "turn529353962search4",
+      "representative": 95,
+      "disposition": "retain_context",
+      "reason": "context/technical or industry precedent; not evidence of full integrated match"
+    }
+  ],
+  "original44_followup": [
+    {
+      "i": 1,
+      "doi": "10.2139/ssrn.4761565",
+      "title": "Centralised Exchanges & Proof-of-Solvency: The Guardians of Trust",
+      "original_decision": "unresolved",
+      "query": "\"10.2139/ssrn.4761565\" \"Centralised Exchanges & Proof-of-Solvency: The Guardians of Trust\"",
+      "hits": [
+        {
+          "title": "Centralised Exchanges & Proof-of-Solvency: The Guardians of Trust",
+          "url": "https://papers.ssrn.com/sol3/Delivery.cfm/e36b5992-1000-4afa-bacf-00ed84a22595-MECA.pdf?abstractid=4761565&mirid=1&type=2",
+          "ref": "turn813608773search0"
+        },
+        {
+          "title": "Centralised Exchanges & Proof-of-Solvency: The Guardians of Trust",
+          "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4761565",
+          "ref": "turn813608773search1"
+        }
+      ],
+      "open_attempted": null,
+      "open_result": [],
+      "access": "not_opened"
+    },
+    {
+      "i": 2,
+      "doi": "10.3390/blockchains3040014",
+      "title": "Proof-of-Solvency Implementation with Privacy Protection Using Blockchain",
+      "original_decision": "include_abstract_context",
+      "query": "\"10.3390/blockchains3040014\" \"Proof-of-Solvency Implementation with Privacy Protection Using Blockchain\"",
+      "hits": [
+        {
+          "title": "Proof-of-Solvency Implementation with Privacy Protection Using Blockchain",
+          "url": "https://www.mdpi.com/2813-5288/3/4/14/pdf?version=1763456669#page=1",
+          "ref": "turn189852709search11"
+        },
+        {
+          "title": "Vol. 3, Issue 4 | Blockchains | MDPI",
+          "url": "https://www.mdpi.com/2813-5288/3/4",
+          "ref": "turn189852709search0"
+        }
+      ],
+      "open_attempted": null,
+      "open_result": [],
+      "access": "not_opened"
+    },
+    {
+      "i": 3,
+      "doi": "10.2139/ssrn.6629418",
+      "title": "ZKP-IDFS: A Zero-Knowledge Proof-Based Digital Identity Framework for Financial Inclusion in Sub-Saharan Africa",
+      "original_decision": "exclude_abstract",
+      "query": "\"10.2139/ssrn.6629418\" \"ZKP-IDFS: A Zero-Knowledge Proof-Based Digital Identity Framework for Financial Inclusion in Sub-Saharan Africa\"",
+      "hits": [
+        {
+          "title": "ZKP-IDFS: A Zero-Knowledge Proof-Based Digital Identity Framework for Financial Inclusion in Sub-Saharan Africa",
+          "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6629418",
+          "ref": "turn699708092search0"
+        }
+      ],
+      "open_attempted": null,
+      "open_result": [],
+      "access": "not_opened"
+    },
+    {
+      "i": 4,
+      "doi": "10.33920/med-17-2603-04",
+      "title": "Problems of accounting (financial) accounting of organizations’ liabilities",
+      "original_decision": "include_abstract_context",
+      "query": "\"10.33920/med-17-2603-04\" \"Problems of accounting (financial) accounting of organizations’ liabilities\"",
+      "hits": [],
+      "open_attempted": null,
+      "open_result": [],
+      "access": "not_opened"
+    },
+    {
+      "i": 5,
+      "doi": "10.71097/ijsat.v16.i3.8750",
+      "title": "Zero-Knowledge Proof-Based Identity Verification in Distributed Financial Networks",
+      "original_decision": "exclude_abstract",
+      "query": "\"10.71097/ijsat.v16.i3.8750\" \"Zero-Knowledge Proof-Based Identity Verification in Distributed Financial Networks\"",
+      "hits": [
+        {
+          "title": "Zero-Knowledge Proof-Based Identity Verification in Distributed Financial Networks",
+          "url": "https://www.ijsat.org/research-paper.php?id=8750",
+          "ref": "turn491677691search0"
+        },
+        {
+          "title": "Zero-Knowledge Proof-Based Identity Verification in Distributed Financial Networks",
+          "url": "https://www.researchgate.net/publication/396752309_Zero-Knowledge_Proof-Based_Identity_Verification_in_Distributed_Financial_Networks",
+          "ref": "turn491677691search1"
+        }
+      ],
+      "open_attempted": null,
+      "open_result": [],
+      "access": "not_opened"
+    },
+    {
+      "i": 6,
+      "doi": "10.1002/9781118935835.ch17",
+      "title": "Accounting: Assets ≡ Liabilities + Capital",
+      "original_decision": "unresolved",
+      "query": "\"10.1002/9781118935835.ch17\" \"Accounting: Assets ≡ Liabilities + Capital\"",
+      "hits": [],
+      "open_attempted": null,
+      "open_result": [],
+      "access": "not_opened"
+    },
+    {
+      "i": 7,
+      "doi": "10.1109/icict64420.2025.11004894",
+      "title": "Privacy-Preserving Analytics Using Zero-Knowledge Proofs and Secure Multiparty Computation",
+      "original_decision": "unresolved",
+      "query": "\"10.1109/icict64420.2025.11004894\" \"Privacy-Preserving Analytics Using Zero-Knowledge Proofs and Secure Multiparty Computation\"",
+      "hits": [
+        {
+          "title": "Privacy-Preserving Analytics Using Zero-Knowledge Proofs and Secure Multiparty Computation",
+          "url": "https://www.researchgate.net/publication/392044984_Privacy-Preserving_Analytics_Using_Zero-Knowledge_Proofs_and_Secure_Multiparty_Computation",
+          "ref": "turn809720076search0"
+        },
+        {
+          "title": "Privacy-Preserving Analytics using Zero-Knowledge Proofs and Secure Multiparty Computation",
+          "url": "https://metrics.eurekamag.com/research/095/991/095991512.php",
+          "ref": "turn809720076search1"
+        }
+      ],
+      "open_attempted": null,
+      "open_result": [],
+      "access": "not_opened"
+    },
+    {
+      "i": 8,
+      "doi": "10.2139/ssrn.4668589",
+      "title": "Financial Contagion within the Interbank Network",
+      "original_decision": "include_abstract_context",
+      "query": "\"10.2139/ssrn.4668589\" \"Financial Contagion within the Interbank Network\"",
+      "hits": [
+        {
+          "title": "Financial Contagion within the Interbank Network",
+          "url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=4668589&mirid=1",
+          "ref": "turn334890308search0"
+        },
+        {
+          "title": "Financial Contagion within the Interbank Network",
+          "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4668589",
+          "ref": "turn334890308search1"
+        }
+      ],
+      "open_attempted": "turn334890308search0",
+      "open_result": [
+        {
+          "title": "Internal Error ()",
+          "url": "",
+          "ref": "turn124799737view0"
+        }
+      ],
+      "access": "blocked"
+    },
+    {
+      "i": 9,
+      "doi": "10.2139/ssrn.4562051",
+      "title": "Financial Contagion within the Interbank Network",
+      "original_decision": "unresolved",
+      "query": "\"10.2139/ssrn.4562051\" \"Financial Contagion within the Interbank Network\"",
+      "hits": [
+        {
+          "title": "Financial Contagion within the Interbank Network",
+          "url": "https://papers.ssrn.com/sol3/Delivery.cfm/d281c6e9-7c99-415b-af5f-e3d357c90439-MECA.pdf?abstractid=4562051&mirid=1&type=2",
+          "ref": "turn531231909search0"
+        }
+      ],
+      "open_attempted": "turn531231909search0",
+      "open_result": [
+        {
+          "title": "Internal Error ()",
+          "url": "",
+          "ref": "turn286997091view0"
+        }
+      ],
+      "access": "blocked"
+    },
+    {
+      "i": 10,
+      "doi": "10.2139/ssrn.2726734",
+      "title": "Liquidity Risk Contagion in the Interbank Market",
+      "original_decision": "include_abstract_context",
+      "query": "\"10.2139/ssrn.2726734\" \"Liquidity Risk Contagion in the Interbank Market\"",
+      "hits": [
+        {
+          "title": "Liquidity Risk Contagion in the Interbank Market",
+          "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2726734",
+          "ref": "turn184873950search0"
+        },
+        {
+          "title": "Liquidity Risk Contagion in the Interbank Market",
+          "url": "https://papers.ssrn.com/sol3/Delivery.cfm/SSRN_ID2783919_code2363950.pdf?abstractid=2726734&mirid=1",
+          "ref": "turn184873950search1"
+        }
+      ],
+      "open_attempted": "turn184873950search1",
+      "open_result": [
+        {
+          "title": "Internal Error ()",
+          "url": "",
+          "ref": "turn408093184view0"
+        }
+      ],
+      "access": "blocked"
+    },
+    {
+      "i": 11,
+      "doi": "10.1016/j.econmod.2024.106873",
+      "title": "Contagion mechanism of liquidity risk in the interbank network",
+      "original_decision": "unresolved",
+      "query": "\"10.1016/j.econmod.2024.106873\" \"Contagion mechanism of liquidity risk in the interbank network\"",
+      "hits": [
+        {
+          "title": "Contagion mechanism of liquidity risk in the interbank network",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S026499932400230X",
+          "ref": "turn340987427search0"
+        },
+        {
+          "title": "Contagion mechanism of liquidity risk in the interbank network",
+          "url": "https://www.cfrn.com.cn/uploads/master/paper/20241008/6704e2a0bc30d.pdf#page=1",
+          "ref": "turn340987427search13"
+        }
+      ],
+      "open_attempted": "turn340987427search13",
+      "open_result": [
+        {
+          "title": "Contagion mechanism of liquidity risk in the interbank network",
+          "url": "https://www.cfrn.com.cn/uploads/master/paper/20241008/6704e2a0bc30d.pdf#page=1",
+          "ref": "turn502080945view0"
+        }
+      ],
+      "access": "opened_limited_excerpt"
+    },
+    {
+      "i": 12,
+      "doi": "10.2139/ssrn.2767338",
+      "title": "Short-Term Liquidity Contagion in the Interbank Market",
+      "original_decision": "include_abstract_context",
+      "query": "\"10.2139/ssrn.2767338\" \"Short-Term Liquidity Contagion in the Interbank Market\"",
+      "hits": [
+        {
+          "title": "Short-Term Liquidity Contagion in the Interbank Market",
+          "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2767338",
+          "ref": "turn370950594search0"
+        },
+        {
+          "title": "Network models and financial stability — CiteStamp",
+          "url": "https://citestamp.com/paper/10.1016/j.jedc.2007.01.014",
+          "ref": "turn370950594search1"
+        }
+      ],
+      "open_attempted": "turn370950594search0",
+      "open_result": [
+        {
+          "title": "Internal Error ()",
+          "url": "",
+          "ref": "turn620260429view0"
+        }
+      ],
+      "access": "blocked"
+    },
+    {
+      "i": 13,
+      "doi": "10.1016/j.jfs.2025.101449",
+      "title": "Financial contagion within the interbank network",
+      "original_decision": "unresolved",
+      "query": "\"10.1016/j.jfs.2025.101449\" \"Financial contagion within the interbank network\"",
+      "hits": [
+        {
+          "title": "Financial contagion within the interbank network",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1572308925000786",
+          "ref": "turn166118043search0"
+        },
+        {
+          "title": "Financial contagion within the interbank network",
+          "url": "https://ideas.repec.org/a/eee/finsta/v81y2025ics1572308925000786.html",
+          "ref": "turn166118043search1"
+        }
+      ],
+      "open_attempted": "turn166118043search0",
+      "open_result": [
+        {
+          "title": "Internal Error ()",
+          "url": "",
+          "ref": "turn177343438view0"
+        }
+      ],
+      "access": "blocked"
+    },
+    {
+      "i": 14,
+      "doi": "10.1016/j.intfin.2016.07.005",
+      "title": "Liquidity risk contagion in the interbank market",
+      "original_decision": "unresolved",
+      "query": "\"10.1016/j.intfin.2016.07.005\" \"Liquidity risk contagion in the interbank market\"",
+      "hits": [
+        {
+          "title": "Liquidity risk contagion in the interbank market",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1042443116300610",
+          "ref": "turn981816690search0"
+        },
+        {
+          "title": "Liquidity risk contagion in the interbank market",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S1042443116300610",
+          "ref": "turn981816690search1"
+        }
+      ],
+      "open_attempted": "turn981816690search0",
+      "open_result": [
+        {
+          "title": "Liquidity risk contagion in the interbank market - ScienceDirect",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1042443116300610 ; rewritten summary of https://www.sciencedirect.com/science/article/abs/pii/S1042443116300610",
+          "ref": "turn791806022view0"
+        }
+      ],
+      "access": "opened_limited_excerpt"
+    },
+    {
+      "i": 15,
+      "doi": "10.2139/ssrn.2246353",
+      "title": "Financial Fragility and Contagion in Interbank Networks",
+      "original_decision": "include_abstract_context",
+      "query": "\"10.2139/ssrn.2246353\" \"Financial Fragility and Contagion in Interbank Networks\"",
+      "hits": [
+        {
+          "title": "Financial Fragility and Contagion in Interbank Networks",
+          "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2246353",
+          "ref": "turn810679051search0"
+        },
+        {
+          "title": "Stefano Pegoraro | University of Notre Dame | 7 Publications | 18 Citations | Related Authors",
+          "url": "https://scispace.com/authors/stefano-pegoraro-1jifzw9izp",
+          "ref": "turn810679051search1"
+        }
+      ],
+      "open_attempted": "turn810679051search0",
+      "open_result": [
+        {
+          "title": "Internal Error ()",
+          "url": "",
+          "ref": "turn370296136view0"
+        }
+      ],
+      "access": "blocked"
+    },
+    {
+      "i": 16,
+      "doi": "10.1016/j.jfs.2012.12.001",
+      "title": "Systemic liquidity shortages and interbank network structures",
+      "original_decision": "unresolved",
+      "query": "\"10.1016/j.jfs.2012.12.001\" \"Systemic liquidity shortages and interbank network structures\"",
+      "hits": [
+        {
+          "title": "Systemic liquidity shortages and interbank network structures",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S157230891200071X",
+          "ref": "turn800968062search0"
+        },
+        {
+          "title": "Systemic liquidity shortages and interbank network structures",
+          "url": "https://econpapers.repec.org/article/eeefinsta/v_3a9_3ay_3a2013_3ai_3a1_3ap_3a1-12.htm",
+          "ref": "turn800968062search1"
+        }
+      ],
+      "open_attempted": "turn800968062search0",
+      "open_result": [
+        {
+          "title": "Systemic liquidity shortages and interbank network structures - ScienceDirect",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S157230891200071X",
+          "ref": "turn689718728view0"
+        }
+      ],
+      "access": "opened_limited_excerpt"
+    },
+    {
+      "i": 17,
+      "doi": "10.2139/ssrn.1597688",
+      "title": "Networks in Financial Markets: Liquidity, Interbank Markets and Depositors",
+      "original_decision": "unresolved",
+      "query": "\"10.2139/ssrn.1597688\" \"Networks in Financial Markets: Liquidity, Interbank Markets and Depositors\"",
+      "hits": [],
+      "open_attempted": null,
+      "open_result": [],
+      "access": "not_opened"
+    },
+    {
+      "i": 18,
+      "doi": "10.32468/be.920",
+      "title": "Short-term liquidity contagion in the interbank market",
+      "original_decision": "unresolved",
+      "query": "\"10.32468/be.920\" \"Short-term liquidity contagion in the interbank market\"",
+      "hits": [
+        {
+          "title": "portal red investigadores de economía - riec",
+          "url": "https://redinvestigadores.org/display/p-col-000094-014167",
+          "ref": "turn981690085search0"
+        },
+        {
+          "title": "Short-Term Liquidity Contagion in the Interbank Market",
+          "url": "https://ideas.repec.org/p/bdr/borrec/920.html",
+          "ref": "turn981690085search1"
+        }
+      ],
+      "open_attempted": "turn981690085search1",
+      "open_result": [
+        {
+          "title": "Short-Term Liquidity Contagion in the Interbank Market",
+          "url": "https://ideas.repec.org/p/bdr/borrec/920.html",
+          "ref": "turn754136819view0"
+        }
+      ],
+      "access": "opened_limited_excerpt"
+    },
+    {
+      "i": 19,
+      "doi": "10.2139/ssrn.2331300",
+      "title": "Contagion in the Interbank Network: An Epidemiological Approach",
+      "original_decision": "include_abstract_context",
+      "query": "\"10.2139/ssrn.2331300\" \"Contagion in the Interbank Network: An Epidemiological Approach\"",
+      "hits": [
+        {
+          "title": "Contagion in the Interbank Network: An Epidemiological Approach",
+          "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2331300",
+          "ref": "turn769131077search0"
+        },
+        {
+          "title": "Contagion in the interbank network : An epidemiological approach",
+          "url": "https://www.kiphub.com/paper/61e50a57c9891d28f4f62892",
+          "ref": "turn769131077search1"
+        }
+      ],
+      "open_attempted": "turn769131077search0",
+      "open_result": [
+        {
+          "title": "Internal Error ()",
+          "url": "",
+          "ref": "turn571988924view0"
+        }
+      ],
+      "access": "blocked"
+    },
+    {
+      "i": 20,
+      "doi": "10.1093/oso/9780199247202.003.0019",
+      "title": "Systemic Risk, Interbank Relations, and Liquidity Provision by the Central Bank",
+      "original_decision": "include_abstract_context",
+      "query": "\"10.1093/oso/9780199247202.003.0019\" \"Systemic Risk, Interbank Relations, and Liquidity Provision by the Central Bank\"",
+      "hits": [
+        {
+          "title": "Systemic Risk, Interbank Relations, and Liquidity Provision by the Central Bank | Financial Crises, Contagion, and the Lender of Last Resort: A Reader | Oxford Academic",
+          "url": "https://academic.oup.com/book/51987/chapter-abstract/420802665",
+          "ref": "turn136112283search0"
+        }
+      ],
+      "open_attempted": "turn136112283search0",
+      "open_result": [
+        {
+          "title": "Systemic Risk, Interbank Relations, and Liquidity Provision by the Central Bank | Financial Crises, Contagion, and the Lender of Last Resort: A Reader | Oxford Academic",
+          "url": "https://academic.oup.com/book/51987/chapter-abstract/420802665",
+          "ref": "turn499671259view0"
+        }
+      ],
+      "access": "opened_limited_excerpt"
+    },
+    {
+      "i": 21,
+      "doi": "10.2139/ssrn.2552977",
+      "title": "Systemic Liquidity Shortages and Interbank Network Structures",
+      "original_decision": "include_abstract_context",
+      "query": "\"10.2139/ssrn.2552977\" \"Systemic Liquidity Shortages and Interbank Network Structures\"",
+      "hits": [
+        {
+          "title": "PlumX - Systemic Liquidity Shortages and Interbank Network Structures",
+          "url": "https://plu.mx/plum/a/?ssrn_id=2552977",
+          "ref": "turn357208196search0"
+        },
+        {
+          "title": "A Functional Perspective to Financial Networks — CiteStamp",
+          "url": "https://citestamp.com/paper/10.2139/ssrn.2775565",
+          "ref": "turn357208196search1"
+        }
+      ],
+      "open_attempted": null,
+      "open_result": [],
+      "access": "not_opened"
+    },
+    {
+      "i": 22,
+      "doi": "10.1016/j.jfs.2025.101386",
+      "title": "A network approach to interbank contagion risk in South Africa",
+      "original_decision": "unresolved",
+      "query": "\"10.1016/j.jfs.2025.101386\" \"A network approach to interbank contagion risk in South Africa\"",
+      "hits": [
+        {
+          "title": "A network approach to interbank contagion risk in South Africa",
+          "url": "https://www.sciencedirect.com/science/article/pii/S1572308925000154",
+          "ref": "turn555766772search0"
+        },
+        {
+          "title": "A network approach to interbank contagion risk in South Africa",
+          "url": "https://ideas.repec.org/a/eee/finsta/v77y2025ics1572308925000154.html",
+          "ref": "turn555766772search1"
+        }
+      ],
+      "open_attempted": "turn555766772search0",
+      "open_result": [
+        {
+          "title": "Internal Error ()",
+          "url": "",
+          "ref": "turn940846847view0"
+        }
+      ],
+      "access": "blocked"
+    },
+    {
+      "i": 23,
+      "doi": "10.2139/ssrn.1427293",
+      "title": "Financial Interlinkages and Risk of Contagion in the Finnish Interbank Market",
+      "original_decision": "unresolved",
+      "query": "\"10.2139/ssrn.1427293\" \"Financial Interlinkages and Risk of Contagion in the Finnish Interbank Market\"",
+      "hits": [
+        {
+          "title": "Financial Interlinkages and Risk of Contagion in the Finnish Interbank Market",
+          "url": "https://www.researchgate.net/publication/23978241_Financial_Interlinkages_and_Risk_of_Contagion_in_the_Finnish_Interbank_Market",
+          "ref": "turn183320308search0"
+        },
+        {
+          "title": "Simulation methods to assess the danger of contagion in interbank markets — CiteStamp",
+          "url": "https://citestamp.com/paper/10.1016/j.jfs.2010.12.001",
+          "ref": "turn183320308search1"
+        }
+      ],
+      "open_attempted": "turn183320308search0",
+      "open_result": [
+        {
+          "title": "Financial Interlinkages and Risk of Contagion in the Finnish Interbank Market",
+          "url": "https://www.researchgate.net/publication/23978241_Financial_Interlinkages_and_Risk_of_Contagion_in_the_Finnish_Interbank_Market",
+          "ref": "turn622517931view0"
+        }
+      ],
+      "access": "opened_limited_excerpt"
+    },
+    {
+      "i": 24,
+      "doi": "10.2139/ssrn.3707090",
+      "title": "Liquidity, Interbank Network Topology and Bank Capital",
+      "original_decision": "include_abstract_context",
+      "query": "\"10.2139/ssrn.3707090\" \"Liquidity, Interbank Network Topology and Bank Capital\"",
+      "hits": [
+        {
+          "title": "Aref Mahdavi Ardekani from Dublin City University | Scilit",
+          "url": "https://www.scilit.com/scholars/019f2912dbad7348ac2115137eae5498",
+          "ref": "turn643096606search0"
+        },
+        {
+          "title": "Interbank tiering and money center banks — CiteStamp",
+          "url": "https://citestamp.com/paper/10.1016/j.jfi.2014.02.003",
+          "ref": "turn643096606search1"
+        }
+      ],
+      "open_attempted": null,
+      "open_result": [],
+      "access": "not_opened"
+    },
+    {
+      "i": 25,
+      "doi": "10.4337/9781800376380.00013",
+      "title": "Kenyas interbank market liquidity access: an insight from network topology",
+      "original_decision": "unresolved",
+      "query": "\"10.4337/9781800376380.00013\" \"Kenyas interbank market liquidity access: an insight from network topology\"",
+      "hits": [
+        {
+          "title": "Quantum–AI Earth-System Intelligence for Climate-Risk Discovery, Natural-Capital Valuation and Planetary Investment Decision Systems",
+          "url": "https://www.researchgate.net/publication/413758939_Quantum-AI_Earth-System_Intelligence_for_Climate-Risk_Discovery_Natural-Capital_Valuation_and_Planetary_Investment_Decision_Systems",
+          "ref": "turn654058956search0"
+        }
+      ],
+      "open_attempted": null,
+      "open_result": [],
+      "access": "not_opened"
+    },
+    {
+      "i": 26,
+      "doi": "10.2139/ssrn.2984268",
+      "title": "Interbank Rules, Liquidity, and the Capital-Base: Simulation-Based Experiments of the Artificial Interbank Network",
+      "original_decision": "include_abstract_context",
+      "query": "\"10.2139/ssrn.2984268\" \"Interbank Rules, Liquidity, and the Capital-Base: Simulation-Based Experiments of the Artificial Interbank Network\"",
+      "hits": [],
+      "open_attempted": null,
+      "open_result": [],
+      "access": "not_opened"
+    },
+    {
+      "i": 27,
+      "doi": "10.2139/ssrn.6756278",
+      "title": "Stablecoin Instability and Volatility Persistence: Evidence from USDT, USDC, and DAI",
+      "original_decision": "include_abstract_context",
+      "query": "\"10.2139/ssrn.6756278\" \"Stablecoin Instability and Volatility Persistence: Evidence from USDT, USDC, and DAI\"",
+      "hits": [
+        {
+          "title": "Stablecoin Instability and Volatility Persistence: Evidence from USDT, USDC, and DAI",
+          "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6756278",
+          "ref": "turn516296320search0"
+        },
+        {
+          "title": "Stablecoin Instability and Volatility Persistence: Evidence from USDT, USDC, and DAI",
+          "url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=6756278",
+          "ref": "turn516296320search1"
+        }
+      ],
+      "open_attempted": "turn516296320search1",
+      "open_result": [
+        {
+          "title": "Internal Error ()",
+          "url": "",
+          "ref": "turn917598980view0"
+        }
+      ],
+      "access": "blocked"
+    },
+    {
+      "i": 28,
+      "doi": "10.2139/ssrn.6385027",
+      "title": "Runs in Real Time: The Speed Gap Between Stablecoin and Bank Runs",
+      "original_decision": "include_abstract_context",
+      "query": "\"10.2139/ssrn.6385027\" \"Runs in Real Time: The Speed Gap Between Stablecoin and Bank Runs\"",
+      "hits": [
+        {
+          "title": "Zeev Shtudiner from Ariel University | Scilit",
+          "url": "https://www.scilit.com/scholars/019f26b7edf572aaa3f417278f794849",
+          "ref": "turn986736253search0"
+        },
+        {
+          "title": "Social media as a bank run catalyst — CiteStamp",
+          "url": "https://citestamp.com/paper/10.1016/j.jfineco.2025.104218",
+          "ref": "turn986736253search1"
+        }
+      ],
+      "open_attempted": null,
+      "open_result": [],
+      "access": "not_opened"
+    },
+    {
+      "i": 29,
+      "doi": "10.2139/ssrn.6878555",
+      "title": "Social Media Sentiment and Stablecoin Depegging Risk: Evidence from FinBERT Analysis of UST, MIM, USDC, USDT, FRAX, and DAI",
+      "original_decision": "exclude_abstract",
+      "query": "\"10.2139/ssrn.6878555\" \"Social Media Sentiment and Stablecoin Depegging Risk: Evidence from FinBERT Analysis of UST, MIM, USDC, USDT, FRAX, and DAI\"",
+      "hits": [
+        {
+          "title": "Social Media Sentiment and Stablecoin Depegging Risk: Evidence from FinBERT Analysis of UST, MIM, USDC, USDT, FRAX, and DAI",
+          "url": "https://papers.ssrn.com/sol3/Delivery.cfm/c87f7bab-a93c-4d54-84cd-a2cdf9eb579a-MECA.pdf?abstractid=6878555&mirid=1",
+          "ref": "turn330700599search0"
+        },
+        {
+          "title": "Social Media Sentiment and Stablecoin Depegging Risk: Evidence from FinBERT Analysis of UST, MIM, USDC, USDT, FRAX, and DAI",
+          "url": "https://www.researchgate.net/publication/406004749_Social_Media_Sentiment_and_Stablecoin_Depegging_Risk_Evidence_from_FinBERT_Analysis_of_UST_MIM_USDC_USDT_FRAX_and_DAI",
+          "ref": "turn330700599search1"
+        }
+      ],
+      "open_attempted": null,
+      "open_result": [],
+      "access": "not_opened"
+    },
+    {
+      "i": 30,
+      "doi": "10.2139/ssrn.7344802",
+      "title": "Bridge Failures and Stablecoin Market Fragility: Evidence from USDC Representations",
+      "original_decision": "include_abstract_context",
+      "query": "\"10.2139/ssrn.7344802\" \"Bridge Failures and Stablecoin Market Fragility: Evidence from USDC Representations\"",
+      "hits": [
+        {
+          "title": "Bridge Failures and Stablecoin Market Fragility: Evidence from USDC Representations",
+          "url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=7344802",
+          "ref": "turn968230805search0"
+        },
+        {
+          "title": "Financial networks and stress testing: Challenges and new research avenues for systemic risk analysis and financial stability implications — CiteStamp",
+          "url": "https://citestamp.com/paper/10.1016/j.jfs.2018.03.010",
+          "ref": "turn968230805search1"
+        }
+      ],
+      "open_attempted": "turn968230805search0",
+      "open_result": [
+        {
+          "title": "Internal Error ()",
+          "url": "",
+          "ref": "turn297859712view0"
+        }
+      ],
+      "access": "blocked"
+    },
+    {
+      "i": 31,
+      "doi": "10.2139/ssrn.6651981",
+      "title": "Transparency and Stablecoin Runs",
+      "original_decision": "include_abstract_context",
+      "query": "\"10.2139/ssrn.6651981\" \"Transparency and Stablecoin Runs\"",
+      "hits": [
+        {
+          "title": "Transparency and Stablecoin Runs",
+          "url": "https://papers.ssrn.com/sol3/Delivery.cfm/6651981.pdf?abstractid=6651981&mirid=1",
+          "ref": "turn754123356search0"
+        },
+        {
+          "title": "Transparency and Stablecoin Runs",
+          "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6651981",
+          "ref": "turn754123356search1"
+        }
+      ],
+      "open_attempted": "turn754123356search0",
+      "open_result": [
+        {
+          "title": "Internal Error ()",
+          "url": "",
+          "ref": "turn308955719view0"
+        }
+      ],
+      "access": "blocked"
+    },
+    {
+      "i": 32,
+      "doi": "10.29039/2409-6024-2026-14-4-253-265",
+      "title": "BUSINESS MODEL OF STABLECOIN ISSUERS: THE CASE OF CIRCLE (USDC)",
+      "original_decision": "include_abstract_context",
+      "query": "\"10.29039/2409-6024-2026-14-4-253-265\" \"BUSINESS MODEL OF STABLECOIN ISSUERS: THE CASE OF CIRCLE (USDC)\"",
+      "hits": [
+        {
+          "title": "BUSINESS MODEL OF STABLECOIN ISSUERS: THE CASE OF CIRCLE (USDC)",
+          "url": "https://www.rusjm.ru/en/nauka/publications/article/6a9c164e32807fdbab873956/business-model-of-stablecoin-issuers-the-case-of-circle-usdc/view",
+          "ref": "turn508171801search0"
+        },
+        {
+          "title": "BUSINESS MODEL OF STABLECOIN ISSUERS: THE CASE OF CIRCLE (USDC)",
+          "url": "https://naukaru.ru/en/nauka/publications/article/6a9c164e32807fdbab873956/business-model-of-stablecoin-issuers-the-case-of-circle-usdc/view",
+          "ref": "turn508171801search1"
+        }
+      ],
+      "open_attempted": "turn508171801search0",
+      "open_result": [
+        {
+          "title": "Internal Error ()",
+          "url": "",
+          "ref": "turn882143984view0"
+        }
+      ],
+      "access": "blocked"
+    },
+    {
+      "i": 33,
+      "doi": "10.2139/ssrn.7590021",
+      "title": "VISTA: Receiver-Verifiable Security-Control Attestation and Disclosure Leakage in Real-Time Payments",
+      "original_decision": "include_abstract_context",
+      "query": "\"10.2139/ssrn.7590021\" \"VISTA: Receiver-Verifiable Security-Control Attestation and Disclosure Leakage in Real-Time Payments\"",
+      "hits": [
+        {
+          "title": "VISTA: Receiver-Verifiable Security-Control Attestation and Disclosure Leakage in Real-Time Payments",
+          "url": "https://papers.ssrn.com/sol3/Delivery.cfm/7590021.pdf?abstractid=7590021&mirid=1",
+          "ref": "turn433767844search0"
+        }
+      ],
+      "open_attempted": "turn433767844search0",
+      "open_result": [
+        {
+          "title": "Internal Error ()",
+          "url": "",
+          "ref": "turn608915745view0"
+        }
+      ],
+      "access": "blocked"
+    },
+    {
+      "i": 34,
+      "doi": "10.2139/ssrn.3431679",
+      "title": "Transparency and Model Evolution in Stress Testing",
+      "original_decision": "unresolved",
+      "query": "\"10.2139/ssrn.3431679\" \"Transparency and Model Evolution in Stress Testing\"",
+      "hits": [
+        {
+          "title": "Transparency and Model Evolution in Stress Testing",
+          "url": "https://papers.ssrn.com/sol3/Delivery.cfm?abstractid=3431679&mirid=1&type=2",
+          "ref": "turn650482500search0"
+        },
+        {
+          "title": "Federal Register / Vol. 90, No. 220 / Tuesday, November 18, 2025 / Proposed Rules **51933**",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2025-11-18/pdf/2025-20211.pdf#page=78",
+          "ref": "turn650482500search9"
+        }
+      ],
+      "open_attempted": "turn650482500search0",
+      "open_result": [
+        {
+          "title": "Internal Error ()",
+          "url": "",
+          "ref": "turn463126435view0"
+        }
+      ],
+      "access": "blocked"
+    },
+    {
+      "i": 35,
+      "doi": "10.1017/9781108903011.016",
+      "title": "Microprudential Stress Testing",
+      "original_decision": "unresolved",
+      "query": "\"10.1017/9781108903011.016\" \"Microprudential Stress Testing\"",
+      "hits": [
+        {
+          "title": "Microprudential Stress Testing",
+          "url": "https://www.cambridge.org/core/books/abs/handbook-of-financial-stress-testing/microprudential-stress-testing/800FE2D8114798991CDCADAFC55F3AD6",
+          "ref": "turn868654488search0"
+        },
+        {
+          "title": "Thom Wetzer from University of Oxford | Scilit",
+          "url": "https://www.scilit.com/scholars/019f268eaaa3707bad7b985ea96e1b57",
+          "ref": "turn868654488search1"
+        }
+      ],
+      "open_attempted": "turn868654488search0",
+      "open_result": [
+        {
+          "title": "Microprudential Stress Testing (Part Three) - Handbook of Financial Stress Testing",
+          "url": "https://www.cambridge.org/core/books/abs/handbook-of-financial-stress-testing/microprudential-stress-testing/800FE2D8114798991CDCADAFC55F3AD6",
+          "ref": "turn697559776view0"
+        }
+      ],
+      "access": "opened_limited_excerpt"
+    },
+    {
+      "i": 36,
+      "doi": "10.1017/9781108903011.029",
+      "title": "Macroprudential Stress Testing",
+      "original_decision": "unresolved",
+      "query": "\"10.1017/9781108903011.029\" \"Macroprudential Stress Testing\"",
+      "hits": [
+        {
+          "title": "Macroprudential Stress Testing",
+          "url": "https://www.cambridge.org/core/books/abs/handbook-of-financial-stress-testing/macroprudential-stress-testing/E83352F310905C16E1E367E24F49BF2F",
+          "ref": "turn744408638search0"
+        }
+      ],
+      "open_attempted": "turn744408638search0",
+      "open_result": [
+        {
+          "title": "Macroprudential Stress Testing (Part Five) - Handbook of Financial Stress Testing",
+          "url": "https://www.cambridge.org/core/books/abs/handbook-of-financial-stress-testing/macroprudential-stress-testing/E83352F310905C16E1E367E24F49BF2F",
+          "ref": "turn904750217view0"
+        }
+      ],
+      "access": "opened_limited_excerpt"
+    },
+    {
+      "i": 37,
+      "doi": "10.1093/oxfordhb/9780199917693.013.0025",
+      "title": "Stress Testing, Transparency, and Uncertainty in European Banking",
+      "original_decision": "include_abstract_context",
+      "query": "\"10.1093/oxfordhb/9780199917693.013.0025\" \"Stress Testing, Transparency, and Uncertainty in European Banking\"",
+      "hits": [
+        {
+          "title": "Stress Testing, Transparency, and Uncertainty in European Banking: What Impacts?",
+          "url": "https://oup.silverchair-cdn.com/book-minimal/34500/chapter-minimal/292730774",
+          "ref": "turn756235647search0"
+        },
+        {
+          "title": "Banco Popular – like you’ve never seen it before!",
+          "url": "https://research-api.cbs.dk/ws/portalfiles/portal/59783174/454755_Master_Thesis_EBB_and_SFP_final.pdf#page=130",
+          "ref": "turn756235647search1"
+        }
+      ],
+      "open_attempted": "turn756235647search0",
+      "open_result": [
+        {
+          "title": "Stress Testing, Transparency, and Uncertainty in European Banking: What Impacts?",
+          "url": "https://oup.silverchair-cdn.com/book-minimal/34500/chapter-minimal/292730774",
+          "ref": "turn720306733view0"
+        }
+      ],
+      "access": "opened_limited_excerpt"
+    },
+    {
+      "i": 38,
+      "doi": "10.62159/sembj.v7i1.1926",
+      "title": "The Role of Stress Testing in Enhancing Financial Transparency and Credit Risk Management: Evidence from Islamic and Conventional Banking in ASEAN",
+      "original_decision": "exclude_abstract",
+      "query": "\"10.62159/sembj.v7i1.1926\" \"The Role of Stress Testing in Enhancing Financial Transparency and Credit Risk Management: Evidence from Islamic and Conventional Banking in ASEAN\"",
+      "hits": [
+        {
+          "title": "The Role of Stress Testing in Enhancing Financial Transparency and Credit Risk Management: Evidence from Islamic and Conventional Banking in ASEAN",
+          "url": "https://www.siducat.org/index.php/sembj/article/view/1926",
+          "ref": "turn956740145search0"
+        },
+        {
+          "title": "Sharia Economic and Management Business Journal (SEMBJ)",
+          "url": "https://siducat.org/index.php/sembj/article/download/1926/1318#page=1",
+          "ref": "turn956740145search8"
+        }
+      ],
+      "open_attempted": null,
+      "open_result": [],
+      "access": "not_opened"
+    },
+    {
+      "i": 39,
+      "doi": "10.1017/9781108903011.022",
+      "title": "Strengths and Weaknesses of Microprudential Stress Testing for Financial Institutions",
+      "original_decision": "unresolved",
+      "query": "\"10.1017/9781108903011.022\" \"Strengths and Weaknesses of Microprudential Stress Testing for Financial Institutions\"",
+      "hits": [
+        {
+          "title": "Strengths and Weaknesses of Microprudential Stress Testing for Financial Institutions",
+          "url": "https://www.cambridge.org/core/books/abs/handbook-of-financial-stress-testing/strengths-and-weaknesses-of-microprudential-stress-testing-for-financial-institutions/978B08E5C6CD49BF72BD3584E15EC4D5",
+          "ref": "turn599469740search0"
+        },
+        {
+          "title": "Top 31 papers published by Federal Reserve Bank of New York in 2022",
+          "url": "https://scispace.com/institutions/federal-reserve-bank-of-new-york-3sfboxdj/2022",
+          "ref": "turn599469740search1"
+        }
+      ],
+      "open_attempted": "turn599469740search0",
+      "open_result": [
+        {
+          "title": "Strengths and Weaknesses of Microprudential Stress Testing for Financial Institutions (Chapter 18) - Handbook of Financial Stress Testing",
+          "url": "https://www.cambridge.org/core/books/abs/handbook-of-financial-stress-testing/strengths-and-weaknesses-of-microprudential-stress-testing-for-financial-institutions/978B08E5C6CD49BF72BD3584E15EC4D5",
+          "ref": "turn173134011view0"
+        }
+      ],
+      "access": "opened_limited_excerpt"
+    },
+    {
+      "i": 40,
+      "doi": "10.5089/9781589064027.073",
+      "title": "Stress Testing Financial Systems",
+      "original_decision": "unresolved",
+      "query": "\"10.5089/9781589064027.073\" \"Stress Testing Financial Systems\"",
+      "hits": [],
+      "open_attempted": null,
+      "open_result": [],
+      "access": "not_opened"
+    },
+    {
+      "i": 41,
+      "doi": "10.1017/9781108903011.011",
+      "title": "Stress Testing with Market Data",
+      "original_decision": "unresolved",
+      "query": "\"10.1017/9781108903011.011\" \"Stress Testing with Market Data\"",
+      "hits": [
+        {
+          "title": "Stress Testing with Market Data",
+          "url": "https://www.cambridge.org/core/books/abs/handbook-of-financial-stress-testing/stress-testing-with-market-data/33C460407C14C3A47D50D64D14324C4B",
+          "ref": "turn697831968search0"
+        },
+        {
+          "title": "Robert F. Engle",
+          "url": "https://en.wikipedia.org/wiki/Robert_F._Engle",
+          "ref": "turn697831968search12"
+        }
+      ],
+      "open_attempted": "turn697831968search0",
+      "open_result": [
+        {
+          "title": "Stress Testing with Market Data (Chapter 8) - Handbook of Financial Stress Testing",
+          "url": "https://www.cambridge.org/core/books/abs/handbook-of-financial-stress-testing/stress-testing-with-market-data/33C460407C14C3A47D50D64D14324C4B",
+          "ref": "turn370085512view0"
+        }
+      ],
+      "access": "opened_limited_excerpt"
+    },
+    {
+      "i": 42,
+      "doi": "10.1145/3319619.3326835",
+      "title": "Worst case search over a set of forecasting scenarios applied to financial stress-testing",
+      "original_decision": "unresolved",
+      "query": "\"10.1145/3319619.3326835\" \"Worst case search over a set of forecasting scenarios applied to financial stress-testing\"",
+      "hits": [
+        {
+          "title": "Worst Case Search over a Set of Forecasting Scenarios Applied to",
+          "url": "https://opus.fhv.at/files/3135/rwa-wksp147.pdf#page=1",
+          "ref": "turn372986528search7"
+        },
+        {
+          "title": "Worst case search over a set of forecasting scenarios applied to financial stress-testing",
+          "url": "https://opus.fhv.at/frontdoor/index/index/searchtype/collection/id/16290/rows/1/start/12/nav/next/docId/3135",
+          "ref": "turn372986528search0"
+        }
+      ],
+      "open_attempted": "turn372986528search7",
+      "open_result": [
+        {
+          "title": "Worst Case Search over a Set of Forecasting Scenarios Applied to",
+          "url": "https://opus.fhv.at/files/3135/rwa-wksp147.pdf#page=1",
+          "ref": "turn169887722view0"
+        }
+      ],
+      "access": "opened_limited_excerpt"
+    },
+    {
+      "i": 43,
+      "doi": "10.1017/9781108903011.024",
+      "title": "The Structure of the Financial System: Implications for Macroprudential Stress Testing",
+      "original_decision": "unresolved",
+      "query": "\"10.1017/9781108903011.024\" \"The Structure of the Financial System: Implications for Macroprudential Stress Testing\"",
+      "hits": [
+        {
+          "title": "The Structure of the Financial System: Implications for Macroprudential Stress Testing (Chapter 19) - Handbook of Financial Stress Testing",
+          "url": "https://www.cambridge.org/core/books/abs/handbook-of-financial-stress-testing/structure-of-the-financial-system-implications-for-macroprudential-stress-testing/DA9CED1B5C7B1CC1BCA5D064FEBD107E",
+          "ref": "turn739042143search0"
+        },
+        {
+          "title": "The Structure of the Financial System: Implications for Macroprudential Stress Testing",
+          "url": "https://www.cambridge.org/core/books/handbook-of-financial-stress-testing/structure-of-the-financial-system-implications-for-macroprudential-stress-testing/DA9CED1B5C7B1CC1BCA5D064FEBD107E",
+          "ref": "turn739042143search1"
+        }
+      ],
+      "open_attempted": "turn739042143search1",
+      "open_result": [
+        {
+          "title": "The Structure of the Financial System: Implications for Macroprudential Stress Testing (Chapter 19) - Handbook of Financial Stress Testing",
+          "url": "https://www.cambridge.org/core/books/handbook-of-financial-stress-testing/structure-of-the-financial-system-implications-for-macroprudential-stress-testing/DA9CED1B5C7B1CC1BCA5D064FEBD107E ; rewritten summary of https://www.cambridge.org/core/books/abs/handbook-of-financial-stress-testing/structure-of-the-financial-system-implications-for-macroprudential-stress-testing/DA9CED1B5C7B1CC1BCA5D064FEBD107E",
+          "ref": "turn185446541view0"
+        }
+      ],
+      "access": "opened_limited_excerpt"
+    },
+    {
+      "i": 44,
+      "doi": "10.1017/9781108903011.005",
+      "title": "Fit for Purpose? The Evolving Role of Stress Testing for Financial Systems",
+      "original_decision": "unresolved",
+      "query": "\"10.1017/9781108903011.005\" \"Fit for Purpose? The Evolving Role of Stress Testing for Financial Systems\"",
+      "hits": [
+        {
+          "title": "Fit for Purpose? The Evolving Role of Stress Testing for Financial Systems",
+          "url": "https://www.cambridge.org/core/books/abs/handbook-of-financial-stress-testing/fit-for-purpose-the-evolving-role-of-stress-testing-for-financial-systems/2EE0525C07F4A1CB821B198F1BFD41E0",
+          "ref": "turn331486657search0"
+        }
+      ],
+      "open_attempted": "turn331486657search0",
+      "open_result": [
+        {
+          "title": "Fit for Purpose? The Evolving Role of Stress Testing for Financial Systems (Chapter 3) - Handbook of Financial Stress Testing",
+          "url": "https://www.cambridge.org/core/books/abs/handbook-of-financial-stress-testing/fit-for-purpose-the-evolving-role-of-stress-testing-for-financial-systems/2EE0525C07F4A1CB821B198F1BFD41E0",
+          "ref": "turn634908728view0"
+        }
+      ],
+      "access": "opened_limited_excerpt"
+    }
+  ]
+}

@@ -27,3 +27,9 @@ Use Git add/commit and GitHub connected repository writes; local git fetch/pull 
 ### Post-M11 amendment — 2027-01-01 ET
 
 Research-only novelty resolution plan documented in research/NOVELTY_RESOLUTION.md; five priority claims retired, three candidate contributions held for further review and empirical testing. Protocol and thesis amended prospectively, working manuscript v0.7. No new pilot, confirmatory data, licensing change, or claim of completed novelty review. R0–R6 gates remain open.
+
+| Date (ET) | Milestone | State | Evidence |
+|---|---|---|---|
+| 2027-01-01 | R0 | Partial, narrowed candidate claims | 20 supplemental queries, 95 result occurrences with provisional link/version grouping (not unique included papers); 44 old DOI/title queries reissued; 28 old-record open attempts; source-level comparison and explicit access gaps. See R0_ADJUDICATION.md. |
+| 2027-01-01 | R1 | Development reference implemented; independent review open | 768 existing views; trusted directional reference 157/256, missing/corrupt 0/256 each; zero incorrect directional reference labels. See R1_REFERENCE.md. |
+| 2027-01-01 | Manuscript | Working draft v0.8 | Revised prior-art boundaries, scope and preliminary common support reference; confirmatory HOLD. |

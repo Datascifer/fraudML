@@ -1,7 +1,7 @@
 # Evidence-Conditioned Solvency Verification and Systemic Financial Stress
 ## ATLAS: An empirical case study of verifiable high-autonomy systems
 
-**Working manuscript v0.7 — aggregate comparison proof, independent-seed pilot, exact network scenarios and source-limited historical case; confirmatory gate on hold**
+**Working manuscript v0.8 — aggregate comparison proof, independent-seed pilot, exact network scenarios and source-limited historical case; confirmatory gate on hold**
 
 ### Abstract (provisional)
 
@@ -91,3 +91,11 @@ Source integrity, receipt reproducibility, permissions, policy versions, appeal 
 ### 10. Prospective novelty and experimental refinement
 
 The revised question asks how incomplete, conflicting or adversarial financial disclosures affect reliable cryptographically checked financial constraints and associated systemic stress assessments, and when independent reconciliation reduces erroneous or unsupported assurance without unacceptable coverage loss. In the prior pilot, conditional false favorable fraction was 5/50 versus 1/4; fewer false favorable outputs alongside extreme abstention does not establish better conditional accuracy. The three candidate contributions require full-text comparator adjudication and incremental experiments against matched reference and coverage baselines. Keep the original results, research-only scope, and confirmatory HOLD.
+
+### 11. Expanded related work and common support reference (development)
+
+Recent and established work constrains all candidate claims. LPOR (2026, primary abstract only) addresses omitted liabilities and evaluates detection; Xiezhi (2024 preprint) links private asset and liability proof statements. Hastings et al. explicitly discuss input truthfulness in private network analytics; Anand et al. (2018) compare reconstruction methods across confidential market networks, and Ahn et al. (2024) quantify systemic risk under incomplete network information. Evidence-conditioned abstention has also been studied in finance (FinAbstain, 2026 preprint, simulated outcomes). See research/R0_ADJUDICATION.md for source identifiers, sections, access limits and comparator amendments. No original-priority verdict follows from this incomplete review.
+
+We introduce a draft common ex-post reference for experimental measurement, not a new proof system. For known synthetic truth, independent custody and registry records must match scope, identities, observed amounts and authorized caps; a falsely complete or corrupted role is excluded. The reference does not fill missing records from hidden truth. It admits conservative reserve and liability intervals R,L, marks favorable if lower(R) >= finite upper(L), adverse if finite upper(R) < lower(L), and insufficient otherwise. These intervals contain the synthetic truth under the assumptions by construction. It distinguishes economic error, unsupported assertions and abstention independently of the issuer or evaluated method. Proof verification and practical adequacy of the evidence stay distinct.
+
+In 768 reused development views, of 256 trusted views 90 support favorable, 67 adverse and 99 neither; all missing and corrupt views lack directional support. The reference's 20.44% overall directional coverage is not system accuracy; it reflects deliberate regime design, exact-cent rule, conservative exclusion and privileged access to oracle fidelity. No prospective method comparison, pilot or confirmatory experiment is undertaken. Independent review and closure of R0/R1 remain outstanding.
