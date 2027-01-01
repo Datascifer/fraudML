@@ -1,0 +1,23 @@
+{
+  "usdc.csv": {
+    "bytes": 876977,
+    "sha256": "6851af28f5e3f2f205090631063b969708c9d1135535a6d8cc085e2ed2932af2",
+    "matches_m1_m2": true,
+    "retrieved_utc": "2027-01-01T07:12:02.153766+00:00",
+    "url": "https://raw.githubusercontent.com/coinmetrics/data/master/csv/usdc.csv"
+  },
+  "dai.csv": {
+    "bytes": 847568,
+    "sha256": "9c2620fdeb8be72768b519ba338b3d1506aadcd6eaf605204f34e8fc41ae2444",
+    "matches_m1_m2": true,
+    "retrieved_utc": "2027-01-01T07:12:04.936321+00:00",
+    "url": "https://raw.githubusercontent.com/coinmetrics/data/master/csv/dai.csv"
+  },
+  "LICENSE.txt": {
+    "bytes": 289,
+    "sha256": "197c6cdd1642545c2300d4353b1ec4be6a3b888073ad969079c224998cbc0732",
+    "matches_m1_m2": true,
+    "retrieved_utc": "2027-01-01T07:12:07.225916+00:00",
+    "url": "https://raw.githubusercontent.com/coinmetrics/data/master/LICENSE"
+  }
+}

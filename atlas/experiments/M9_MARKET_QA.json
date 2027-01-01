@@ -1,0 +1,13 @@
+{
+  "blend_hash_matches_M2": true,
+  "blend_output_sha256": "43d248ed2479a580d71f0f24eef89a751ccbd890904ab593a473795a9723a368",
+  "blend_rows": 12183,
+  "license": "CC BY-NC 4.0",
+  "private_output_sha256": "e9cd95eced9f6e8929a7a13c1540a039742c7dff9639ad0bdb9ff7961a862dbe",
+  "restricted_values_committed": false,
+  "rows": {
+    "DAI": 12,
+    "USDC": 12
+  },
+  "source_hashes_match": true
+}

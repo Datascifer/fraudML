@@ -33,3 +33,13 @@ class ProofTests(unittest.TestCase):
         self.assertNotEqual(p,q)
         p["ranges"][2]=q["ranges"][2]
         self.assertFalse(verify_proof(p,self.binding,self.pub))
+    def test_pilot_domain_opt_in(self):
+        from atlas_proofs.experiment import pilot_seed
+        from atlas_bench.generator import make_pair
+        from atlas_bench.validation import validate_case
+        seed=pilot_seed(bytes(32),0)
+        self.assertGreaterEqual(seed,2**256)
+        self.assertNotEqual(seed,pilot_seed(bytes(32),1))
+        p,o=next(make_pair(seed,"clean"));o["partition"]="pilot"
+        with self.assertRaises(ValueError):validate_case(p,o)
+        validate_case(p,o,allow_pilot=True)

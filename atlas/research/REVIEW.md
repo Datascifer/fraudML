@@ -64,3 +64,7 @@ Six primary PDFs successfully retrieved/extracted for private reading: Provision
 - Concordia's Xiezhi thesis PDF was available through its institutional repository, and the title, permissions and cryptographic background/assumption sections were checked. The primary ePrint PDF requests for Xiezhi, Pethoa and Zbudila returned HTTP 403; do not infer the contents beyond accessible sources. The 2026 mirror records remain provisional.
 
 No copied text or source PDFs are distributed. Exact definitions, comparable evidence models and detailed risk-of-bias assessment remain to be completed before confirmatory registration.
+
+### M5–M9 focused technical update — 2027-01-01
+
+Checked primary [RFC 9496](https://www.rfc-editor.org/rfc/rfc9496.html) for prime-order Ristretto255, Cramer, Damgård and Schoenmakers' [1994 OR proof construction](https://people.csail.mit.edu/rivest/voting/papers/CramerDamgardSchoenmakers-ProofsOfPartialKnowledge.pdf), the existing Eisenberg–Noe clearing paper, Federal Reserve retrospective and Circle/joint-agency release. These support use of existing proof and clearing mechanisms and distinguish historical impairment from temporary access risk. No novel cryptographic primitive or causal inference. M0 exhaustive/full-text screening and second-reader gate remains open; this targeted update is not a PRISMA-complete review. The pilot exposes coverage limitations that must be resolved independently of novelty. No unsupported favorable claim of H1 established.
