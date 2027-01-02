@@ -1,0 +1,265 @@
+{
+  "cap_cents": 10000000000000000000,
+  "checks": {
+    "adverse_max": {
+      "actual": true,
+      "expected": true
+    },
+    "adverse_max_open": {
+      "actual": true,
+      "expected": true
+    },
+    "adverse_one_cent": {
+      "actual": true,
+      "expected": true
+    },
+    "adverse_one_cent_open": {
+      "actual": true,
+      "expected": true
+    },
+    "bool_cap": {
+      "actual": false,
+      "expected": false
+    },
+    "bool_endpoint": {
+      "actual": true,
+      "expected": true
+    },
+    "cap_difference": {
+      "actual": true,
+      "expected": true
+    },
+    "cap_difference_open": {
+      "actual": true,
+      "expected": true
+    },
+    "cap_equal": {
+      "actual": true,
+      "expected": true
+    },
+    "cap_equal_open": {
+      "actual": true,
+      "expected": true
+    },
+    "downgrade_resigned": {
+      "actual": false,
+      "expected": false
+    },
+    "extra_field": {
+      "actual": false,
+      "expected": false
+    },
+    "extra_range": {
+      "actual": false,
+      "expected": false
+    },
+    "false_adverse_equality": {
+      "actual": true,
+      "expected": true
+    },
+    "false_favorable": {
+      "actual": true,
+      "expected": true
+    },
+    "foreign_range": {
+      "actual": false,
+      "expected": false
+    },
+    "fractional_boundary_3": {
+      "actual": true,
+      "expected": true
+    },
+    "fractional_boundary_4": {
+      "actual": true,
+      "expected": true
+    },
+    "hidden_shared_fault_same_ids": {
+      "actual": true,
+      "expected": true
+    },
+    "hidden_shared_fault_still_accepted": {
+      "actual": true,
+      "expected": true
+    },
+    "invalid_point": {
+      "actual": false,
+      "expected": false
+    },
+    "left_cap_plus_one_candidate_first_three_valid_but_v2_rejects": {
+      "actual": false,
+      "expected": false
+    },
+    "left_cap_plus_one_normal_prover": {
+      "actual": true,
+      "expected": true
+    },
+    "legacy_rejected_by_v2": {
+      "actual": false,
+      "expected": false
+    },
+    "legacy_still_valid": {
+      "actual": true,
+      "expected": true
+    },
+    "missing_complement": {
+      "actual": false,
+      "expected": false
+    },
+    "negative": {
+      "actual": true,
+      "expected": true
+    },
+    "network_authorized_v2": {
+      "actual": true,
+      "expected": true
+    },
+    "network_no_downgrade": {
+      "actual": false,
+      "expected": false
+    },
+    "network_v1_reject_v2": {
+      "actual": false,
+      "expected": false
+    },
+    "network_wrong_aggregate_public_valid": {
+      "actual": true,
+      "expected": true
+    },
+    "network_wrong_aggregate_unlinked": {
+      "actual": false,
+      "expected": false
+    },
+    "noncanonical_scalar": {
+      "actual": false,
+      "expected": false
+    },
+    "noninteger": {
+      "actual": true,
+      "expected": true
+    },
+    "reserve_abstention_preserved": {
+      "actual": true,
+      "expected": true
+    },
+    "reserve_authorized_no_downgrade": {
+      "actual": false,
+      "expected": false
+    },
+    "reserve_authorized_v2": {
+      "actual": true,
+      "expected": true
+    },
+    "reserve_directional": {
+      "actual": true,
+      "expected": true
+    },
+    "reserve_v1_reject_v2": {
+      "actual": false,
+      "expected": false
+    },
+    "reserve_wrong_policy": {
+      "actual": false,
+      "expected": false
+    },
+    "right_cap_plus_one_candidate_first_three_valid_but_v2_rejects": {
+      "actual": false,
+      "expected": false
+    },
+    "right_cap_plus_one_normal_prover": {
+      "actual": true,
+      "expected": true
+    },
+    "signature": {
+      "actual": false,
+      "expected": false
+    },
+    "swap_complements": {
+      "actual": false,
+      "expected": false
+    },
+    "uint64_max_candidate_first_three_valid_but_v2_rejects": {
+      "actual": false,
+      "expected": false
+    },
+    "uint64_max_normal_prover": {
+      "actual": true,
+      "expected": true
+    },
+    "v2_rejected_by_legacy": {
+      "actual": false,
+      "expected": false
+    },
+    "wrong_cap_resigned": {
+      "actual": false,
+      "expected": false
+    },
+    "wrong_direction": {
+      "actual": false,
+      "expected": false
+    },
+    "wrong_endpoints": {
+      "actual": false,
+      "expected": false
+    },
+    "wrong_input": {
+      "actual": false,
+      "expected": false
+    },
+    "wrong_key": {
+      "actual": false,
+      "expected": false
+    },
+    "wrong_opening": {
+      "actual": false,
+      "expected": false
+    },
+    "wrong_policy": {
+      "actual": false,
+      "expected": false
+    },
+    "wrong_scope": {
+      "actual": false,
+      "expected": false
+    },
+    "zero_equal": {
+      "actual": true,
+      "expected": true
+    },
+    "zero_equal_open": {
+      "actual": true,
+      "expected": true
+    }
+  },
+  "checks_expected_false": 29,
+  "checks_expected_true": 28,
+  "checks_passed": 57,
+  "confirmatory": false,
+  "hidden_shared_fault": {
+    "authorized_accepted": true,
+    "modeled_true_loss": [
+      5,
+      1
+    ],
+    "reported_loss": [
+      0,
+      1
+    ]
+  },
+  "limitations": [
+    "no external security review",
+    "not a proof of data truth or completeness",
+    "no fresh root or prospective data",
+    "no public row-to-clearing link",
+    "checks are specified fixtures, not a security probability estimate"
+  ],
+  "proof_profile": "atlas-ristretto-capped-range-v2",
+  "public_proof_canonical_bytes_fixed_comparison": {
+    "v1": 65388,
+    "v2": 108568
+  },
+  "range_count": {
+    "v1": 3,
+    "v2": 5
+  },
+  "scope": "fixed_boundary_and_exposed_development_only"
+}
