@@ -1,5 +1,7 @@
 # ATLAS milestone review — 2027-01-01 ET
 
+> **Latest scope amendment:** The author explicitly reclassified the remaining project as an exploratory thesis. The historical review below is preserved as originally written. See [new acceptance matrix](../research/EXPLORATORY_CLOSEOUT.md) and [consolidated exploratory thesis](ATLAS_EXPLORATORY_THESIS.md). Independent review and formal confirmatory experiments are deferred, not passed.
+
 All milestones through M11 have been addressed in order, but **completion of the intended empirical thesis requires outstanding gates**. A truthful working release is preferable to an artificial completion claim.
 
 | Milestone | Status | Evidence / unresolved requirement |

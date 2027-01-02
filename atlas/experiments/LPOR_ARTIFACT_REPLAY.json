@@ -1,0 +1,150 @@
+{
+  "cases": [
+    {
+      "all_user_uuids_present": [
+        true,
+        true
+      ],
+      "auditor_pass": true,
+      "case": "complete",
+      "known_fixture_total": "4.37",
+      "ledger_total": "4.37",
+      "record_count": 14,
+      "root_match": true,
+      "user_matched_value_sums": [
+        "3.12",
+        "1.25"
+      ]
+    },
+    {
+      "all_user_uuids_present": [
+        true,
+        false
+      ],
+      "auditor_pass": false,
+      "case": "omission_against_original_commitment",
+      "known_fixture_total": "4.37",
+      "ledger_total": "3.12",
+      "record_count": 6,
+      "root_match": false,
+      "user_matched_value_sums": [
+        "3.12",
+        "0"
+      ]
+    },
+    {
+      "all_user_uuids_present": [
+        true,
+        false
+      ],
+      "auditor_pass": true,
+      "case": "omission_with_own_consistent_commitment",
+      "known_fixture_total": "4.37",
+      "ledger_total": "3.12",
+      "record_count": 6,
+      "root_match": true,
+      "user_matched_value_sums": [
+        "3.12",
+        "0"
+      ]
+    },
+    {
+      "all_user_uuids_present": [
+        true,
+        true
+      ],
+      "auditor_pass": false,
+      "case": "malformed_row_against_original_commitment",
+      "known_fixture_total": "4.37",
+      "ledger_total": "3.36",
+      "record_count": 14,
+      "root_match": false,
+      "user_matched_value_sums": [
+        "2.11",
+        "1.25"
+      ]
+    },
+    {
+      "all_user_uuids_present": [
+        true,
+        true
+      ],
+      "auditor_pass": true,
+      "case": "malformed_row_with_own_consistent_commitment",
+      "known_fixture_total": "4.37",
+      "ledger_total": "3.36",
+      "record_count": 14,
+      "root_match": true,
+      "user_matched_value_sums": [
+        "2.11",
+        "1.25"
+      ]
+    }
+  ],
+  "environment": {
+    "pydantic": "2.13.4",
+    "python": "3.12.16"
+  },
+  "paper_prose_generation_minutes": 10.5,
+  "paper_table_iii_generation_seconds": 880.89,
+  "profile": "atlas-lpor-fixed-fixture-v1",
+  "scope": "fixed toy cases, no live system, no prospective samples or security audit",
+  "seconds_to_minutes": 14.6815,
+  "source": {
+    "commit": "c9098b19b7fafd9313a14612a468c9717292055f",
+    "executed_module_sha256": {
+      "lpor/__init__.py": "8ae5cf01d362ea961405ba47d4a2a802bebe1d4f4118e5522eb8d6347d61b7b1",
+      "lpor/core/__init__.py": "1e3bc5e79fd723135296ca618ba2601c903cd677d6f1bd380ed9585daf3805f2",
+      "lpor/core/detectability.py": "3216b6752df3a9e7fada82d8181091e144012f2910fec82029e2a186830ed78a",
+      "lpor/core/ledger.py": "bb3a83da27424fcaeaff7bffa5943ab0f574ba4d979f2c3cfd462fee2ffe1a9c",
+      "lpor/core/merkle.py": "38560d05216509e3065653083abf763af13f5542dde3d383cbadcca7100a0847",
+      "lpor/core/tokenizer.py": "e8d9f3d9ee8f67f16e110d715df4fce9f7fc88ed130dbf42df96374b2a66532a",
+      "lpor/models/__init__.py": "13598e63692e6f9a1063fea13fc1983837df8354735af69af0d62f526aa1abc1",
+      "lpor/models/schemas.py": "aa787e9bd305010ec4ed188bd51189ccd61baec32f2ad3d301c7d7b4e013919e",
+      "lpor/verifier/__init__.py": "6c2d79a21dc1f7fc8ce677ad56761a9eb1ea83116bb8fbcdb8a53de1f9781e7e",
+      "lpor/verifier/auditor.py": "c773a4cb7bed8385f0916cf3d60b824107457b29e8fbcaa57dd8ca943b9574a3",
+      "lpor/verifier/user.py": "23f66126410d6c9f2137c1d0838a13faf6ff5d40625a65db1a4b8c254544c1fa"
+    },
+    "license": "Apache-2.0",
+    "license_sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "paper_sha256": "cdd2fe34fd6cb5b6f4603c8f0c357f61947b7cd0bb0d7d0d57b973946849f6a9",
+    "repository": "https://github.com/soccerplayer09/lpor-reference-implementation"
+  },
+  "table_iv": [
+    {
+      "difference_pp": 6.613e-05,
+      "k": 100,
+      "p": 0.0001,
+      "paper_percent": 0.995,
+      "recomputed_percent": 0.99506613
+    },
+    {
+      "difference_pp": 0.00078529,
+      "k": 100,
+      "p": 0.001,
+      "paper_percent": 9.52,
+      "recomputed_percent": 9.52078529
+    },
+    {
+      "difference_pp": 0.07295635,
+      "k": 100,
+      "p": 0.005,
+      "paper_percent": 39.35,
+      "recomputed_percent": 39.42295635
+    },
+    {
+      "difference_pp": -0.05323413,
+      "k": 100,
+      "p": 0.01,
+      "paper_percent": 63.45,
+      "recomputed_percent": 63.39676587
+    },
+    {
+      "difference_pp": -0.00205292,
+      "k": 100,
+      "p": 0.05,
+      "paper_percent": 99.41,
+      "recomputed_percent": 99.40794708
+    }
+  ]
+}

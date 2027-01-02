@@ -1,4 +1,6 @@
 # Evidence-conditioned financial verification under incomplete obligations
+
+> **Superseded as active thesis text (2027-01-01 ET):** This longitudinal working draft is preserved for traceability. The author selected exploratory closure; the current consolidated document is [ATLAS_EXPLORATORY_THESIS.md](ATLAS_EXPLORATORY_THESIS.md). No independent certification, confirmation, or academic submission.
 ## Project ATLAS — thesis integration draft, 2027-01-01
 
 **Research-only draft; not a completed or submitted thesis.** Parent conceptual work: *Toward Verifiable High-Autonomy Systems: Architectural and Governance Frameworks for Trusted Computational Infrastructure* (author's May 2026 working paper). This financial case study tests the distinction between checking computation and checking whether evidence justifies real-world claims.
