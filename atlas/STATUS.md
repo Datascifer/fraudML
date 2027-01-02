@@ -58,3 +58,5 @@ Research-only novelty resolution plan documented in research/NOVELTY_RESOLUTION.
 | 2027-01-01 | R5.12–R5.13 | Restricted development only | 27 rejection cases, 1,296 reference clearing cases, two fractional thresholds; positive and retained hidden-shared-fault negative control. Manuscript v0.18. |
 
 | 2027-01-01 | R5.14 | Review package prepared, not externally reviewed | Frozen integrity manifest, deterministic replay, independent review response template and gate checklist; manuscript v0.19. |
+
+| 2027-01-01 | R3.1a–d | Internal review performed; independent review HOLD | 768 exposed views; partial reference adds 47 supported corrupt views, fixed outputs and economic errors; confirmed v1 public cap limitation; revised joint coverage/error gate proposal. Manuscript v0.20; external reviewers and prospective lock outstanding. See R31_REVIEW_DISPOSITION.md. |

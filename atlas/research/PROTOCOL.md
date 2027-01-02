@@ -121,3 +121,7 @@ R5.10–R5.11 theoretical/finite deterministic diagnostics only, no new seed or 
 R5.12–R5.13 deterministic fixture-only diagnostics; separate from prospective protocol and primary outcome. No new seeds, registration, confirmation.
 
 R5.14 frozen artifact reproducibility only. R3/R4 gate unchanged; no new pilot root or registration; reviewer response must precede prospective design execution.
+
+### R3.1 review addendum (2027-01-01 ET)
+
+The revised prospective design remains unregistered and on HOLD. Restrict v1 public proof claims to 64-bit comparisons, not MAX_TOTAL compliance; enforce the separate policy domain in the authorized path. Retain original reference for historical estimates and the newly evaluated partial reference as a sensitivity only. Proposed primary pair and joint mandatory utility floor require independent review, including minimum coverage, margin, reference, sample size and inference; no numeric design choice fixed. See R31_REVIEW_DISPOSITION.md and R31_STATISTICAL_REVIEW.md. No new root, data or confirmatory results.
