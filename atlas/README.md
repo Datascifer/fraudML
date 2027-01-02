@@ -18,7 +18,7 @@ Adaptive Trust, Liquidity and Systemic Risk Analytics is a research case study o
 - [M8 exact stress model](experiments/M8_NETWORK.md)
 - [M9 historical case](experiments/M9_HISTORY.md)
 - [M10 clean package reproduction](experiments/M10_RELEASE_AND_REPRODUCTION.md)
-- [Working manuscript v0.13](manuscript/ATLAS_MANUSCRIPT.md)
+- [Working manuscript v0.14](manuscript/ATLAS_MANUSCRIPT.md)
 - [Thesis draft](thesis/THESIS_DRAFT.md)
 - [Milestone completion review](thesis/COMPLETION_REVIEW.md)
 - [Milestone status](STATUS.md)
@@ -115,3 +115,5 @@ python -m unittest discover -s tests -q
 ```
 
 See [R5 cap methodology](research/R5_CAPS_METHODS.md) and R5_CAPS_*.json; complete origination ceiling source is synthetic, caps are conditional and no live financial authorization or proof of completeness. R0–R4 review gates unchanged.
+
+R5.5–R5.6: [population completeness and common-source failure](research/R5_DOMAINS_METHODS.md).

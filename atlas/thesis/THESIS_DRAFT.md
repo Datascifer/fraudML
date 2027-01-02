@@ -72,3 +72,7 @@ Four uncertain nodes replace stipulated anchors, with eight simultaneous evidenc
 ### Preparatory R5 coupled cap development (v0.13)
 
 Disjoint-group and total outside caps constrain feasible liabilities; exact projected maxima and total maximum plus a monotone aggregate outside-paid floor yield conditional tighter loss bounds with feasible witness gaps. A distinct signed cap role binds expected ordered institution scope, epoch and partition, sourced from admitted complete synthetic origination ceilings rather than closing balances. Honest synthetic caps restore finite role-local bounds across 3,840 reused network views with no observed misses, but mixed threshold directions unchanged. Correctly signed understated caps show false directions and inconsistent evidence; e.g. clean four-missing singleton cap 61/96 truth misses, 11/44 false at-most. Mathematical optimization is not proof of source completeness. No actual independent source collection, private proof, confirmation or formal R5 completion. See research/R5_CAPS_METHODS.md.
+
+### R5.5–R5.6 development (v0.14)
+
+Signed inventory with pinned upstream domains and ID anchor; known shared omission prevented by domain/anchor gate; hidden shared amount and anchor corruption survive. Synthetic only, no proof of completeness or independent review. See research/R5_DOMAINS_METHODS.md.
