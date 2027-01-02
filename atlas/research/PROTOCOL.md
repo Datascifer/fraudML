@@ -119,3 +119,5 @@ R5.9 exploratory-only amendment: 8 exposed seeds, 9 procedures and 6 scenarios, 
 R5.10–R5.11 theoretical/finite deterministic diagnostics only, no new seed or change to prospective R3/R4 endpoints.
 
 R5.12–R5.13 deterministic fixture-only diagnostics; separate from prospective protocol and primary outcome. No new seeds, registration, confirmation.
+
+R5.14 frozen artifact reproducibility only. R3/R4 gate unchanged; no new pilot root or registration; reviewer response must precede prospective design execution.

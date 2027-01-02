@@ -125,3 +125,5 @@ R5.9: [integrated matched evidence-to-network study](research/R5_INTEGRATED_METH
 R5.10–R5.11: [identification and declared failure graph](research/R5_IDENTIFICATION_METHODS.md). Conditional only; no real dependency graph.
 
 R5.12–R5.13: [record-to-risk authorized linkage](research/R5_RECORD_LINKAGE_METHODS.md). Public proof not clearing proof.
+
+R5.14 [review packet](research/R5_REVIEW_PACKET.md): run `python src/r5_review.py --full --tests` from atlas after inspecting source and provisioning dependencies. No fresh pilot or real financial inputs.
