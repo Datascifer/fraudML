@@ -1,7 +1,7 @@
 # Evidence-Conditioned Solvency Verification and Systemic Financial Stress
 ## ATLAS: An empirical case study of verifiable high-autonomy systems
 
-**Working manuscript v0.19 — aggregate comparison proof, independent-seed pilot, exact network scenarios and source-limited historical case; confirmatory gate on hold**
+**Working manuscript v0.20 — aggregate comparison proof, independent-seed pilot, exact network scenarios and source-limited historical case; confirmatory gate on hold**
 
 ### Abstract (provisional)
 
@@ -168,3 +168,14 @@ In 27 specified adversarial cases the authorized path or producer refuses invali
 ### 22. Preparatory R5.14: review and reproducibility package
 
 A frozen SHA-256 input manifest, offline deterministic R5 replay script and independent reviewer checklist accompany the study. Scope includes all R5 development artifacts, including negative controls, exact certificate and proof-link diagnostics; no restricted raw historical data or fresh pilot seed. Internal clean-archive reproduction and test suite are engineering checks, not external replication or scientific confirmation. Independent financial, mathematical, cryptographic, statistical and literature reviews remain required, including evidence truth and graph validity, full proof scope, and prospective estimand/coverage rules. See research/R5_REVIEW_PACKET.md and R5_REVIEW_RUN.json. R3 prospective pilot remains HOLD, R4 confirmation and R6 publication closure not performed. No new conclusion about empirical originality or generalizability.
+
+
+### 23. R3.1a–d: internal critical review and reference sensitivity
+
+Targeted prior-art reassessment confirms overlap with privacy-preserving network analytics, layered reserve/liability auditing, selective prediction, partial identification and Byzantine failure-aware quorum systems. LPOR and FinAbstain full-text access remains incomplete and second-reader adjudication is outstanding. N6–N8 are candidate contributions only; no first-ever claims. A narrow testable thesis concerns reliability of a precisely scoped, mathematically verified financial conclusion under uncertain and correlated evidence.
+
+A separate retrospective row-level label sensitivity retains observed oracle-faithful rows and truthful submitted caps rather than excluding the whole corrupt role, subject to exact context, uniqueness and scope. No missing amount is imputed from the oracle; nested intervals contain truth and preserve previously supported directions. On the same 768 development views, 47/256 corrupt-evidence views become directionally supported (25 adverse, 22 favorable), trusted 157/256 and missing 0/256 unchanged. Signed issuer/independent/reconciled directional counts remain 450/392/49 and economic errors 63/55/3; unsupported counts change from 371/235/9 to 346/188/6. Supported direction is 104/204/43 versus original 79/157/40. Reference choice is therefore material. Reduced unsupported per-view counts with reconciliation coexist with marked support loss, not evidence of superiority at comparable coverage. Reference sensitivity is retrospective, method-independent, oracle-dependent and unavailable operationally.
+
+Public M5 proof v1 establishes a 64-bit range, not the stricter 10^19-cent financial policy cap: an explicit synthetic negative control proves MAX_TOTAL+1 successfully under the public statement while the normal prover rejects it. Authorized recomputation separately enforces the domain. Public proof alone does not establish full policy compliance, truthful aggregation or economic correctness; a versioned complement-range proof profile needs independent review before stronger claims. The unchanged R5 hidden shared-source false-assurance example demonstrates remaining evidence non-identification. No proof protocol upgrade, security audit, private end-to-end evidence proof or regulatory assurance claim.
+
+For prospective testing propose a single strict-versus-calibrated-independent comparison using paired cluster estimands: require a meaningful reduction in unsupported per-view directions, noninferiority of supported per-view coverage, and an absolute clean-trusted supported-coverage floor. All gates must pass; do not select numerical thresholds, margins, sample size or hypothesis on exposed results. Reference sensitivity, economic error, conditional direction error and regime weighting remain secondary. Hypothetical reweighting is descriptive, not market prevalence; no new data or inference. See research/R31_REVIEW_DISPOSITION.md and four supporting reviews. Internal review complete, R0 unresolved, independent reviewer dispositions and prospective protocol approval required; R3 pilot, R4 and formal R5/publication closure remain on HOLD.

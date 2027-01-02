@@ -92,3 +92,5 @@ R5.10–R5.11: partial identification and shared-source hitting sets are precede
 R5.12–R5.13: authorized clearing witness/aggregate-proof linkage on synthetic signed rows with retained counterexample; existing clearing/signatures/proof machinery, no new primitive or established priority.
 
 R5.14 reviewer package consolidates N6–N8 candidate evidence and limitations. None adjudicated definitively original; independent literature and empirical review remains open.
+
+R3.1a internal adjudication: N6–N8 unresolved; Malkhi–Reiter failure-aware quorum systems and selective classification further constrain novelty, as do LPOR, FinAbstain and confidential network analytics (see R31_LITERATURE_REVIEW.md for access boundaries). The partial reference result tests evaluation sensitivity, not priority. No first-ever or absence claim. Obtain independent second review and close full-text/access gaps.

@@ -90,7 +90,12 @@ def prove_with_openings(left,right,binding,attestor_key):
     return proof, {"left_blind": scalar(r).hex(), "right_blind": scalar(s).hex()}
 
 def verify_proof(proof,expected_binding,attestor_public):
-    """Independent verification without openings or financial rows; false on malformed proof."""
+    """Public aggregate comparison only; false on malformed proof.
+
+    Proves values in [0, 2**64-1], NOT the narrower MAX_TOTAL policy cap.
+    The latter requires authorized recomputation/openings or a new proof
+    profile; do not interpret True as full financial-policy compliance.
+    """
     try:
         _bind(expected_binding)
         fields(proof,{"statement","ranges"})
