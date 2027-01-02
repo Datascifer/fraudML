@@ -125,3 +125,7 @@ R5.14 frozen artifact reproducibility only. R3/R4 gate unchanged; no new pilot r
 ### R3.1 review addendum (2027-01-01 ET)
 
 The revised prospective design remains unregistered and on HOLD. Restrict v1 public proof claims to 64-bit comparisons, not MAX_TOTAL compliance; enforce the separate policy domain in the authorized path. Retain original reference for historical estimates and the newly evaluated partial reference as a sensitivity only. Proposed primary pair and joint mandatory utility floor require independent review, including minimum coverage, margin, reference, sample size and inference; no numeric design choice fixed. See R31_REVIEW_DISPOSITION.md and R31_STATISTICAL_REVIEW.md. No new root, data or confirmatory results.
+
+### R3.2a/c prototype and review addendum (2027-01-01 ET)
+
+Capped proof v2 is a separate opt-in profile with exact cap and comparison checks; v1 limited semantics remain unchanged. No default migration or formal security claim. If used in any prospective design, require independent review, lock expected profile before data, authenticate key and policy out of band, and pre-specify the cost, scope and refusal endpoints. R3.2b/d remain open; packet does not constitute external review. No new root or prospective experiments. See R32_PROOF_SPEC.md and R32_INDEPENDENT_REVIEW_PACKET.md.
