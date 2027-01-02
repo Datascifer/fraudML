@@ -20,11 +20,15 @@ Adaptive Trust, Liquidity and Systemic Risk Analytics is a research case study o
 - [M8 exact stress model](experiments/M8_NETWORK.md)
 - [M9 historical case](experiments/M9_HISTORY.md)
 - [M10 clean package reproduction](experiments/M10_RELEASE_AND_REPRODUCTION.md)
-- [Working manuscript v0.14](manuscript/ATLAS_MANUSCRIPT.md)
+- [Working manuscript v1.0 (longitudinal record)](manuscript/ATLAS_MANUSCRIPT.md)
 - [Thesis draft](thesis/THESIS_DRAFT.md)
 - [Milestone completion review](thesis/COMPLETION_REVIEW.md)
 - [Milestone status](STATUS.md)
 - [R5 multi-institution development and recommendations](research/R5_MULTINODE_METHODS.md)
+
+## Publication status
+
+The existing [exploratory thesis](thesis/ATLAS_EXPLORATORY_THESIS.md) and longitudinal manuscript are research drafts, not published or peer-reviewed papers. A publication release, DOI or manuscript submission requires separate author approval. The [closeout](research/EXPLORATORY_CLOSEOUT.md) preserves the historical evidence and scope; its content manifest refers to commit `216153ff71aca256df1eb4204631ef41daa924e1`, not this updated README.
 
 ## M5–M11 research package
 
@@ -36,7 +40,7 @@ PYTHONPATH=src python -m atlas_systemic --qa reports/qa.json
 python -m unittest discover -s tests -v
 ```
 
-The M5 proof validates aggregate sign over signed commitments, **not** full ledger-to-aggregate calculation or source truth. M6 pilot was run with a disjoint committed root; the M7 confirmatory gate remains closed because pilot coverage is poor and review/support/proof scope is incomplete. Do not start confirmatory generation or call current draft final. Reproduction of the tested analysis snapshot uses the [M10 guide](experiments/M10_RELEASE_AND_REPRODUCTION.md). No restricted or private source records in repository.
+The M5 proof validates aggregate sign over signed commitments, **not** full ledger-to-aggregate calculation or source truth. M6 pilot was run with a disjoint committed root; the M7 confirmatory gate remains closed because pilot coverage is poor and review/support/proof scope is incomplete. Do not start confirmatory generation or call the working manuscript final. Reproduction of the tested analysis snapshot uses the [M10 guide](experiments/M10_RELEASE_AND_REPRODUCTION.md). No restricted or private source records in repository.
 
 ## M4 quick start (synthetic signed evidence)
 
