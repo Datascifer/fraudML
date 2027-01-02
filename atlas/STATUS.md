@@ -1,5 +1,7 @@
 # Milestone log
 
+> **Scope amendment — 2027-01-01 ET:** Author selected an exploratory thesis without external certification or confirmatory claims. [Final scope/acceptance matrix](research/EXPLORATORY_CLOSEOUT.md) supersedes active execution plans; historical entries below retain their original status. R3.3/3.4, R4 and original independent R5/R6 gates deferred. GitHub API reconciliation: #1–#5 already merged externally to this session; #7–#15 open draft when inspected. No merge performed in this closeout.
+
 | Date (ET) | Milestone | State | Evidence |
 |---|---|---|---|
 | 2026-12-31 | Roadmap | Complete | ROADMAP.md; branch created in fraudML; initial GitHub roadmap commit 83ba98b. |
@@ -64,3 +66,5 @@ Research-only novelty resolution plan documented in research/NOVELTY_RESOLUTION.
 | 2027-01-01 | R3.2a/c | Prototype and internal reviewer package prepared; independent review HOLD | v2 capped aggregate proof with two additional complement ranges, 57 fixed expected-outcome checks; reserve/network opt-in linkage, v1 unchanged, hidden shared fault remains. Manuscript v0.21. R3.2b/d and all prospective gates open. |
 
 | 2027-01-01 | R3.2b/d | Internal targeted review and protocol preparation; independent review HOLD | LPOR/PPoL artifacts identified, PPoL v1 sections and PPNA/DStress limitations checked, LPOR/FinAbstain full text still unavailable. 18 hypothetical finite-law/count evaluations, exact mass enumeration plus calibration-only matching; no empirical power estimate or sample size. Manuscript v0.22, no new root/registration. |
+
+| 2027-01-01 | Exploratory closeout (author-approved scope change) | Internally complete; original prospective/external gates deferred | Coherent exploratory thesis v1.0, recovered full-text sources, actual pinned LPOR fixed-fixture replay, 163/163 clean-archive tests, 202-file current manifest and 166/185/194 historical file inventories verified; R3.3/R3.4/R4 not executed; no independent sign-off. See research/EXPLORATORY_CLOSEOUT.md. |
