@@ -127,3 +127,5 @@ R5.10–R5.11: [identification and declared failure graph](research/R5_IDENTIFIC
 R5.12–R5.13: [record-to-risk authorized linkage](research/R5_RECORD_LINKAGE_METHODS.md). Public proof not clearing proof.
 
 R5.14 [review packet](research/R5_REVIEW_PACKET.md): run `python src/r5_review.py --full --tests` from atlas after inspecting source and provisioning dependencies. No fresh pilot or real financial inputs.
+
+R3.1 internal critical review: [dispositions and reviewer gates](research/R31_REVIEW_DISPOSITION.md), [reference sensitivity](research/R31_FINANCIAL_REVIEW.md), [public-proof domain limitation](research/R31_CRYPTO_REVIEW.md). Public v1 comparison proof checks 64-bit domain, not the narrower financial policy cap; do not treat it as proof of full compliance. Historical R5.14 manifest verifies against its frozen commit, not the amended checkout. Revised prospective work remains on HOLD.

@@ -86,3 +86,7 @@ R5.10–R5.11 formalize observation-equivalence and conditional failure-graph ro
 R5.12–R5.13 extend conditional evidence-to-risk linkage through exact authorized clearing witness and existing comparison proof, with explicit negative control and no full private proof. Manuscript §21.
 
 R5.14 review package and deterministic result manifests prepared; thesis remains a draft until independent reviews and prospective experiments/replication are resolved.
+
+### R3.1 critical-review addendum
+
+ATLAS's thesis is evidence-conditioned reliability, not a new proof of solvency or financial forecasting platform. Internal row-level oracle sensitivity (768 previously exposed views) adds 47 supported corrupt-evidence views while retaining fixed economic-error counts. Reduced unsupported outputs trade off supported coverage; v1 public proof cannot establish the narrower MAX_TOTAL policy cap, and hidden dependent evidence may still produce a valid but economically wrong conclusion. Targeted literature review constrains N6–N8; independent financial/mathematical, cryptographic, statistical and literature adjudication still pending. See ../research/R31_REVIEW_DISPOSITION.md. Manuscript v0.20; prospective pilot and confirmation HOLD.

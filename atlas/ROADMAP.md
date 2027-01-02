@@ -52,3 +52,5 @@ R5.10–R5.11 preparatory: compatible-world identification, counterworld certifi
 R5.12–R5.13 preparatory: signed record-to-clearing receipt, exact authorized replay, existing aggregate threshold proof linkage, adversarial controls. Fully private end-to-end proof and independent review open.
 
 R5.14: frozen reviewer package and offline reproduction. R5.10–R5.14 development extension delivered; R3 prospective pilot remains HOLD until independently reviewed protocol and approval. Then R4 registration/confirmation; R6 independent reproduction and thesis closure.
+
+R3.1a–d internal critical review (2027-01-01 ET): targeted prior-art recheck, whole/partial oracle-reference sensitivity on closed development panel, verified v1 public-proof cap discrepancy, and revised paired utility gate proposal. Independent financial/mathematical, crypto, statistics and second-reader literature reviews remain necessary. Next: independent adjudication and blocking-remediation plan, then prospective protocol approval only if gates close. No fresh root, registration, R4, formal R5 or publication closure. See research/R31_REVIEW_DISPOSITION.md.
