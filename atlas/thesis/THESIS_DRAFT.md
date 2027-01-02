@@ -76,3 +76,5 @@ Disjoint-group and total outside caps constrain feasible liabilities; exact proj
 ### R5.5–R5.6 development (v0.14)
 
 Signed inventory with pinned upstream domains and ID anchor; known shared omission prevented by domain/anchor gate; hidden shared amount and anchor corruption survive. Synthetic only, no proof of completeness or independent review. See research/R5_DOMAINS_METHODS.md.
+
+Preparatory R5.7–R5.8 test topology candidate coverage and conditional numerical uncertainty separately from evidence integrity. Finite grid, overlapping reused data and positive residual gaps limit generalization. Manuscript §18 and R5_TOPOLOGY_METHODS.md.

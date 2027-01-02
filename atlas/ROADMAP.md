@@ -42,3 +42,5 @@ R5 multi-institution preparatory update (2027-01-01 ET): joint evidence patterns
 R5 coupled cap preparation (2027-01-01 ET): exact projected caps/max-total and safe coupled loss bound with feasible witness gap; issuer-free signed cap profile on synthetic complete contract inventory. Honest caps recover finite role-local bounds across 3,840 views but scarcely improve threshold decision utility. Signed understated caps can create incorrect narrow estimates. Next investigate cap population evidence and correlated/common-custodian failure, broader topology uncertainty, and independent review. No formal R5/R6 completion or R3/R4 gate bypass.
 
 R5.5–R5.6 preparation: combined inventory scope and declared-domain quorum stress; source lineage assumptions and correlated failures explicit. See research/R5_DOMAINS_METHODS.md. No formal closure.
+
+R5.7–R5.8 preparatory: exact finite 43-topology comparator and fixed-topology aggregate-cap refinement with explicit optimization gap. No continuous-topology or external validation claim.
