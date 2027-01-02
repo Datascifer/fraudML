@@ -115,3 +115,5 @@ R5.5–R5.6 exploratory only: pinned upstream domain map, exact signed inventory
 R5.7–R5.8 exploratory amendment: reused 16-seed prefix, 43 finite candidates, bounded eight-split aggregate-cap refinement on fixed subset. No prospective inference, no modification of R3/R4 gates.
 
 R5.9 exploratory-only amendment: 8 exposed seeds, 9 procedures and 6 scenarios, common finite candidate coverage and native-set comparison; separate R2 aggregate reserve proof diagnostic. No new pilot or change in prospective endpoints/registration.
+
+R5.10–R5.11 theoretical/finite deterministic diagnostics only, no new seed or change to prospective R3/R4 endpoints.
