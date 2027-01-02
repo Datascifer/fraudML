@@ -1,6 +1,6 @@
-# fraudML
+# Project ATLAS
 
-Research code, financial fraud-detection examples, and the **Project ATLAS** exploratory thesis.
+Research code and exploratory thesis for **Project ATLAS**.
 
 ## Project ATLAS
 
@@ -36,4 +36,3 @@ Exploratory research only; no independent validation, peer review, registered co
 
 The repository's existing [MIT license](LICENSE) applies to its original software and associated documentation; it does not clear the rights to externally sourced materials. Coin Metrics data and derivatives under CC BY-NC 4.0 are not redistributed; raw source payloads are excluded. Review [dataset terms](atlas/DATASETS.md) before redistributing research artifacts. No commercial clearance for external sources is implied.
 
-Other legacy fraud-detection notebooks and examples remain in the root; they are not part of the proposed ATLAS archive.
