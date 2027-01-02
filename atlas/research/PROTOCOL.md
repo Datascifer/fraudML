@@ -1,5 +1,7 @@
 # ATLAS M0 protocol v1.0
 
+> **Exploratory scope amendment (2027-01-01 ET).** At the author's explicit direction, this protocol and all prospective amendments are archived planning, not active preregistration. See [closeout](EXPLORATORY_CLOSEOUT.md). The original negative pilot is preserved; no threshold or H1 result revised, no new root, pilot, confirmation, or independent-review waiver. Exploratory methods and fixture checks only.
+
 Decision date: 2026-12-31. Primary case study of the author's verifiable high-autonomy systems framework. Research only; no live financial actions, no actual regulatory decision, no use of data for personal profiling.
 
 ## Research questions and scope

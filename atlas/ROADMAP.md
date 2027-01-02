@@ -1,5 +1,7 @@
 # ATLAS research roadmap
 
+> **Scope amendment — 2027-01-01 ET:** Original confirmatory roadmap preserved below. Active deliverable is the internally validated [exploratory thesis closeout](research/EXPLORATORY_CLOSEOUT.md). R3.3/R3.4, R4 and original formal R5/R6 external gates are deferred, not passed. No additional prospective experiments or production scope.
+
 Adaptive Trust, Liquidity and Systemic Risk Analytics. This project is the primary empirical financial case study of the author's May 2026 verifiable high-autonomy systems framework. It is a research implementation, with no live financial execution or regulatory certification.
 
 | Milestone | Indicative weeks | Deliverable and closure evidence | Dependency |

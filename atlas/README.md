@@ -1,5 +1,7 @@
 # Project ATLAS
 
+> **Current scope (2027-01-01 ET): exploratory thesis closeout.** The author elected a research-only exploratory thesis, preserving the earlier negative pilot and all exposed development results. See [the coherent thesis](thesis/ATLAS_EXPLORATORY_THESIS.md), [closure matrix](research/EXPLORATORY_CLOSEOUT.md), and [source/artifact adjudication](research/COMPARATOR_FINAL_REVIEW.md). No independent validation, prospective fresh root, preregistration, confirmatory superiority or live finance. Historical milestone and review notes below describe earlier scopes; original confirmation gates remain deferred.
+
 Adaptive Trust, Liquidity and Systemic Risk Analytics is a research case study of verifiable high-autonomy systems, centered on scoped financial evidence and traditional/decentralized finance. The objective is to develop and empirically evaluate independently checkable financial constraint assertions under incomplete liabilities, then model stress sensitivity. No actual solvency certification or investment prediction.
 
 - [Roadmap](ROADMAP.md)

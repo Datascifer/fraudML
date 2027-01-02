@@ -1,5 +1,7 @@
 # Novelty resolution and post-M11 research plan
 
+> **Current scope (2027-01-01 ET):** The author chose exploratory thesis closure. N1–N5 retired, N6–N8 withheld as definitive novelty claims; original research gates remain applicable if the confirmatory program is reopened. Full-text/implementation review update in [COMPARATOR_FINAL_REVIEW](COMPARATOR_FINAL_REVIEW.md); scope and dispositions in [EXPLORATORY_CLOSEOUT](EXPLORATORY_CLOSEOUT.md).
+
 Decision date: 2027-01-01 ET. Status: prospective research plan, not preregistration or completed systematic review. ATLAS is the internal codename of the empirical case study, distinct from the BIS project. Retain all existing data, negative results and reproducibility artifacts. No research release, production deployment, paid access or live financial operation is authorized by this plan.
 
 ## Disposition of claims
