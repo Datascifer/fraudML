@@ -1,0 +1,776 @@
+{
+  "endpoints": [
+    "unsupported_reduction",
+    "supported_coverage_difference",
+    "clean_trusted_supported"
+  ],
+  "illustrative_gate": {
+    "alpha": "1/20",
+    "clean_floor": "1/2",
+    "minimum_reduction": "1/12",
+    "noninferiority_margin": "1/12"
+  },
+  "laws": {
+    "always_abstain": {
+      "atoms": [
+        {
+          "clean_strict_supported": 0,
+          "independent_supported": 3,
+          "independent_unsupported": 6,
+          "strict_supported": 0,
+          "strict_unsupported": 0
+        },
+        {
+          "clean_strict_supported": 0,
+          "independent_supported": 4,
+          "independent_unsupported": 4,
+          "strict_supported": 0,
+          "strict_unsupported": 0
+        },
+        {
+          "clean_strict_supported": 0,
+          "independent_supported": 5,
+          "independent_unsupported": 2,
+          "strict_supported": 0,
+          "strict_unsupported": 0
+        }
+      ],
+      "results": [
+        {
+          "clusters_hypothetical": 32,
+          "component_pass_probabilities": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "enumerated_occupancies": 561,
+          "joint_lower_bound_from_marginals": 0.0,
+          "joint_pass_probability": 0.0,
+          "joint_upper_bound_from_marginals": 0.0,
+          "mean_endpoints_exact": [
+            "3/8",
+            "-5/16",
+            "0"
+          ],
+          "null_components": [
+            false,
+            true,
+            true
+          ],
+          "threshold_sums": [
+            199,
+            135,
+            23
+          ]
+        },
+        {
+          "clusters_hypothetical": 128,
+          "component_pass_probabilities": [
+            0.999999998923,
+            0.0,
+            0.0
+          ],
+          "enumerated_occupancies": 8385,
+          "joint_lower_bound_from_marginals": 0.0,
+          "joint_pass_probability": 0.0,
+          "joint_upper_bound_from_marginals": 0.0,
+          "mean_endpoints_exact": [
+            "3/8",
+            "-5/16",
+            "0"
+          ],
+          "null_components": [
+            false,
+            true,
+            true
+          ],
+          "threshold_sums": [
+            461,
+            205,
+            78
+          ]
+        },
+        {
+          "clusters_hypothetical": 512,
+          "component_pass_probabilities": [
+            1.0,
+            0.0,
+            0.0
+          ],
+          "enumerated_occupancies": 131841,
+          "joint_lower_bound_from_marginals": 0.0,
+          "joint_pass_probability": 0.0,
+          "joint_upper_bound_from_marginals": 0.0,
+          "mean_endpoints_exact": [
+            "3/8",
+            "-5/16",
+            "0"
+          ],
+          "null_components": [
+            false,
+            true,
+            true
+          ],
+          "threshold_sums": [
+            1177,
+            153,
+            284
+          ]
+        }
+      ],
+      "weights": [
+        2,
+        1,
+        1
+      ]
+    },
+    "clean_utility_null_boundary": {
+      "atoms": [
+        {
+          "clean_strict_supported": 0,
+          "independent_supported": 3,
+          "independent_unsupported": 6,
+          "strict_supported": 6,
+          "strict_unsupported": 0
+        },
+        {
+          "clean_strict_supported": 1,
+          "independent_supported": 3,
+          "independent_unsupported": 4,
+          "strict_supported": 5,
+          "strict_unsupported": 0
+        },
+        {
+          "clean_strict_supported": 1,
+          "independent_supported": 2,
+          "independent_unsupported": 3,
+          "strict_supported": 4,
+          "strict_unsupported": 0
+        }
+      ],
+      "results": [
+        {
+          "clusters_hypothetical": 32,
+          "component_pass_probabilities": [
+            0.0,
+            0.0,
+            0.010030803503
+          ],
+          "enumerated_occupancies": 561,
+          "joint_lower_bound_from_marginals": 0.0,
+          "joint_pass_probability": 0.0,
+          "joint_upper_bound_from_marginals": 0.0,
+          "mean_endpoints_exact": [
+            "19/48",
+            "5/24",
+            "1/2"
+          ],
+          "null_components": [
+            false,
+            false,
+            true
+          ],
+          "threshold_sums": [
+            199,
+            135,
+            23
+          ]
+        },
+        {
+          "clusters_hypothetical": 128,
+          "component_pass_probabilities": [
+            1.0,
+            1.0,
+            0.008335367135
+          ],
+          "enumerated_occupancies": 8385,
+          "joint_lower_bound_from_marginals": 0.008335367135,
+          "joint_pass_probability": 0.008335367135,
+          "joint_upper_bound_from_marginals": 0.008335367135,
+          "mean_endpoints_exact": [
+            "19/48",
+            "5/24",
+            "1/2"
+          ],
+          "null_components": [
+            false,
+            false,
+            true
+          ],
+          "threshold_sums": [
+            461,
+            205,
+            78
+          ]
+        },
+        {
+          "clusters_hypothetical": 512,
+          "component_pass_probabilities": [
+            1.0,
+            1.0,
+            0.007494828086
+          ],
+          "enumerated_occupancies": 131841,
+          "joint_lower_bound_from_marginals": 0.007494828086,
+          "joint_pass_probability": 0.007494828086,
+          "joint_upper_bound_from_marginals": 0.007494828086,
+          "mean_endpoints_exact": [
+            "19/48",
+            "5/24",
+            "1/2"
+          ],
+          "null_components": [
+            false,
+            false,
+            true
+          ],
+          "threshold_sums": [
+            1177,
+            153,
+            284
+          ]
+        }
+      ],
+      "weights": [
+        2,
+        1,
+        1
+      ]
+    },
+    "sparse_error_benefit_below_boundary": {
+      "atoms": [
+        {
+          "clean_strict_supported": 1,
+          "independent_supported": 3,
+          "independent_unsupported": 0,
+          "strict_supported": 5,
+          "strict_unsupported": 0
+        },
+        {
+          "clean_strict_supported": 1,
+          "independent_supported": 3,
+          "independent_unsupported": 1,
+          "strict_supported": 5,
+          "strict_unsupported": 0
+        },
+        {
+          "clean_strict_supported": 0,
+          "independent_supported": 2,
+          "independent_unsupported": 0,
+          "strict_supported": 4,
+          "strict_unsupported": 0
+        }
+      ],
+      "results": [
+        {
+          "clusters_hypothetical": 32,
+          "component_pass_probabilities": [
+            0.0,
+            0.0,
+            0.736659037498
+          ],
+          "enumerated_occupancies": 561,
+          "joint_lower_bound_from_marginals": 0.0,
+          "joint_pass_probability": 0.0,
+          "joint_upper_bound_from_marginals": 0.0,
+          "mean_endpoints_exact": [
+            "1/48",
+            "1/6",
+            "3/4"
+          ],
+          "null_components": [
+            true,
+            false,
+            false
+          ],
+          "threshold_sums": [
+            199,
+            135,
+            23
+          ]
+        },
+        {
+          "clusters_hypothetical": 128,
+          "component_pass_probabilities": [
+            0.0,
+            1.0,
+            0.999844241313
+          ],
+          "enumerated_occupancies": 8385,
+          "joint_lower_bound_from_marginals": 0.0,
+          "joint_pass_probability": 0.0,
+          "joint_upper_bound_from_marginals": 0.0,
+          "mean_endpoints_exact": [
+            "1/48",
+            "1/6",
+            "3/4"
+          ],
+          "null_components": [
+            true,
+            false,
+            false
+          ],
+          "threshold_sums": [
+            461,
+            205,
+            78
+          ]
+        },
+        {
+          "clusters_hypothetical": 512,
+          "component_pass_probabilities": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "enumerated_occupancies": 131841,
+          "joint_lower_bound_from_marginals": 0.0,
+          "joint_pass_probability": 0.0,
+          "joint_upper_bound_from_marginals": 0.0,
+          "mean_endpoints_exact": [
+            "1/48",
+            "1/6",
+            "3/4"
+          ],
+          "null_components": [
+            true,
+            false,
+            false
+          ],
+          "threshold_sums": [
+            1177,
+            153,
+            284
+          ]
+        }
+      ],
+      "weights": [
+        2,
+        1,
+        1
+      ]
+    },
+    "strong_joint_alternative": {
+      "atoms": [
+        {
+          "clean_strict_supported": 1,
+          "independent_supported": 3,
+          "independent_unsupported": 6,
+          "strict_supported": 6,
+          "strict_unsupported": 0
+        },
+        {
+          "clean_strict_supported": 1,
+          "independent_supported": 3,
+          "independent_unsupported": 4,
+          "strict_supported": 5,
+          "strict_unsupported": 1
+        },
+        {
+          "clean_strict_supported": 0,
+          "independent_supported": 2,
+          "independent_unsupported": 2,
+          "strict_supported": 1,
+          "strict_unsupported": 1
+        }
+      ],
+      "results": [
+        {
+          "clusters_hypothetical": 32,
+          "component_pass_probabilities": [
+            0.0,
+            0.0,
+            0.736659037498
+          ],
+          "enumerated_occupancies": 561,
+          "joint_lower_bound_from_marginals": 0.0,
+          "joint_pass_probability": 0.0,
+          "joint_upper_bound_from_marginals": 0.0,
+          "mean_endpoints_exact": [
+            "1/3",
+            "7/48",
+            "3/4"
+          ],
+          "null_components": [
+            false,
+            false,
+            false
+          ],
+          "threshold_sums": [
+            199,
+            135,
+            23
+          ]
+        },
+        {
+          "clusters_hypothetical": 128,
+          "component_pass_probabilities": [
+            0.983473324388,
+            0.852900700842,
+            0.999844241313
+          ],
+          "enumerated_occupancies": 8385,
+          "joint_lower_bound_from_marginals": 0.836218266543,
+          "joint_pass_probability": 0.852885209827,
+          "joint_upper_bound_from_marginals": 0.852900700842,
+          "mean_endpoints_exact": [
+            "1/3",
+            "7/48",
+            "3/4"
+          ],
+          "null_components": [
+            false,
+            false,
+            false
+          ],
+          "threshold_sums": [
+            461,
+            205,
+            78
+          ]
+        },
+        {
+          "clusters_hypothetical": 512,
+          "component_pass_probabilities": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "enumerated_occupancies": 131841,
+          "joint_lower_bound_from_marginals": 1.0,
+          "joint_pass_probability": 1.0,
+          "joint_upper_bound_from_marginals": 1.0,
+          "mean_endpoints_exact": [
+            "1/3",
+            "7/48",
+            "3/4"
+          ],
+          "null_components": [
+            false,
+            false,
+            false
+          ],
+          "threshold_sums": [
+            1177,
+            153,
+            284
+          ]
+        }
+      ],
+      "weights": [
+        2,
+        1,
+        1
+      ]
+    },
+    "supported_coverage_null_boundary": {
+      "atoms": [
+        {
+          "clean_strict_supported": 1,
+          "independent_supported": 5,
+          "independent_unsupported": 6,
+          "strict_supported": 2,
+          "strict_unsupported": 0
+        },
+        {
+          "clean_strict_supported": 1,
+          "independent_supported": 4,
+          "independent_unsupported": 5,
+          "strict_supported": 3,
+          "strict_unsupported": 0
+        },
+        {
+          "clean_strict_supported": 1,
+          "independent_supported": 3,
+          "independent_unsupported": 4,
+          "strict_supported": 4,
+          "strict_unsupported": 0
+        }
+      ],
+      "results": [
+        {
+          "clusters_hypothetical": 32,
+          "component_pass_probabilities": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "enumerated_occupancies": 561,
+          "joint_lower_bound_from_marginals": 0.0,
+          "joint_pass_probability": 0.0,
+          "joint_upper_bound_from_marginals": 0.0,
+          "mean_endpoints_exact": [
+            "5/12",
+            "-1/12",
+            "1"
+          ],
+          "null_components": [
+            false,
+            true,
+            false
+          ],
+          "threshold_sums": [
+            199,
+            135,
+            23
+          ]
+        },
+        {
+          "clusters_hypothetical": 128,
+          "component_pass_probabilities": [
+            1.0,
+            0.0,
+            1.0
+          ],
+          "enumerated_occupancies": 8385,
+          "joint_lower_bound_from_marginals": 0.0,
+          "joint_pass_probability": 0.0,
+          "joint_upper_bound_from_marginals": 0.0,
+          "mean_endpoints_exact": [
+            "5/12",
+            "-1/12",
+            "1"
+          ],
+          "null_components": [
+            false,
+            true,
+            false
+          ],
+          "threshold_sums": [
+            461,
+            205,
+            78
+          ]
+        },
+        {
+          "clusters_hypothetical": 512,
+          "component_pass_probabilities": [
+            1.0,
+            0.0,
+            1.0
+          ],
+          "enumerated_occupancies": 131841,
+          "joint_lower_bound_from_marginals": 0.0,
+          "joint_pass_probability": 0.0,
+          "joint_upper_bound_from_marginals": 0.0,
+          "mean_endpoints_exact": [
+            "5/12",
+            "-1/12",
+            "1"
+          ],
+          "null_components": [
+            false,
+            true,
+            false
+          ],
+          "threshold_sums": [
+            1177,
+            153,
+            284
+          ]
+        }
+      ],
+      "weights": [
+        1,
+        1,
+        1
+      ]
+    },
+    "unsupported_reduction_null_boundary": {
+      "atoms": [
+        {
+          "clean_strict_supported": 1,
+          "independent_supported": 3,
+          "independent_unsupported": 1,
+          "strict_supported": 5,
+          "strict_unsupported": 1
+        },
+        {
+          "clean_strict_supported": 1,
+          "independent_supported": 3,
+          "independent_unsupported": 2,
+          "strict_supported": 5,
+          "strict_unsupported": 1
+        },
+        {
+          "clean_strict_supported": 1,
+          "independent_supported": 3,
+          "independent_unsupported": 3,
+          "strict_supported": 5,
+          "strict_unsupported": 1
+        }
+      ],
+      "results": [
+        {
+          "clusters_hypothetical": 32,
+          "component_pass_probabilities": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "enumerated_occupancies": 561,
+          "joint_lower_bound_from_marginals": 0.0,
+          "joint_pass_probability": 0.0,
+          "joint_upper_bound_from_marginals": 0.0,
+          "mean_endpoints_exact": [
+            "1/12",
+            "1/6",
+            "1"
+          ],
+          "null_components": [
+            true,
+            false,
+            false
+          ],
+          "threshold_sums": [
+            199,
+            135,
+            23
+          ]
+        },
+        {
+          "clusters_hypothetical": 128,
+          "component_pass_probabilities": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "enumerated_occupancies": 8385,
+          "joint_lower_bound_from_marginals": 0.0,
+          "joint_pass_probability": 0.0,
+          "joint_upper_bound_from_marginals": 0.0,
+          "mean_endpoints_exact": [
+            "1/12",
+            "1/6",
+            "1"
+          ],
+          "null_components": [
+            true,
+            false,
+            false
+          ],
+          "threshold_sums": [
+            461,
+            205,
+            78
+          ]
+        },
+        {
+          "clusters_hypothetical": 512,
+          "component_pass_probabilities": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "enumerated_occupancies": 131841,
+          "joint_lower_bound_from_marginals": 0.0,
+          "joint_pass_probability": 0.0,
+          "joint_upper_bound_from_marginals": 0.0,
+          "mean_endpoints_exact": [
+            "1/12",
+            "1/6",
+            "1"
+          ],
+          "null_components": [
+            true,
+            false,
+            false
+          ],
+          "threshold_sums": [
+            1177,
+            153,
+            284
+          ]
+        }
+      ],
+      "weights": [
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "limitations": [
+    "assumed finite laws, not estimated ATLAS distributions",
+    "no independent pilot, external review, preregistered thresholds or sample size",
+    "independent equal-weight 12-view clusters conditional on frozen calibration",
+    "no calibration uncertainty averaged over; distribution-free test conservative",
+    "fixed omitted users and perfect detection conditional on check assumed; no LPOR replication"
+  ],
+  "observed_data_used": false,
+  "omission_detectability_sensitivity": [
+    {
+      "arbitrary_dependence_upper": 0.01,
+      "independence": 0.01,
+      "marginal_check_probability": "1/100",
+      "omitted_users": 1,
+      "perfect_dependence_lower": 0.01
+    },
+    {
+      "arbitrary_dependence_upper": 0.05,
+      "independence": 0.0490099501,
+      "marginal_check_probability": "1/100",
+      "omitted_users": 5,
+      "perfect_dependence_lower": 0.01
+    },
+    {
+      "arbitrary_dependence_upper": 0.2,
+      "independence": 0.182093062403,
+      "marginal_check_probability": "1/100",
+      "omitted_users": 20,
+      "perfect_dependence_lower": 0.01
+    },
+    {
+      "arbitrary_dependence_upper": 0.1,
+      "independence": 0.1,
+      "marginal_check_probability": "1/10",
+      "omitted_users": 1,
+      "perfect_dependence_lower": 0.1
+    },
+    {
+      "arbitrary_dependence_upper": 0.5,
+      "independence": 0.40951,
+      "marginal_check_probability": "1/10",
+      "omitted_users": 5,
+      "perfect_dependence_lower": 0.1
+    },
+    {
+      "arbitrary_dependence_upper": 1.0,
+      "independence": 0.878423345409,
+      "marginal_check_probability": "1/10",
+      "omitted_users": 20,
+      "perfect_dependence_lower": 0.1
+    },
+    {
+      "arbitrary_dependence_upper": 0.25,
+      "independence": 0.25,
+      "marginal_check_probability": "1/4",
+      "omitted_users": 1,
+      "perfect_dependence_lower": 0.25
+    },
+    {
+      "arbitrary_dependence_upper": 1.0,
+      "independence": 0.7626953125,
+      "marginal_check_probability": "1/4",
+      "omitted_users": 5,
+      "perfect_dependence_lower": 0.25
+    },
+    {
+      "arbitrary_dependence_upper": 1.0,
+      "independence": 0.996828788061,
+      "marginal_check_probability": "1/4",
+      "omitted_users": 20,
+      "perfect_dependence_lower": 0.25
+    }
+  ],
+  "probability_precision": "exact integer multinomial mass, reported probabilities rounded to 12 decimals; cutoff evaluated with Decimal precision 60",
+  "protocol_locked": false,
+  "random_samples_generated": false,
+  "sample_size_selected": false,
+  "scales": [
+    12,
+    12,
+    1
+  ],
+  "status": "hypothetical_mathematical_design_only"
+}
