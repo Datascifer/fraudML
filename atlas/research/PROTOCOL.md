@@ -129,3 +129,7 @@ The revised prospective design remains unregistered and on HOLD. Restrict v1 pub
 ### R3.2a/c prototype and review addendum (2027-01-01 ET)
 
 Capped proof v2 is a separate opt-in profile with exact cap and comparison checks; v1 limited semantics remain unchanged. No default migration or formal security claim. If used in any prospective design, require independent review, lock expected profile before data, authenticate key and policy out of band, and pre-specify the cost, scope and refusal endpoints. R3.2b/d remain open; packet does not constitute external review. No new root or prospective experiments. See R32_PROOF_SPEC.md and R32_INDEPENDENT_REVIEW_PACKET.md.
+
+### R3.2b/d design-preparation addendum (2027-01-01 ET)
+
+Proposed exact-count matching of the signed independent comparator to strict directional count only on disjoint calibration (replacement proposal for externally fixed target, requires independent review); freeze cutoff and report actual evaluation coverage. Three co-primary bounded means with conjunctive gate (unsupported reduction, supported-coverage noninferiority, absolute clean-trusted supported utility), possible separate coverage-equivalence gate before comparable-coverage claim. Hypothetical discrete-law exact joint pass probabilities only; no approved alpha, effect/margin/floor, comparator target, sample size, protocol lock or fresh root. See R32_PROSPECTIVE_DESIGN.md and R32_LITERATURE_ADJUDICATION.md. Independent reviewer approvals remain blockers.
