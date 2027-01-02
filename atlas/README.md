@@ -123,3 +123,5 @@ R5.7–R5.8: [finite topology stress and bounded refinement](research/R5_TOPOLOG
 R5.9: [integrated matched evidence-to-network study](research/R5_INTEGRATED_METHODS.md). Run `PYTHONPATH=src python -m atlas_systemic.r5_integrated_development` from atlas/. No private clearing proof, new data or confirmation.
 
 R5.10–R5.11: [identification and declared failure graph](research/R5_IDENTIFICATION_METHODS.md). Conditional only; no real dependency graph.
+
+R5.12–R5.13: [record-to-risk authorized linkage](research/R5_RECORD_LINKAGE_METHODS.md). Public proof not clearing proof.

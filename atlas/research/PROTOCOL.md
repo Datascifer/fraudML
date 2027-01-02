@@ -117,3 +117,5 @@ R5.7–R5.8 exploratory amendment: reused 16-seed prefix, 43 finite candidates, 
 R5.9 exploratory-only amendment: 8 exposed seeds, 9 procedures and 6 scenarios, common finite candidate coverage and native-set comparison; separate R2 aggregate reserve proof diagnostic. No new pilot or change in prospective endpoints/registration.
 
 R5.10–R5.11 theoretical/finite deterministic diagnostics only, no new seed or change to prospective R3/R4 endpoints.
+
+R5.12–R5.13 deterministic fixture-only diagnostics; separate from prospective protocol and primary outcome. No new seeds, registration, confirmation.

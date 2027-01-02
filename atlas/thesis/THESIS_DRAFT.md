@@ -82,3 +82,5 @@ Preparatory R5.7–R5.8 test topology candidate coverage and conditional numeric
 R5.9 integrates signed evidence, distinct declared failure domains, population-scope witness, conditional bounds, abstention and finite candidate-set stress. False anchored bounds and valid aggregate proofs on incomplete evidence illustrate the parent framework's distinction between execution/integrity and semantic/governance claims. See manuscript §19. External review and confirmatory study remain required.
 
 R5.10–R5.11 formalize observation-equivalence and conditional failure-graph robustness, bounded to the specified network and declared evidence. Manuscript §20.
+
+R5.12–R5.13 extend conditional evidence-to-risk linkage through exact authorized clearing witness and existing comparison proof, with explicit negative control and no full private proof. Manuscript §21.
